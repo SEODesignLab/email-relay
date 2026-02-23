@@ -125,6 +125,9 @@ def init_prospects_db():
         pop_score INTEGER,
         pop_word_count_current INTEGER DEFAULT 0,
         pop_word_count_target INTEGER DEFAULT 0,
+        email TEXT,
+        email_confidence INTEGER DEFAULT 0,
+        email_source TEXT,
         search_query TEXT,
         created_at TEXT DEFAULT (datetime('now')),
         updated_at TEXT DEFAULT (datetime('now'))
@@ -138,6 +141,20 @@ def init_prospects_db():
         created_at TEXT DEFAULT (datetime('now'))
     );
     """)
+    # Migration: add email columns if missing
+    try:
+        conn.execute("ALTER TABLE prospects ADD COLUMN email TEXT")
+    except:
+        pass
+    try:
+        conn.execute("ALTER TABLE prospects ADD COLUMN email_confidence INTEGER DEFAULT 0")
+    except:
+        pass
+    try:
+        conn.execute("ALTER TABLE prospects ADD COLUMN email_source TEXT")
+    except:
+        pass
+    conn.commit()
     conn.close()
 
 init_prospects_db()
@@ -1279,6 +1296,48 @@ def undo_response():
     db.execute("UPDATE prospects SET response_date=NULL, updated_at=? WHERE id=?", (now_str(), pid))
     db.commit()
     return jsonify({"success": True})
+
+
+@app.route("/api/update_email", methods=["POST", "GET"])
+@require_prospector_key
+def update_email():
+    pid = request.args.get("prospect_id") or (request.json or {}).get("prospect_id")
+    email = request.args.get("email") or (request.json or {}).get("email")
+    confidence = request.args.get("confidence") or (request.json or {}).get("confidence", 0)
+    source = request.args.get("source") or (request.json or {}).get("source", "hunter.io")
+    if not pid or not email:
+        return jsonify({"error": "prospect_id and email required"}), 400
+    db = get_prospects_db()
+    db.execute(
+        "UPDATE prospects SET email=?, email_confidence=?, email_source=?, updated_at=? WHERE id=?",
+        (email, int(confidence), source, now_str(), pid)
+    )
+    db.commit()
+    return jsonify({"success": True, "prospect_id": pid, "email": email})
+
+
+@app.route("/api/bulk_update_emails", methods=["POST"])
+@require_prospector_key
+def bulk_update_emails():
+    data = request.json or {}
+    updates = data.get("updates", [])
+    if not updates:
+        return jsonify({"error": "No updates provided"}), 400
+    db = get_prospects_db()
+    count = 0
+    for u in updates:
+        pid = u.get("prospect_id")
+        email = u.get("email")
+        confidence = u.get("confidence", 0)
+        source = u.get("source", "hunter.io")
+        if pid and email:
+            db.execute(
+                "UPDATE prospects SET email=?, email_confidence=?, email_source=?, updated_at=? WHERE id=?",
+                (email, int(confidence), source, now_str(), pid)
+            )
+            count += 1
+    db.commit()
+    return jsonify({"success": True, "updated": count})
 
 
 @app.route("/api/text")
