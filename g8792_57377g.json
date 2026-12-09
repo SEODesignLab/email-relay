@@ -1,0 +1,160 @@
+{
+ "certs": {
+  "152.236.10.127": {
+   "ok": false,
+   "err": "SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)')"
+  },
+  "64.34.89.247": {
+   "ok": false,
+   "err": "ConnectionResetError(104, 'Connection reset by peer')"
+  },
+  "185.209.179.145": {
+   "ok": false,
+   "err": "ConnectionResetError(104, 'Connection reset by peer')"
+  },
+  "185.209.179.147": {
+   "ok": false,
+   "err": "ConnectionResetError(104, 'Connection reset by peer')"
+  }
+ },
+ "https": {
+  "152.236.10.127": {
+   "/|None": {
+    "status": null,
+    "url": "https://152.236.10.127/",
+    "error": "URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))",
+    "body": ""
+   },
+   "/|orgo.ai": {
+    "status": null,
+    "url": "https://152.236.10.127/",
+    "error": "URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))",
+    "body": ""
+   },
+   "/api/health|orgo.ai": {
+    "status": null,
+    "url": "https://152.236.10.127/api/health",
+    "error": "URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))",
+    "body": ""
+   },
+   "/api/health|None": {
+    "status": null,
+    "url": "https://152.236.10.127/api/health",
+    "error": "URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))",
+    "body": ""
+   },
+   "/v1/models|orgo.ai": {
+    "status": null,
+    "url": "https://152.236.10.127/v1/models",
+    "error": "URLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)'))",
+    "body": ""
+   }
+  },
+  "64.34.89.247": {
+   "/|None": {
+    "status": null,
+    "url": "https://64.34.89.247/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/|orgo.ai": {
+    "status": null,
+    "url": "https://64.34.89.247/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|orgo.ai": {
+    "status": null,
+    "url": "https://64.34.89.247/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|None": {
+    "status": null,
+    "url": "https://64.34.89.247/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/v1/models|orgo.ai": {
+    "status": null,
+    "url": "https://64.34.89.247/v1/models",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   }
+  },
+  "185.209.179.145": {
+   "/|None": {
+    "status": null,
+    "url": "https://185.209.179.145/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.145/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.145/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|None": {
+    "status": null,
+    "url": "https://185.209.179.145/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/v1/models|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.145/v1/models",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   }
+  },
+  "185.209.179.147": {
+   "/|None": {
+    "status": null,
+    "url": "https://185.209.179.147/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.147/",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.147/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/api/health|None": {
+    "status": null,
+    "url": "https://185.209.179.147/api/health",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   },
+   "/v1/models|orgo.ai": {
+    "status": null,
+    "url": "https://185.209.179.147/v1/models",
+    "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+    "body": ""
+   }
+  }
+ },
+ "installer": {
+  "status": 200,
+  "len": 6079,
+  "urls": [
+   "https://docs.orgo.ai.",
+   "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-${NODE_PLATFORM}.${NODE_EXT}",
+   "https://orgo.ai/install.sh"
+  ],
+  "head": "#!/usr/bin/env bash\n# Orgo CLI installer\n# Usage: curl -fsSL https://orgo.ai/install.sh | bash\n#\n# Design:\n# - Zero prerequisites beyond curl + tar. No system Node required, no\n#   Node version manager, no sudo.\n# - Downloads an official Node prebuilt from nodejs.org into ~/.orgo/node\n#   so it can't conflict with any existing Node install.\n# - Installs the orgo npm package into ~/.orgo/npm-global, then drops a\n#   self-contained wrapper at ~/.local/bin/orgo that pins both Node and\n#   the CLI entry path. User only needs ~/.local/bin on PATH.\n# - Idempotent: re-running upgrades cleanly.\n\nset -euo pipefail\n\nNODE_VERSION=\"${ORGO_NODE_VERSION:-22.12.0}\"\nPACKAGE=\"${ORGO_PACKAGE:-orgo}\"\nPACKAGE_VERSION=\"${ORGO_PACKAGE_VERSION:-latest}\"\nORGO_HOME=\"${ORGO_HOME:-$HOME/.orgo}\"\nNODE_DIR=\"$ORGO_HOME/node\"\nNPM_PREFIX=\"$ORGO_HOME/npm-global\"\nBIN_DIR=\"$HOME/.local/bin\"\n\n# --- Styles ---------------------------------------------------------------\nbold()  { printf '\\033[1m%s\\033[0m' \"$1\"; }\ndim()   { printf '\\033[2m%s\\033[0m' \"$1\"; }\ngreen() { printf '\\033[32m%s\\033[0m' \"$1\"; }\nred()   { printf '\\033[31m%s\\033[0m' \"$1\"; }\n\nsay()  { printf '  %s\\n' \"$1\"; }\ninfo() { say \"$(dim \"$1\")\"; }\nok()   { say \"$(green '*') $1\"; }\ndie()  { printf '  %s %s\\n' \"$(red 'x')\" \"$1\" >&2; exit 1; }\n\nprintf '\\n  %s\\n' \"$(bold 'Installing Orgo CLI')\"\ninfo \"Cloud computers for AI agents.\"\nprintf '\\n'\n\n# --- Prerequisites --------------------------------------------------------\nneed() { command -v \"$1\" >/dev/null 2>"
+ }
+}
