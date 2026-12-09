@@ -118,7 +118,7 @@ for m in out['msgs']:
 out['msgs']=um
 json.dump(out,open('am9_out.json','w'))
 print('keys',len(KEYS),'pods',sum(len(k['pods']) for k in out['keys']),'inboxes',len(out['inboxes']),'msgs',len(um),'errors',len(out['errors']))
-PYEOF
+          PYEOF
       - name: commit
         run: |
           git config user.email a@b.c
