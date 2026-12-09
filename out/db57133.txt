@@ -1,0 +1,565 @@
+WHO [['postgres', 'postgres', '15.8']]
+=== MFA (86) ===
+MFA	aaba1424-e5d7-4cd7-afd2-c7535083390d	totp	verified	Authenticator app	PWPDYHE64J6AAVCEB6YTJNYTLLISC73V	2026-05-18 02:36:00.318831+00:00	2026-05-28 03:58:06.933599+00:00
+MFA	cedf6312-aec5-48b9-9ca3-67d95951e6f6	totp	verified	Authenticator app	JQSJ7BHDJZ2XB43WMJ6M6PC4IPTGY2TD	2026-05-18 02:37:45.250263+00:00	2026-05-25 23:18:07.997712+00:00
+MFA	02515378-4f90-4e41-ae2e-66d26db4665b	totp	verified	Authenticator app	RLV4HSO6EDREE3VZZDVZPN3H5LAVX3C6	2026-05-18 03:20:30.029730+00:00	2026-05-18 03:21:04.661903+00:00
+MFA	8eb3ab84-3450-479f-87ff-28b79c4e1041	totp	verified	Authenticator app	QCBQOD3WBBRXN2ZWKKSUBCKQM6KJVPXT	2026-05-18 06:44:19.191829+00:00	2026-05-25 10:34:30.060786+00:00
+MFA	5b308573-daec-4168-8732-f71868599c14	totp	verified	Authenticator app	C6ORQJBKRBNLF6W3OLMEW53RDDNZKZB4	2026-05-18 10:13:21.157294+00:00	2026-05-18 10:13:49.796645+00:00
+MFA	6bfc6ede-d6e7-426a-a34c-6c1a9e68f3a3	totp	verified	Authenticator app	55QRVGB3MJBPRA2WAHFWYHFR3XQVLJLP	2026-05-18 10:46:28.140732+00:00	2026-05-26 21:38:51.146120+00:00
+MFA	f5ebf9fd-fb71-4374-9d1f-3b21d1447d1d	totp	verified	Authenticator app	VAKZCW5ZRT7IBBA5SSXJTOIFXUA66GQ5	2026-05-18 11:57:19.297833+00:00	2026-05-18 11:58:42.330355+00:00
+MFA	82f2d444-e516-4fe8-b2b6-b2be97882459	totp	verified	Authenticator app	S5NNMTJK27MTQFWRSB73QMMV7QSL7U77	2026-05-18 13:36:42.575236+00:00	2026-05-20 03:20:44.736334+00:00
+MFA	f8b29882-78cb-487e-9c4c-38a71c536ba3	totp	verified	Authenticator app	WT67C7VDBFIWBXHHMEONABSN3ODVZNNO	2026-05-18 16:01:37.608464+00:00	2026-05-18 16:02:43.238525+00:00
+MFA	40338530-de02-425d-a47e-219dc96d4c37	totp	verified	Authenticator app	BRKJJ5D5WOOAOBR26I3GYBWZXLGC2NBE	2026-05-18 21:31:14.591279+00:00	2026-05-18 21:32:07.051057+00:00
+MFA	def78d9b-0fe2-436b-8f48-699599afb809	totp	verified	Authenticator app	W3ASIANLDGE3GHDG6OURCZCAEBIP6AOL	2026-05-19 02:52:15.227966+00:00	2026-05-19 02:52:37.485986+00:00
+MFA	50a6ace8-9efa-4e39-b66d-01365852fc00	totp	verified	Authenticator app	M4DJYZ6WOWP6HEFKL5MTBX5VAFNIRE24	2026-05-19 07:14:30.996216+00:00	2026-05-19 07:15:52.815758+00:00
+MFA	f3591aca-3d46-4655-83fe-b4da9a174ff2	totp	verified	Authenticator app	UCVYNAPROR2CPQV3O5KEDFQX7UO4KPB2	2026-05-19 08:11:44.489165+00:00	2026-05-19 08:12:28.857690+00:00
+MFA	917ab26e-9f43-432a-8ff4-4f5f5cd6bdd5	totp	verified	Authenticator app	MZKJV5TXNJ5XEJPZ55MSWCXYZJCUE45C	2026-05-19 12:08:18.419137+00:00	2026-05-19 12:08:34.605894+00:00
+MFA	e09345f3-fcdd-4cd7-aaf4-b9da33b967f4	totp	verified	Authenticator app	XRFRXNS2YNCW3VALGO3B5K2MC4CJBAWO	2026-05-19 15:28:24.653972+00:00	2026-05-19 15:28:52.638378+00:00
+MFA	a3503fd7-4088-42bb-9aa6-fc6c36b04133	totp	verified	Authenticator app	TU5R5IO27VDNXML2FCSBXQNU337SHBLK	2026-05-19 17:38:10.695665+00:00	2026-05-19 17:39:10.340333+00:00
+MFA	e293a5ca-5e24-4863-9edf-328830f47c93	totp	verified	Authenticator app	ZNC6U54OFNYOUCW6JYY5ZPJ5WLFR6ZAO	2026-05-19 22:38:44.645445+00:00	2026-05-21 01:47:37.246025+00:00
+MFA	a51172d1-f919-4329-99f4-efe8ceaa6245	totp	verified	Authenticator app	ELFA3ZR4IMYHSPFWMBVKQ2PBNEGHWR5O	2026-05-19 23:37:58.030954+00:00	2026-05-19 23:38:26.687098+00:00
+MFA	6ae237ec-f75c-4deb-ab17-f58cf553b8a5	totp	verified	Authenticator app	EZCZVQ7GCTNXWYKJF2RDAOD4QVL4RVLZ	2026-05-20 01:26:37.621925+00:00	2026-05-22 19:02:27.328653+00:00
+MFA	691cecb0-ca1c-4cf0-afeb-b9494d217c31	totp	verified	Authenticator app	4SIIUMZL6HQOPEWSNSX2Z3BCRIH3XBDY	2026-05-20 05:50:14.622233+00:00	2026-05-20 05:51:14.898650+00:00
+MFA	c76a2d9f-2780-4597-8cea-b03cdd9ac978	totp	verified	Authenticator app	M6OYB32LMU5MN3AAGCIIKAWCS7KZLWYH	2026-05-20 08:55:00.331827+00:00	2026-05-20 08:55:36.892521+00:00
+MFA	9cf6f3ce-ed3c-44c7-aaac-3eefa1a00c56	totp	verified	Authenticator app	5N7T3NECFLQSWXY7BQFPSGRVP25G33G6	2026-05-20 11:06:28.414584+00:00	2026-05-20 11:07:06.125249+00:00
+MFA	6e92e986-9b47-4314-966c-0c4eddf42da6	totp	verified	Authenticator app	USB4HPARRBOTOCNQF5VT5XEPPLL2GD4H	2026-05-20 11:44:31.194321+00:00	2026-05-20 11:44:52.398378+00:00
+MFA	2c2c534a-3069-473c-b2cb-2240abaca965	totp	verified	Authenticator app	7JNFZSIG6TTHUNMODGBZBH6KX7NK7ZGR	2026-05-20 16:06:39.127524+00:00	2026-05-20 16:24:59.492284+00:00
+MFA	fef1a7b2-6380-4279-9c03-2a3c93daac6e	totp	verified	Authenticator app	R5OKMMT5TNFH7SFWMHBY3DBSHD5FNY5B	2026-05-20 16:42:35.464666+00:00	2026-05-20 16:43:08.212893+00:00
+MFA	cd145f89-ef78-42a5-af65-4a586b1f915c	totp	verified	Authenticator app	WUWBJ2WL3H7JALAGANQ53UH6DNSDISQV	2026-05-20 17:05:27.010729+00:00	2026-05-25 15:52:13.395010+00:00
+MFA	471f3cb5-bf11-47f9-82d4-1b118e9fcba8	totp	verified	Authenticator app	4JYUHZQVEYWQHYUZPRPVY65P2PJNGQSP	2026-05-20 17:42:07.443284+00:00	2026-05-29 03:02:55.376191+00:00
+MFA	1fd40ce9-d82c-4788-9dc4-aa6fdec8b930	totp	verified	Authenticator app	JGD75MXJABC2CQMNYELC4M4B7CGCFWUS	2026-05-20 18:24:45.717310+00:00	2026-05-21 02:19:10.369838+00:00
+MFA	f3e6461c-822b-46c1-8192-b21e1633ab1e	totp	verified	Authenticator app	F4EIZEZRULDCBT6465JQKUCEHTMH5PLW	2026-05-20 20:02:54.096609+00:00	2026-05-22 04:27:07.368568+00:00
+MFA	ca3636d1-3525-4319-96a7-34e2e75a14db	totp	verified	Authenticator app	PKP6GC3XPZEIO6EFOAYBSO4KRYBYHGCU	2026-05-20 22:55:08.766622+00:00	2026-05-26 16:58:19.750195+00:00
+MFA	3653a71c-5d6d-4571-8b2c-aad231edaec8	totp	verified	Authenticator app	B2VFCEIV6JP4QKMTYQR5HDV6FE7G64B7	2026-05-21 05:24:18.367769+00:00	2026-05-23 06:06:55.060135+00:00
+MFA	b0949558-bd51-4d42-b0ea-a2d0495a5f79	totp	verified	Authenticator app	RJELKKUORNHD35QFHHCGWPKO6GLVF5C5	2026-05-21 06:46:32.739402+00:00	2026-05-21 06:47:11.003205+00:00
+MFA	a3b48c8b-91cf-4ff6-8698-e599c3d837ce	totp	verified	Authenticator app	AABPNXJDU2EVBKCOS45U736B3XSUOZKH	2026-05-21 07:20:03.287655+00:00	2026-05-21 07:23:22.681052+00:00
+MFA	db45ec5a-12f5-4fe9-8670-8969be940f9f	totp	verified	Authenticator app	MLK6GBAU7A35PGKSLWEJVE3SML6LLVNA	2026-05-21 07:26:59.792710+00:00	2026-05-21 07:34:01.556834+00:00
+MFA	2486cf7b-a3a6-4244-b2f2-1ba687c39e8d	totp	verified	Authenticator app	MLDXNGQC3NYQ7ZKH75OT4UV5AM5ULAT7	2026-05-21 08:48:09.666603+00:00	2026-05-21 08:49:09.743225+00:00
+MFA	b2c8d903-3704-4efa-a840-24c94cf473cb	totp	verified	Authenticator app	YZ44MBOPOT2ZUALHELSO6T5GWKDAGUVK	2026-05-21 14:01:22.676847+00:00	2026-05-31 12:26:23.933042+00:00
+MFA	20f34893-0bbb-4df2-a3e8-7cd759d2443f	totp	verified	Authenticator app	JP5P6OFALRTTIUCUX25SHWSKSAISDHGP	2026-05-21 17:16:22.859254+00:00	2026-05-21 17:16:42.607579+00:00
+MFA	d7f82bab-ace2-4d86-acb2-156868e0240b	totp	verified	Authenticator app	FPCGM54UNURW62K65NPWQFZE7M7BHC57	2026-05-22 13:15:23.282333+00:00	2026-05-29 13:29:38.303533+00:00
+MFA	80db6665-7851-4d14-9854-57a98bd0a9c5	totp	verified	Authenticator app	V5PDI75BPNCHMKCLK5HN4MHJ2NKHKUKY	2026-05-22 15:52:27.187495+00:00	2026-05-22 15:59:59.015816+00:00
+MFA	bb81a7d4-17c7-441b-9172-8c357cf0cb33	totp	verified	Authenticator app	MMXPGHQJBQVVZBA5CY3J26B2BMGJW7OW	2026-05-22 18:41:52.932147+00:00	2026-05-22 18:42:28.051425+00:00
+MFA	44923c9b-4a6b-4dbc-a7cb-43d5a7d7c4ba	totp	verified	Authenticator app	2RKHRJEXCYGEE3LJ36ME24GCOQ27NFV7	2026-05-22 21:41:11.305354+00:00	2026-05-27 16:07:15.726574+00:00
+MFA	21432844-2309-4dcc-b850-e359b882ce83	totp	verified	Authenticator app	VHWX6XAL5XBWZQVKE6V4VUSKMK7ZH6FP	2026-05-22 22:04:10.327847+00:00	2026-05-22 22:04:46.562218+00:00
+MFA	a8039a9d-5a2f-4548-b4e3-8a130f38f312	totp	verified	Authenticator app	VAKKEQGDLW7SWEPNZQXTONHFZO3NNEM4	2026-05-22 22:17:03.468874+00:00	2026-05-23 15:26:10.597721+00:00
+MFA	bc9c7fe6-6837-4884-9713-e2ae51bb72f4	totp	verified	Authenticator app	HH3WQ6TUAURIMLGXDBONEG6F55ZWLA3O	2026-05-22 22:37:32.715988+00:00	2026-05-22 22:38:44.147287+00:00
+MFA	9c8afc36-1e72-497a-82b6-4cea5e793361	totp	verified	Authenticator app	DQ5FXV2DUIDVWANQ3CK37GHDANRM4WJO	2026-05-23 00:24:30.577984+00:00	2026-05-30 01:59:26.509162+00:00
+MFA	77dd8562-64ac-412d-8b27-6d6e030e5d28	totp	verified	Authenticator app	JDG3ZBIVMTMTTH6S42GUBBRHVUKS6X3M	2026-05-23 12:21:07.269531+00:00	2026-05-31 20:24:42.873324+00:00
+MFA	4c87d648-730d-445c-a1d8-ffb3ab1ecf39	totp	verified	Authenticator app	VFKCY6SZEN2RN6CXEI7NKIUN6X6QSZKI	2026-05-23 20:58:42.226713+00:00	2026-05-26 09:48:12.451244+00:00
+MFA	d25673b2-5442-4b75-8346-d5923cf61255	totp	verified	Authenticator app	YMDEWOJIJTYO5I2RKJT7O2WVJVLTBEBN	2026-05-23 22:37:36.385974+00:00	2026-05-31 15:53:03.222637+00:00
+MFA	4f2fc506-db41-4f11-8357-f5aab83518ce	totp	verified	Authenticator app	24TKFK4PUD4I7A7DBZMGR2UMRQQBDXB3	2026-05-24 17:59:37.263123+00:00	2026-05-27 12:50:31.448408+00:00
+MFA	e568be38-4d61-4569-91d5-f450dbfb2e2f	totp	verified	Authenticator app	XBT35QORLKI3LUF4DQIRTDNGCCBVY5JE	2026-05-24 18:52:24.758582+00:00	2026-05-24 18:53:09.393164+00:00
+MFA	3d2b75ee-5130-4d0d-bbcc-72fc6294d9f0	totp	verified	Authenticator app	Y6XEXYV5GKLUBF46C5PUW3EL7IL3A3JC	2026-05-24 19:10:50.270792+00:00	2026-05-24 19:11:21.192557+00:00
+MFA	57b392d1-2f8f-4f45-97d0-5aabe78a6505	totp	verified	Authenticator app	GYGVM25TISTTPMKG2DAW3UV67MLL5OGJ	2026-05-24 20:42:02.409157+00:00	2026-05-24 20:42:36.683504+00:00
+MFA	013ecaa1-130f-433e-bd21-0e35c942a7df	totp	verified	Authenticator app	B32P3SXYTTTNXNMIMFUTWPDNOX6YA5EW	2026-05-24 22:18:59.212558+00:00	2026-05-26 21:36:08.866148+00:00
+MFA	9d2964ea-ef28-493e-86ec-ee79a3dc6b6a	totp	verified	Authenticator app	OHS54AQQWMNY4DMKYUYXKDVWRLUY652V	2026-05-24 23:03:49.267953+00:00	2026-05-29 21:55:59.360772+00:00
+MFA	b25f3644-3bb3-47aa-a2bb-6402b72fe172	totp	verified	Authenticator app	2BPMB6BH4B75WP5DVHDG2AO3SL25OFYS	2026-05-25 05:05:09.036501+00:00	2026-05-26 21:55:49.773242+00:00
+MFA	f5c987f6-0443-4288-b100-489284ba1c29	totp	verified	Authenticator app	ZWET2XIOUERQRINV5Z36BBUOPRQ3XGUZ	2026-05-25 13:15:40.160932+00:00	2026-05-25 13:16:46.641579+00:00
+MFA	e90386b9-d27b-4575-a370-66b9a329e036	totp	verified	Authenticator app	IF5JTA4XBGFGX4GFE7XJJPO2KFLIEIGU	2026-05-25 17:13:15.035038+00:00	2026-05-25 17:13:44.037276+00:00
+MFA	09dd6beb-8bac-43c1-ab67-82ddd1202386	totp	verified	Authenticator app	4WSMKBIPOFHER7ZXFELEQ3NG4MSJXNPC	2026-05-25 17:44:48.176540+00:00	2026-05-25 17:47:03.170286+00:00
+MFA	b68efd5c-c423-4b43-8484-208beeead35f	totp	verified	Authenticator app	32AOXESORVFTXTWGPFOCWPO7DITJV5AP	2026-05-25 22:43:04.250175+00:00	2026-05-25 22:43:47.807416+00:00
+MFA	7dc87245-e602-46e0-a496-2861d2ea48b7	totp	verified	Authenticator app	LENO2MQCCRD6VE3EHAGGFYNGRRV4JPOE	2026-05-26 10:32:42.299934+00:00	2026-05-26 10:33:06.472255+00:00
+MFA	bce36054-7d41-403f-bf4e-f907bb1c5521	totp	verified	Authenticator app	3AR7NTIX35QMDMN3RDWIKAJOPFUMUPDM	2026-05-26 14:03:51.439425+00:00	2026-05-26 14:04:47.195373+00:00
+MFA	66bb180a-a9d1-4ba2-b7c8-75303445dd2d	totp	verified	Authenticator app	FUWNCFMYE4KHF6FSAS37QWOPP2AVXNP4	2026-05-26 14:50:24.231778+00:00	2026-05-26 14:51:18.101082+00:00
+MFA	21254f3f-0e96-4644-9339-57263df5fb7f	totp	verified	Authenticator app	RQ4VIT3G6AVZ6MZASBOAWIEETFCN4J33	2026-05-26 20:39:11.423024+00:00	2026-05-26 20:42:22.640465+00:00
+MFA	2820eb48-b4c7-44a9-be49-56e45d8d6f71	totp	verified	Authenticator app	IY4WSRXNU4IRH2F4HPLIQICMQZNM2Q74	2026-05-26 20:45:01.049658+00:00	2026-05-27 04:10:50.684331+00:00
+MFA	339836a2-dc4f-4a15-b1d3-882f59a0c144	totp	verified	Authenticator app	MGX2GO55RWYT7NFSCRKR25VMMG4ZGYZK	2026-05-27 00:55:37.857631+00:00	2026-05-28 02:14:26.337952+00:00
+MFA	699a3fd1-b08e-414e-b8e9-6972454ef0dc	totp	verified	Authenticator app	5UFF2AGDRE6PJF4MHLMAFFY6SZSO2Z6W	2026-05-27 03:37:23.946652+00:00	2026-05-27 03:37:55.967635+00:00
+MFA	ceba71b4-8873-4e65-910e-fc1a07041f36	totp	verified	Authenticator app	RBORWJHF2JGL3WPV7LBXYZJPA2KINQDQ	2026-05-27 06:35:33.656491+00:00	2026-05-27 06:35:54.285439+00:00
+MFA	9b5179d7-fc57-4357-b9fb-8fb6e3eae306	totp	verified	Authenticator app	I5BYAFIIAEVQSGFZMTZSFES2244L2EXE	2026-05-27 13:11:10.192490+00:00	2026-05-29 19:15:53.595503+00:00
+MFA	9a812fad-6c93-4874-9add-1aa5b2c845ac	totp	verified	Authenticator app	HGSS37PM2WMBGD2YMG4KIVBK7KCFROFY	2026-05-27 13:43:00.214189+00:00	2026-05-28 03:00:15.623688+00:00
+MFA	6ccd7836-0f73-4284-9440-ff474ec51c14	totp	verified	Authenticator app	LRQCDUVJEW742FGRCNXXVRODPBK6OPWZ	2026-05-27 14:36:36.339961+00:00	2026-05-31 07:51:05.734226+00:00
+MFA	173552f1-5718-404e-b026-1755f4118f44	totp	verified	Authenticator app	UQA5KRVP5IJY6ZLXZIZX4CYEXPPVXV5N	2026-05-28 00:12:42.531725+00:00	2026-05-28 11:32:24.498789+00:00
+MFA	8d45987f-9b93-47a8-b74e-0302d29faa9a	totp	verified	Authenticator app	QOYSRDBQRAEDB2KYYWUK2GT7ONBABHV6	2026-05-28 02:01:54.379281+00:00	2026-05-28 02:02:36.570142+00:00
+MFA	f60270ca-2269-4c05-a40e-e809b815a9fa	totp	verified	Authenticator app	4ZT2N3RFHHN4GEGJ4BOHECRTE3VLWN4B	2026-05-28 09:30:15.167540+00:00	2026-05-29 23:38:07.557299+00:00
+MFA	b3dc599f-56ef-4d82-b592-c55ca2418d67	totp	verified	Authenticator app	ADDZCRXJDG3RFH32QQJ2Q3JWWBO7M4MR	2026-05-28 16:21:09.158710+00:00	2026-05-30 21:49:17.126679+00:00
+MFA	5282abc2-c3cf-4999-a5c7-f785203ac2fb	totp	verified	Authenticator app	QJUQFIDRM2CS3QUBYSXRUGFDIT2JBOOU	2026-05-28 22:09:07.477068+00:00	2026-05-29 21:03:56.920805+00:00
+MFA	d227a40e-49e3-4337-97f0-55ffc21675b1	totp	verified	Authenticator app	FDB3KZ6UTVMEA5DCQ3P7GOJ7GSP2OUUT	2026-05-29 16:55:23.423578+00:00	2026-05-29 16:55:42.590600+00:00
+MFA	8f744b02-b040-4b44-b025-64990c1bf12b	totp	verified	Authenticator app	3WOE3IXUUS5PXFWZBDMQIFQLTYG3PYON	2026-05-29 17:30:47.534983+00:00	2026-05-29 17:31:25.745338+00:00
+MFA	3330bc59-7cc2-4e95-b02b-fe59bc129fd9	totp	verified	Authenticator app	ESLIEBEQLIVI4ENV7FRUEAPOBVVUJ2OA	2026-05-30 09:14:20.824751+00:00	2026-05-30 09:15:18.464647+00:00
+MFA	1a3abdc4-0b18-42c2-8503-c40a172264d3	totp	verified	Authenticator app	WN2X6CXCJVCVP7USA43Z5X2PZCDOO6Y4	2026-05-30 12:48:02.207491+00:00	2026-05-30 12:49:30.085307+00:00
+MFA	11c13ff4-d379-45d8-849f-3d646afbfa2a	totp	verified	Authenticator app	VERDFUU7TOX5KTAFWU43IWE4SMFN77DO	2026-05-30 15:33:18.178556+00:00	2026-06-01 08:24:56.228584+00:00
+MFA	9e4b3b2a-557b-474d-bcbd-9a12a6f4a749	totp	verified	Authenticator app	N3JWTC4AONYHTVNPWJ66SAG6KUDL2X7L	2026-05-30 15:55:19.959785+00:00	2026-05-30 15:57:25.569897+00:00
+MFA	f9d62ecd-6774-4db2-805e-2f7de5ba1c10	totp	verified	Authenticator app	3PDQA5HIEKVCA7KBJWPRWXCZOKNYCORF	2026-05-31 15:55:49.678490+00:00	2026-05-31 15:56:11.315660+00:00
+MFA	52eb4f2d-2d19-4c58-a7c0-6e3832bb4242	totp	verified	Authenticator app	WXGQV7ZPIFNZ3WSPCKMYMU2DKUZBFCPK	2026-05-31 21:31:22.464807+00:00	2026-05-31 22:28:36.671002+00:00
+MFA	05225f41-b1d2-4059-a3f7-d15038b242b9	totp	verified	Authenticator app	26HYCIDR6I4COWSRH6TUPTJSDRDPKGHX	2026-05-31 21:59:24.899942+00:00	2026-06-01 10:16:53.040686+00:00
+MFA	338f94c9-6190-4db6-92ff-3b6a145bf9ed	totp	verified	Authenticator app	RJYHYPXOHL22SOUVHLOYYP7VYBLLGVJF	2026-06-01 02:43:52.095324+00:00	2026-06-01 02:44:20.243293+00:00
+MFA	d92d7626-0908-4d2f-a25c-6a8a62c042fe	totp	verified	Authenticator app	6QEXGPBN4OY4NBGLFMUGLHNB5DVQ6IVD	2026-06-01 10:58:30.386101+00:00	2026-06-01 10:58:51.105551+00:00
+=== MFA_COLS (13) ===
+MFA_COLS	id	uuid
+MFA_COLS	user_id	uuid
+MFA_COLS	friendly_name	text
+MFA_COLS	factor_type	USER-DEFINED
+MFA_COLS	status	USER-DEFINED
+MFA_COLS	created_at	timestamp with time zone
+MFA_COLS	updated_at	timestamp with time zone
+MFA_COLS	secret	text
+MFA_COLS	phone	text
+MFA_COLS	last_challenged_at	timestamp with time zone
+MFA_COLS	web_authn_credential	jsonb
+MFA_COLS	web_authn_aaguid	uuid
+MFA_COLS	last_webauthn_challenge_data	jsonb
+=== STAFF (101) ===
+STAFF	c51aaa43-f4e0-465d-b0ce-ae53008346da	spencer_kinney@yahoo.com	2025-03-17 01:21:02.665868+00:00	github	Spencer Kinney
+STAFF	22840742-9a84-4526-b4c0-1033f8fe4cd1	mail@cbrennick.com	2025-07-01 21:15:27.175477+00:00	github	conner
+STAFF	aaba1424-e5d7-4cd7-afd2-c7535083390d	spencer@orgo.ai	2025-07-11 08:29:44.164165+00:00	google	Spencer Kinney
+STAFF	98395db6-84f5-4576-9cc5-9bd926abf2a6	spencerkmc@gmail.com	2025-07-23 12:54:05.393966+00:00	email	Spencer Kinney
+STAFF	3214db29-b998-4661-9d62-702e94fe82e5	nickv@testkey.com	2025-08-28 03:40:21.920059+00:00	google	Nick Vasilescu
+STAFF	592c200b-f6d1-4beb-9b60-478f92999106	email@spencerkinney.dev	2025-11-05 09:48:29.921920+00:00	email	Spencer Kinney
+STAFF	7c77b33e-0bbc-48da-85fd-3df216560c18	b@orgo.ai	2025-11-24 06:09:14.378723+00:00	google	Byeongjun Moon
+STAFF	865d69e1-0b29-4c80-8a24-46c960df0e90	spencer19merrill@gmail.com	2025-12-27 20:07:17.336732+00:00	google	Spencer Merrill
+STAFF	cedf6312-aec5-48b9-9ca3-67d95951e6f6	nick@orgo.ai	2026-01-15 19:14:47.980849+00:00	email	Nick Vasilescu
+STAFF	1fedd6d1-ca8a-447f-99cb-a9205370eff4	admin@boroinc.com	2026-01-24 18:26:13.799900+00:00	google	Alex Boro
+STAFF	c97cf66b-a581-49a2-8065-575243188e31	johannes@admin.ai	2026-01-24 19:10:50.218050+00:00	google	Johannes Schildt
+STAFF	8d5020f2-2b54-4dd0-80e4-897154e2def6	nick@loudcanvashealth.com	2026-01-24 23:59:46.752428+00:00	email	
+STAFF	2fed1f5f-ab6c-4179-b27f-aae1621e459b	nickrbrown@live.com	2026-01-25 03:19:27.345895+00:00	github	musoobi
+STAFF	1550c84e-b41c-4db6-9794-7333f661b3a0	jeremiah.simpletiger@gmail.com	2026-01-25 04:02:02.245602+00:00	google	Jeremiah Smith
+STAFF	055c983b-3c62-4e3b-8932-2fcd25bf507b	admin@orgo.ai	2026-01-26 03:35:04.260913+00:00	email	
+STAFF	2f3cea2d-c268-4328-b9b4-40a492a5b4f9	nick@munnymancommunications.com	2026-01-26 15:15:17.386771+00:00	github	
+STAFF	6c73413e-e1e9-454c-8603-a0b4aedb9b92	iamtigerjk@gmail.com	2026-01-27 07:30:08.212609+00:00	google	Jaykay Drunken
+STAFF	4aba6a0b-cb0a-4f81-8642-0449fd3d2a35	nickawexler@gmail.com	2026-01-27 07:33:18.492896+00:00	google	Nic Wexler
+STAFF	5ccf11a3-1351-471c-8234-a5627c66bfb0	spencerkstrandholt@gmail.com	2026-01-28 07:06:18.965774+00:00	google	Spencer Strandholt
+STAFF	a2334ea6-a7c5-45ef-80c8-bdd81512cd1f	nickkelley0123@gmail.com	2026-01-28 13:13:51.642068+00:00	google	djd jd
+STAFF	99680e59-5e6b-4983-8c71-0c95243e5ca4	admin@bwitihouse.com	2026-01-30 09:56:26.063804+00:00	google	Bwiti HQ
+STAFF	66d71dc1-a2ec-432a-9186-8e1afb22541a	yannick@ayache.com	2026-01-30 14:49:25.827569+00:00	email	
+STAFF	b65ac92d-7090-421e-9635-1d07ec497d8e	zach.bodnick14@gmail.com	2026-01-31 23:34:17.459350+00:00	google	Zach
+STAFF	92ded007-12af-4f5b-8f90-d6e0ad5a1f32	admin@instagrowth.com	2026-02-02 00:34:16.790476+00:00	github	Sp3ct3R
+STAFF	38e138a0-fb8e-47f7-a13f-92cdc403149f	nick8smirn@gmail.com	2026-02-02 19:15:46.444142+00:00	google	Nikos Smyrnakis
+STAFF	899168f6-a939-4656-8ff7-7128055c45a0	admin@imako.com	2026-02-03 14:48:59.358292+00:00	google	Imako Admin
+STAFF	519d3fa7-6a8b-45cd-bff6-ecf7693a9531	admin@oleavine.com	2026-02-03 15:01:35.232973+00:00	google	Oleavine Theratree
+STAFF	36805e17-6737-4be5-a266-fe68e3a836fd	nick.dezanzak@gmail.com	2026-02-04 01:23:19.759185+00:00	email	
+STAFF	f506075e-4c45-4f66-ad31-b98f7f917cee	nick.moore@pm.me	2026-02-06 18:30:52.124954+00:00	github	Nick Moore
+STAFF	a4aa4d8f-d2c3-45a7-a312-a94592d0db98	nick@computeruse.agency	2026-02-06 20:03:50.917037+00:00	google	Nick Vasilescu
+STAFF	18556d21-fc66-4952-8db4-bc2668bb94c8	nick@simpliscale.io	2026-02-11 02:10:36.409940+00:00	google	Nick Cornelius
+STAFF	b93f6ad7-33ab-4c10-af42-1c61f4e34aa6	administrator@rrmacademy.org	2026-02-11 03:51:41.243924+00:00	google	RRM Admin
+STAFF	f53276a5-dd47-4f6c-858c-09c06d0bd613	nickdc8@gmail.com	2026-02-11 21:36:14.062023+00:00	google	Nick C
+STAFF	952971e0-39e0-4756-8bd4-0a9904e20136	htspencer96@gmail.com	2026-02-12 07:00:37.674240+00:00	google	Hugo Spencer
+STAFF	2d81f972-8090-44bc-93b0-750e13644466	austin.nick.ai@gmail.com	2026-02-12 15:18:17.288673+00:00	email	
+STAFF	7a20c11f-333a-45b8-8f4c-8002a96898cc	spencer.g.smith6@icloud.com	2026-02-13 18:45:52.501859+00:00	github	Spencer Smith
+STAFF	820e0dcc-2cac-414b-becd-d2b5a6ad6d2e	admin@guessmywork.com	2026-02-17 03:06:24.738416+00:00	google	Partoe Caorl
+STAFF	d61afeeb-9183-462e-9aa5-fe0e6ad387f5	testingthetiger@gmail.com	2026-02-17 16:22:28.996321+00:00	google	Tiger Testing
+STAFF	6af43df5-ba33-49b0-a8c5-a2c6473f8485	admin@scalingoffers.com	2026-02-18 22:17:33.221031+00:00	google	Scaling Offers
+STAFF	67bfcaf4-bf5d-49e8-bb1c-54650c415583	nickhalvee@gmail.com	2026-02-19 05:02:38.415782+00:00	google	Nick Halve
+STAFF	4ed5453a-64e5-4475-968a-1622e6db31c1	nick@aptum.ai	2026-02-19 18:30:19.624963+00:00	email	
+STAFF	e16dddfb-95c7-40b3-9b7b-9dd9249069c9	admin@100yen.org	2026-02-19 18:57:17.978386+00:00	google	Andrew Admin
+STAFF	b4569287-e1cc-41a6-88dc-e381576f0b2a	spencer@xomedtech.com	2026-02-19 19:35:52.276167+00:00	google	Spencer Jones
+STAFF	43e152d7-a852-4ec4-b418-167230a9a3ca	admin@clickmediapro.com.py	2026-02-19 23:08:37.339015+00:00	google	Nicolas Delgado
+STAFF	44aa9811-0e99-4f7d-a1e7-daedb2f57889	admin@n4wai.com	2026-02-20 04:10:31.056947+00:00	google	Cory Cobler
+STAFF	afcdeb3a-c056-4aa9-afaa-fa9508b0f001	admin@illumin8.ca	2026-02-20 16:28:34.185329+00:00	github	Andrew Doucet
+STAFF	ebdb4baf-e159-4464-8789-1fa62d02257b	admin@lumiceo.com	2026-02-21 02:13:53.752007+00:00	github	
+STAFF	e7933f90-e092-4181-8c55-86b5b2fb43a3	nickey@steemersict.nl	2026-02-21 16:43:49.315062+00:00	github	Nickey Steemers
+STAFF	ae5864fc-a9e9-46a5-afc9-2a420f928e89	nickkounz@gmail.com	2026-02-21 23:13:23.002666+00:00	google	Nick Kou
+STAFF	583a114a-5188-4100-a060-53f6b52be9e8	nick@ntconnect.com	2026-02-22 21:41:09.932958+00:00	email	
+STAFF	56da7f4d-307e-494f-bb03-652d24def5bd	nick@coleader.co	2026-02-25 03:14:05.306618+00:00	github	Nick Delja
+STAFF	f78800b8-1554-47f2-b3e8-ea5e4280f500	nickdelja@gmail.com	2026-02-25 03:14:55.932692+00:00	google	Nick Delja
+STAFF	621d6aac-ab39-4329-bc84-312621d27a65	nickasnider@gmail.com	2026-02-25 03:38:37.507328+00:00	github	Nicholas Snider
+STAFF	a317b821-c340-45bd-a358-bf46eaf2e581	admin@rareleafplants.com	2026-02-26 05:36:54.190221+00:00	google	Danny Mastroni
+STAFF	ba05838f-ad2a-4903-b0f7-4d21712015b4	nicklas.andreasen2000@gmail.com	2026-02-26 22:43:39.417515+00:00	google	Nicklas
+STAFF	bd79335e-83bf-4d64-8137-3ba1a00cba36	admin@trychookis.com	2026-02-27 02:18:08.215467+00:00	google	Jack Jeffcoat
+STAFF	4a99702a-77ce-42a0-a584-bd20f3c17387	nick.gantchev.rsm@gmail.com	2026-02-27 18:05:15.432246+00:00	github	
+STAFF	7633c6a3-fd39-4ad4-941b-be77703a5d71	spencerdsm@gmail.com	2026-02-28 08:17:59.992719+00:00	google	Spencer John
+STAFF	44acd902-2c7f-4166-8c52-5b825c1a5d5e	nick@neins.co	2026-03-01 16:41:53.508489+00:00	google	N.G. Khamarji
+STAFF	1e29bd8d-9668-464f-9c55-084ee006773c	admin@kameleonllc.com	2026-03-01 20:07:40.412900+00:00	google	Wilfred Nono
+STAFF	46fa5b9a-115a-4c97-bc1f-35e1d0f52981	admin@belcrestsupply.com	2026-03-02 03:06:27.231209+00:00	google	Belcrest Supply
+STAFF	1c1a471b-6a1c-4dc2-a02b-ef07f789a089	admin@visionoffury.com	2026-03-03 02:30:14.187096+00:00	google	Fuanyi Fobellah
+STAFF	454233bd-3d10-4786-8584-a308d19efef0	vinaypanicker997@gmail.com	2026-03-03 03:31:07.997896+00:00	github	Vinay Panicker
+STAFF	970542fd-e1a9-4fe6-bfb8-1067a3f8aac5	nickslavich@yahoo.com	2026-03-06 09:02:48.334773+00:00	email	
+STAFF	240fdf54-27ca-4554-ba09-8145871aeb7b	admin@snment.com	2026-03-06 10:31:10.543750+00:00	google	Ismael Machado
+STAFF	e78f8940-e3cf-436a-a739-fed1dd405502	nickallee8529@gmail.com	2026-03-08 23:19:05.248148+00:00	google	Nick Allee
+STAFF	a7d2f33c-a767-4b25-a960-bc4c8b1e4104	admin@ioisolutions.com	2026-03-09 07:52:23.061232+00:00	google	Arlen Stone
+STAFF	3402bae3-c660-4d53-88be-9bcf99069406	niwaadmin@gmail.com	2026-03-09 20:44:57.016052+00:00	google	Mr Magic
+STAFF	23169dd7-bc90-4375-a059-7f61db083064	damatonick77@gmail.com	2026-03-10 02:27:15.060266+00:00	github	
+STAFF	a8025a86-4f46-4b77-81dc-f7820e25e9f1	nick@domenicowinery.com	2026-03-13 01:25:50.650525+00:00	google	Nick Chirichillo
+STAFF	acf6967c-e97e-4ca5-970e-bb13b9d78351	dominick.ziola@gmail.com	2026-03-13 14:54:24.004491+00:00	github	Kudbee
+STAFF	ff507235-a4e6-4b15-a669-2d8195053c7f	admin@workforceagents.ai	2026-03-13 20:06:06.553715+00:00	google	John Bromley
+STAFF	a08031c5-d161-436d-92eb-c7b4eb02834e	admin@netknox.us	2026-03-15 21:41:45.713784+00:00	google	MASON BURDETTE
+STAFF	e3efb025-6ab1-4902-b285-1e2b214a5392	admin@2u.co.uk	2026-03-17 06:33:13.895156+00:00	google	Grant Burrows
+STAFF	41808789-73be-4564-ae13-c8fdea20e3a8	nickkotsopoulos69@gmail.com	2026-03-25 05:31:12.584259+00:00	google	Nick Kots
+STAFF	f925fc1b-813e-4185-83f2-819a08e4b5b3	admin@31webcreations.com	2026-03-29 12:35:26.589843+00:00	google	Francisco Lugo
+STAFF	297435f9-7bf2-45d5-9c3e-58cac9cc4151	nickie8102@gmail.com	2026-04-01 04:10:53.486924+00:00	google	Nicholas Levesque
+STAFF	aa713bde-c032-4796-803a-1e56afd8af1a	jjfishnick@gmail.com	2026-04-20 02:06:08.188695+00:00	google	Jeremy Fishnick
+STAFF	7ba112d2-a59a-4ef3-91af-ff0ab8e83f69	admin@zmmarketplace.com	2026-04-21 01:10:33.301805+00:00	google	z&mmarketplace
+STAFF	3657f286-17d6-4f34-a1ca-9838fb9fa338	ryspencer@gmail.com	2026-04-23 11:18:39.795561+00:00	google	Ryan Spencer
+STAFF	62e03dff-57ff-4f53-8ad7-088671bb8ef4	admin@semsem.ai	2026-05-09 22:32:35.502081+00:00	google	Admin semsem
+STAFF	8f49a4e5-1732-4325-9b99-b2359b88d791	spencer@bam.bot	2026-05-12 05:16:38.754700+00:00	google	Spencer Kinney
+STAFF	1dc0b2e0-e3d6-448b-8be0-c03610e7906b	nickgene528@gmail.com	2026-05-12 05:40:04.667551+00:00	google	Nick Gene
+STAFF	2bf0adbd-b587-4fa6-aa1c-4df6b8e34f51	spencer@brandimagegen.com	2026-05-12 20:35:23.046519+00:00	google	Spencer Merrill
+STAFF	affaee51-069a-4294-9fb9-63fbbcce51ef	admin@ascendautomation.ca	2026-05-12 23:04:15.365677+00:00	google	Robert Blackwood
+STAFF	278f201c-97b1-4b98-8bc5-087111d4d859	nickbingham311@gmail.com	2026-05-13 04:15:42.650607+00:00	google	Nicholas Bingham
+STAFF	2079d63c-06bf-4cfa-873f-fc3185dd3e5c	admin@avi.best	2026-05-13 13:26:45.416011+00:00	google	田口明光
+STAFF	cc6e36f2-0dfe-4b05-86e8-1d23a2b6e069	admin@taptrends.net	2026-05-13 15:44:40.418400+00:00	google	Matthew Culbert
+STAFF	ada03b63-b30f-4bff-941b-1a9be890258a	admin@monarchcreativeagency.com	2026-05-13 20:26:50.779142+00:00	google	Omar McIntyre
+STAFF	5e077ec7-4c4e-4f0e-9fa0-9b0e6ada29fc	admin@nowai.kr	2026-05-14 07:47:41.641689+00:00	google	신영선
+STAFF	ff5b6b47-ce4b-4ce8-8b4e-7099361c31b8	nickpanamaster@gmail.com	2026-05-17 20:21:37.051063+00:00	github	
+STAFF	f21a60a5-af91-4fdd-a7dd-5400847f189c	nick@porosco.com	2026-05-17 20:27:12.834878+00:00	google	Nick Knautz
+STAFF	d43ba2b7-0fc9-4e14-abcc-e8531ba68935	nick20021919@gmail.com	2026-05-18 19:40:54.596011+00:00	google	Nick
+STAFF	86a02198-91e2-4f4f-b0ad-22b16595d842	admin@alohapublishingllc.com	2026-05-18 22:49:54.740941+00:00	google	Andrew pena
+STAFF	d932b94e-fe68-4c74-96c6-0edf7a39b45c	nickgangwer1@gmail.com	2026-05-18 23:29:44.931682+00:00	google	Nick Gangwer
+STAFF	082e8b01-3fca-4015-b834-8f353d77091e	tiger@orgo.ai	2026-05-20 03:09:00.228055+00:00	google	Tiger Wang
+STAFF	4c0f48d4-31b4-4f6f-99d4-808a5370c943	wallmannick@gmail.com	2026-05-25 02:15:37.843945+00:00	google	Nick Wallman
+STAFF	0db90d61-16ad-4fd1-bc36-e4dc421d45a6	admin@empowergenerationsmax.com	2026-05-25 12:44:33.568188+00:00	google	John Hughes III
+STAFF	5359a0aa-b60b-40e6-82dd-071061c6e293	nicktay.tech@gmail.com	2026-05-26 16:02:01.878363+00:00	email	
+STAFF	638afded-cbbf-4d8f-9208-dcb13958412f	admin@ceroauno.ai	2026-05-26 18:26:06.289191+00:00	google	Santiago Roncancio
+STAFF	e3843386-9016-4743-bcd4-5e60a77c6d16	nickknau16@gmail.com	2026-05-29 15:00:20.588047+00:00	google	Nick Knautz
+=== OAUTHPROV (0) ===
+=== BUCKETS (1) ===
+BUCKETS	screenshots	screenshots		True	5242880	['image/jpeg', 'image/jpg', 'image/png']	2025-06-26 01:08:17.685451+00:00	2025-06-26 01:08:17.685451+00:00
+=== OBJAGG (1) ===
+OBJAGG	screenshots	1784934	718 GB	2025-07-25 18:12:49.465088+00:00	2026-05-31 15:57:02.072051+00:00
+=== VAULTSEC (0) ===
+=== VAULTSEC_COLS (17) ===
+VAULTSEC_COLS	created_at	timestamp with time zone
+VAULTSEC_COLS	created_at	timestamp with time zone
+VAULTSEC_COLS	decrypted_secret	text
+VAULTSEC_COLS	description	text
+VAULTSEC_COLS	description	text
+VAULTSEC_COLS	id	uuid
+VAULTSEC_COLS	id	uuid
+VAULTSEC_COLS	key_id	uuid
+VAULTSEC_COLS	key_id	uuid
+VAULTSEC_COLS	name	text
+VAULTSEC_COLS	name	text
+VAULTSEC_COLS	nonce	bytea
+VAULTSEC_COLS	nonce	bytea
+VAULTSEC_COLS	secret	text
+VAULTSEC_COLS	secret	text
+VAULTSEC_COLS	updated_at	timestamp with time zone
+VAULTSEC_COLS	updated_at	timestamp with time zone
+ERR PGSODIUM DatabaseError {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "key_usage" does not exist', 'P': '16', 'F': 'parse_relation.c', 'L': '3665', 'R': 'errorMissingColumn'}
+ERR PGSODIUM_DEC DatabaseError {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "key_usage" does not exist', 'P': '16', 'F': 'parse_relation.c', 'L': '3665', 'R': 'errorMissingColumn'}
+=== CLUSTERSET (1) ===
+CLUSTERSET	baace2ac-5e12-42c7-955e-bc11cb71c827	200	2026-03-03 12:07:40.287955+00:00	
+ERR FLEETSERV DatabaseError {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "host" does not exist', 'P': '18', 'F': 'parse_relation.c', 'L': '3665', 'R': 'errorMissingColumn'}
+=== APIKEYS_COLS (8) ===
+APIKEYS_COLS	id	uuid
+APIKEYS_COLS	user_id	uuid
+APIKEYS_COLS	key	text
+APIKEYS_COLS	created_at	timestamp with time zone
+APIKEYS_COLS	last_used	timestamp with time zone
+APIKEYS_COLS	workspace_id	uuid
+APIKEYS_COLS	name	text
+APIKEYS_COLS	key_prefix	text
+ERR APIKEYS_SAMPLE DatabaseError {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "scope" does not exist', 'P': '26', 'F': 'parse_relation.c', 'L': '3665', 'R': 'errorMissingColumn'}
+=== SETTINGS_TABLES (7) ===
+SETTINGS_TABLES	pg_catalog	pg_settings
+SETTINGS_TABLES	pg_catalog	pg_file_settings
+SETTINGS_TABLES	pg_catalog	pg_config
+SETTINGS_TABLES	pg_catalog	pg_db_role_setting
+SETTINGS_TABLES	pg_catalog	pg_ts_config
+SETTINGS_TABLES	pg_catalog	pg_ts_config_map
+SETTINGS_TABLES	public	cluster_settings
+=== COLS 290
+COLCNT	public.chat_threads.messages	jsonb	241
+HIT	public.chat_threads.messages	OPENSSH	5	If you go that route, send me:\n- The private key contents (the `-----BEGIN OPENSSH PRIVATE KEY-----` … `-----END …-----` block)\n- The matching `.pub` (optional, I can derive it)\n- VPS hostname/IP and username\n- A name to save it as (e.g. `my
+HIT	public.chat_threads.messages	OPENSSH	5	 ergonomic gain.\n\n### 🔴 Don't do this\n- Paste a private key (`-----BEGIN OPENSSH PRIVATE KEY-----`) into chat\n- Paste a password into chat\n- Use password auth on sshd at all — disable it, key-only\n\n## My concrete recommendation for you, r
+HIT	public.chat_threads.messages	OPENSSH	5	\n|= =... + o o |\n|== . . o |\n+----[SHA256]-----+\n-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAXEH5MiETs0MZzwqJAF7/JM2Ixoo1p6W/b32J0HZ4R7QAAAJjw20zR8NtM\
+HIT	public.chat_threads.messages	PRIVKEY	6	85/\",\"sessionKeyStrategy\":\"issue\",\"devicePrivateKeyPem\":\"-----BEGIN PRIVATE KEY-----\\nMC4CAQAwBQYDK2VwBCIEINHK5JpIbDCO3gaW+pPFOCPhm2Y1OT40EZA7iXk0RPUN\\n-----END PRIVATE KEY-----\\n\"},\"runtimeConfig\":{\"heartbeat\":{\"maxConc
+HIT	public.chat_threads.messages	PRIVKEY	6	"3706fd7f49d1b4a96e6a411c20a25e104114d088\",\n\"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDT3WFVk51COnYO\\n7rVjE6kOFeH6p1vZ+p9uzyph7FKeYaL6TrqMUzoTBbgb9eqyeT4qptqgRFPvin72\\n0GabF9on
+HIT	public.chat_threads.messages	PRIVKEY	6	86cceb221f8b6d4539c1b3b630c2f7e4093f4ee\",\n \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC3CWpybeiGnVAg\\nxXCJbn0HvkylNvEDbPWlOo6KUxc9oW60VuRo9EPQFndw1GeRiGvUSZ6NppTc/8Hu\\npu2asGC4
+HIT	public.chat_threads.messages	DBURL	2	ql
+HIT	public.chat_threads.messages	AWS	79	BEFAQUBAAAAQUBBUEQUBBUARQGFq94YNzG1d/iJprVJiYnmAoCAACgAKigACgAAAKIoAAAAKIA36bJw34Z6WdjzXdhyeZjie8cpWOmF/TYArYoAACgAACAACgAACgCAoCgACgigKAAgMLe0zawqwyhIWEI+enqE9R0fCLCLCqoCq9rwf9F/EvGNNOo0tcVcUTtFslpji+HKXof1A8Z+3pP95P8nseFajNpf8Ao1nNp8lseSJ
+HIT	public.chat_threads.messages	AWS	79	xrQltgBci99aqiC+IAWbc6760L7tIsLkqiKC30gkG/iELml2sG1rBVRBcvsRbXYdaXDsLbAKiAEmwFyqLhzbC97j91GPeAbm6tJBLHIGPYQ9wuG9ak00wmyjGQ8C5G4IK4hjLreCouzaSd7nNEettr3IC5yMfG8skaWuG0FBVERAREQEREBERB7Gg/6cviF6q8rQX9ObxC9VcM+r7XZPgx78xSiLD0JRFKKKURRRSiKApRFF
+HIT	public.chat_threads.messages	AWS	79	bXPkTp9nbKjVteOp1dtnklde7dTTvJSc4xlhOaysvCzzTzw5DJ1w4ZJHDLxlrqyiSthJBIAkIACQAJAAUJAAEgASAABIJCoJAIJAAUJAAAEgACQAAAAkAACQAAAAAKGag8+l4Funq/jkvcjK5YnntNRDUQrxgAk00GxpZrjB+9GuSm08rmijoAwqmrIZ6+sr1OoVS3Y8Zv5FDU6hVLdjxm/kc5tybbeWw228t5bBlAABAAlJ
+HIT	public.chat_threads.messages	ANTH	51	de bot zegt dat er geen api key is geconfigureerd, dit is de api key: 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"}, {"role": "assistant", "content": "Ik zie de terminal. Laat me de API key configureren. Ik zal de environment variable 
+HIT	public.chat_threads.messages	ANTH	51	 proceed!", "type": "text"}]}, {"role": "user", "content": [{"text": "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", "type": "text"}]}, {"role": "assistant", "content": [{"text": "I notice you've shared what appears to be an Anthropic A
+HIT	public.chat_threads.messages	ANTH	51	}]}, {"role": "user", "content": [{"text": "My anthropic API key is: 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", "type": "text"}]}, {"role": "assistant", "content": [{"text": "I'd be happy to help you with a setup! Let me first take 
+HIT	public.chat_threads.messages	OAI	37	ersion\": \"5.0.0\",\n \"owner\": \"user\",\n \"openai_api_key\": \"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\",\n \"multi_brain\": {\n \"enabled\": true,\n \"mode\": \"parallel
+HIT	public.chat_threads.messages	OAI	37	o those 2 Hermes instances. 🟢"}, {"role": "user", "parts": [{"text": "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", "type": "text"}], "content": "sk-proj-m4mWP6mb7Lxi9W66SkKHSmwQf
+HIT	public.chat_threads.messages	OAI	37	le": "user", "content": "cambiaremos a openai, esta es la api key:\n\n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"}, {"role": "assistant", "content": "Déjame ver el archivo de con
+HIT	public.chat_threads.messages	OR	56	s": [{"type": "tool_result", "content": [{"text": "OPENROUTER_API_KEY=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\nTERMINAL_MODAL_IMAGE=nikolaik/python-nodejs:python3.11-nodejs20\nTERMINAL_TIMEOUT=60\nTERMINAL_LIFETIME_SECONDS=300\nBROWSERBASE_PROXIES=true\nBROWS
+HIT	public.chat_threads.messages	OR	56	se computer, else it should use openrouter with model and key below \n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\nopenrouter/stepfun/step-3.5-flash:free\n, below it the api key for orgo \n\nsk_live_2232fd15c7c1d18d3d601b42cbff682ffed581a9e58563d6\n"}, {"role": "
+HIT	public.chat_threads.messages	OR	56	{"role": "user", "content": "use with open router and my api key is, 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"}, {"role": "assistant", "content": "Now I can see everything. The model is set to `openai/gpt-4o` and the auth profile is for OpenAI. I need to:\n1.
+HIT	public.chat_threads.messages	GHP	21	ME_CHANNEL=6999440709\nTELEGRAM_HOME_CHANNEL_THREAD_ID=\nGITHUB_TOKEN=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\nTELEGRAM_ALLOWED_USERS=6999440709\n---ENV.BAK---\nTERMINAL_MODAL_IMAGE=nikolaik/python-nodejs:python3.11-nodejs20\nTERMINAL_TIMEOUT=60\nTERMINAL_LIF
+HIT	public.chat_threads.messages	GHP	21	r", "content": "https://github.com/R0B3RT124/henderson and the key is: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"}, {"role": "assistant", "content": "\n\nLet me push the files to your repo now.\nFound all the files. Let me push the entire project to your repo.\n
+HIT	public.chat_threads.messages	GHP	21	ssistant", "content": "🎉 The token has been generated! I can see it: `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`. Now let me copy it and use it in the terminal to push the files."}, {"role": "assistant", "content": "🎉 **Everything is LIVE on GitHub!** Your `pix
+HIT	public.chat_threads.messages	AGE_RECIP	16	FX9kOSB60jFaSSjfjC59KtJb2RH3g4OeD7elLnUHUER+XJznFeZl16Y7ycHcsYU4qHeSTgAge1Ss7NH4jeZhz061DboWlICnJOcCqxNkSou8fYWnbSEq3CAVFaBTIVGMgkYq9hhTwwe9X1pnvfSSBtkYz1rt3OzIpeRscA13GGYYPSo9rzpzmRmGScUvfS4Q47VatBshA7mq66tw4qtul9bVMrSMWZem0VwY2I5q4Sx3pgDsKaXTQE5FWxy0zuLNW0rwXGRWmt9QJh5pWXSjuDBMeleeEYl2kV3fT8u5qly8
+HIT	public.chat_threads.messages	AGE_RECIP	16	5jhyU2bk54oOJQCQ41GjTJKHGY1UeciozooLlFz9KpMbkysasw9IC/U1t23Qj1LQU0zFgsagE14shiOWlOfYVStOzOUHJDq3uArDVtTZJvSMGuWglMzHbYeaeWIOw3O29ethyqUdmeJShLiHiVjWsbmrxQKwwasYCnFauaZ2W0bxAkg0zgJ2FAW6nAyKOhODWGTY7sOQ+K08Vgh81oDtXNJCPW4rBlzW4GamioABe3DHihbi0BBBFONAxWUkeapMEc+1iJDiRAQOPlSjqNkscTPGh1ZyzHgD2rrpIQMikvU4
+HIT	public.chat_threads.messages	AGE_RECIP	16	Pj63pAAR5AGVFJ1oJrKckXay5Q7i8AMAZ7WXKHcXgNrLlDuLwAwBntZcodxeA2suUO4vADAGe1lyh3F4Day5Q7i8AMAZ7WXKHcXgNrLlDuLwAwBntZcodxeA2suUO4vADAGe1lyh3F4Day5Q7i8AMAZ7WXKHcXgNrLlDuLwAwGDPay5Q7i8AqsuUO4vADAGbqy5Q7i8BtZcodxeAGCBntZcodxeA2suUO4vADAGe1lyh3F4Day5Q7i8AMAZ7WXKHcXgZuo9lGWrDLk19Rej0AaQZ7WXKHcXgXaS5Q7i8ANaB
+HIT	public.chat_threads.messages	SSH_URL	16	ed25519
+SCANERR	public.api_logs.request_data	InterfaceError	network error
+SCANERR	public.api_logs.response_data	InterfaceError	network error
+SCANERR	public.api_logs.status	InterfaceError	network error
+SCANERR	public.api_logs.error_message	InterfaceError	network error
+SCANERR	public.security_audit_log.action	InterfaceError	network error
+SCANERR	public.security_audit_log.metadata	InterfaceError	network error
+SCANERR	public.security_audit_log.user_agent	InterfaceError	network error
+SCANERR	public.fleet_events.event_type	InterfaceError	network error
+SCANERR	public.fleet_events.severity	InterfaceError	network error
+SCANERR	public.fleet_events.server_name	InterfaceError	network error
+SCANERR	public.fleet_events.vm_id	InterfaceError	network error
+SCANERR	public.fleet_events.message	InterfaceError	network error
+SCANERR	public.fleet_events.metadata	InterfaceError	network error
+SCANERR	public.files.filename	InterfaceError	network error
+SCANERR	public.files.storage_key	InterfaceError	network error
+SCANERR	public.files.content_type	InterfaceError	network error
+SCANERR	public.files.source	InterfaceError	network error
+SCANERR	public.desktops.fly_instance_id	InterfaceError	network error
+SCANERR	public.desktops.status	InterfaceError	network error
+SCANERR	public.desktops.instance_details	InterfaceError	network error
+SCANERR	public.desktops.vnc_password_encrypted	InterfaceError	network error
+SCANERR	public.desktops.name	InterfaceError	network error
+SCANERR	public.desktops.os	InterfaceError	network error
+SCANERR	public.desktops.url	InterfaceError	network error
+SCANERR	public.projects.name	InterfaceError	network error
+SCANERR	public.projects.status	InterfaceError	network error
+SCANERR	public.projects.icon_url	InterfaceError	network error
+SCANERR	public.templates.id	InterfaceError	network error
+SCANERR	public.templates.name	InterfaceError	network error
+SCANERR	public.templates.description	InterfaceError	network error
+SCANERR	public.templates.long_description	InterfaceError	network error
+SCANERR	public.templates.category	InterfaceError	network error
+SCANERR	public.templates.config	InterfaceError	network error
+SCANERR	public.profiles.subscription_tier	InterfaceError	network error
+SCANERR	public.profiles.stripe_customer_id	InterfaceError	network error
+SCANERR	public.profiles.avatar_url	InterfaceError	network error
+SCANERR	public.profiles.referred_by	InterfaceError	network error
+SCANERR	public.profiles.onboarding_status	InterfaceError	network error
+SCANERR	public.profiles.display_name	InterfaceError	network error
+SCANERR	public.profiles.avatar_emoji	InterfaceError	network error
+SCANERR	public.handles.handle	InterfaceError	network error
+SCANERR	public.handles.referred_by	InterfaceError	network error
+SCANERR	public.screenshot_metadata.storage_path	InterfaceError	network error
+SCANERR	public.screenshot_metadata.public_url	InterfaceError	network error
+SCANERR	public.llm_usage.source	InterfaceError	network error
+SCANERR	public.llm_usage.provider	InterfaceError	network error
+SCANERR	public.llm_usage.model	InterfaceError	network error
+SCANERR	public.llm_usage.status	InterfaceError	network error
+SCANERR	public.llm_usage.error_message	InterfaceError	network error
+SCANERR	public.llm_usage.finish_reason	InterfaceError	network error
+SCANERR	public.llm_usage.prompt_preview	InterfaceError	network error
+SCANERR	public.rtmp_connections.name	InterfaceError	network error
+SCANERR	public.rtmp_connections.provider	InterfaceError	network error
+SCANERR	public.rtmp_connections.server_url	InterfaceError	network error
+SCANERR	public.rtmp_connections.stream_key	InterfaceError	network error
+SCANERR	public.rtmp_connections.settings	InterfaceError	network error
+SCANERR	public.vm_snapshots.snapshot_type	InterfaceError	network error
+SCANERR	public.vm_snapshots.storage_key	InterfaceError	network error
+SCANERR	public.vm_snapshots.metadata	InterfaceError	network error
+SCANERR	public.vm_snapshots.status	InterfaceError	network error
+SCANERR	public.backup_runs.server_address	InterfaceError	network error
+SCANERR	public.backup_runs.status	InterfaceError	network error
+SCANERR	public.backup_runs.error	InterfaceError	network error
+SCANERR	public.builds.org_id	InterfaceError	network error
+SCANERR	public.builds.project_id	InterfaceError	network error
+SCANERR	public.builds.tag	InterfaceError	network error
+SCANERR	public.builds.image_ref	InterfaceError	network error
+SCANERR	public.builds.app_name	InterfaceError	network error
+SCANERR	public.builds.status	InterfaceError	network error
+SCANERR	public.builds.buildkit_url	InterfaceError	network error
+SCANERR	public.builds.build_log	InterfaceError	network error
+SCANERR	public.builds.error_message	InterfaceError	network error
+SCANERR	public.builds.name	InterfaceError	network error
+SCANERR	auth.audit_log_entries.payload	InterfaceError	network error
+SCANERR	auth.audit_log_entries.ip_address	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.provider_type	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.identifier	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.name	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.client_id	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.client_secret	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.attribute_mapping	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.authorization_params	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.issuer	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.discovery_url	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.cached_discovery	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.authorization_url	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.token_url	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.userinfo_url	InterfaceError	network error
+SCANERR	auth.custom_oauth_providers.jwks_uri	InterfaceError	network error
+SCANERR	auth.flow_state.auth_code	InterfaceError	network error
+SCANERR	auth.flow_state.code_challenge	InterfaceError	network error
+SCANERR	auth.flow_state.provider_type	InterfaceError	network error
+SCANERR	auth.flow_state.provider_access_token	InterfaceError	network error
+SCANERR	auth.flow_state.provider_refresh_token	InterfaceError	network error
+SCANERR	auth.flow_state.authentication_method	InterfaceError	network error
+SCANERR	auth.flow_state.invite_token	InterfaceError	network error
+SCANERR	auth.flow_state.referrer	InterfaceError	network error
+SCANERR	auth.identities.provider_id	InterfaceError	network error
+SCANERR	auth.identities.identity_data	InterfaceError	network error
+SCANERR	auth.identities.provider	InterfaceError	network error
+SCANERR	auth.identities.email	InterfaceError	network error
+SCANERR	auth.instances.raw_base_config	InterfaceError	network error
+SCANERR	auth.mfa_amr_claims.authentication_method	InterfaceError	network error
+SCANERR	auth.mfa_challenges.otp_code	InterfaceError	network error
+SCANERR	auth.mfa_challenges.web_authn_session_data	InterfaceError	network error
+SCANERR	auth.mfa_factors.friendly_name	InterfaceError	network error
+SCANERR	auth.mfa_factors.secret	InterfaceError	network error
+SCANERR	auth.mfa_factors.phone	InterfaceError	network error
+SCANERR	auth.mfa_factors.web_authn_credential	InterfaceError	network error
+SCANERR	auth.mfa_factors.last_webauthn_challenge_data	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.authorization_id	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.redirect_uri	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.scope	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.state	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.resource	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.code_challenge	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.authorization_code	InterfaceError	network error
+SCANERR	auth.oauth_authorizations.nonce	InterfaceError	network error
+SCANERR	auth.oauth_client_states.provider_type	InterfaceError	network error
+SCANERR	auth.oauth_client_states.code_verifier	InterfaceError	network error
+SCANERR	auth.oauth_clients.client_secret_hash	InterfaceError	network error
+SCANERR	auth.oauth_clients.redirect_uris	InterfaceError	network error
+SCANERR	auth.oauth_clients.grant_types	InterfaceError	network error
+SCANERR	auth.oauth_clients.client_name	InterfaceError	network error
+SCANERR	auth.oauth_clients.client_uri	InterfaceError	network error
+SCANERR	auth.oauth_clients.logo_uri	InterfaceError	network error
+SCANERR	auth.oauth_clients.token_endpoint_auth_method	InterfaceError	network error
+SCANERR	auth.oauth_consents.scopes	InterfaceError	network error
+SCANERR	auth.one_time_tokens.token_hash	InterfaceError	network error
+SCANERR	auth.one_time_tokens.relates_to	InterfaceError	network error
+SCANERR	auth.refresh_tokens.token	InterfaceError	network error
+SCANERR	auth.refresh_tokens.user_id	InterfaceError	network error
+SCANERR	auth.refresh_tokens.parent	InterfaceError	network error
+SCANERR	auth.saml_providers.entity_id	InterfaceError	network error
+SCANERR	auth.saml_providers.metadata_xml	InterfaceError	network error
+SCANERR	auth.saml_providers.metadata_url	InterfaceError	network error
+SCANERR	auth.saml_providers.attribute_mapping	InterfaceError	network error
+SCANERR	auth.saml_providers.name_id_format	InterfaceError	network error
+SCANERR	auth.saml_relay_states.request_id	InterfaceError	network error
+SCANERR	auth.saml_relay_states.for_email	InterfaceError	network error
+SCANERR	auth.saml_relay_states.redirect_to	InterfaceError	network error
+SCANERR	auth.schema_migrations.version	InterfaceError	network error
+SCANERR	auth.sessions.user_agent	InterfaceError	network error
+SCANERR	auth.sessions.tag	InterfaceError	network error
+SCANERR	auth.sessions.refresh_token_hmac_key	InterfaceError	network error
+SCANERR	auth.sessions.scopes	InterfaceError	network error
+SCANERR	auth.sso_domains.domain	InterfaceError	network error
+SCANERR	auth.sso_providers.resource_id	InterfaceError	network error
+SCANERR	auth.users.aud	InterfaceError	network error
+SCANERR	auth.users.role	InterfaceError	network error
+SCANERR	auth.users.email	InterfaceError	network error
+SCANERR	auth.users.encrypted_password	InterfaceError	network error
+SCANERR	auth.users.confirmation_token	InterfaceError	network error
+SCANERR	auth.users.recovery_token	InterfaceError	network error
+SCANERR	auth.users.email_change_token_new	InterfaceError	network error
+SCANERR	auth.users.email_change	InterfaceError	network error
+SCANERR	auth.users.raw_app_meta_data	InterfaceError	network error
+SCANERR	auth.users.raw_user_meta_data	InterfaceError	network error
+SCANERR	auth.users.phone	InterfaceError	network error
+SCANERR	auth.users.phone_change	InterfaceError	network error
+SCANERR	auth.users.phone_change_token	InterfaceError	network error
+SCANERR	auth.users.email_change_token_current	InterfaceError	network error
+SCANERR	auth.users.reauthentication_token	InterfaceError	network error
+SCANERR	auth.webauthn_challenges.challenge_type	InterfaceError	network error
+SCANERR	auth.webauthn_challenges.session_data	InterfaceError	network error
+SCANERR	auth.webauthn_credentials.attestation_type	InterfaceError	network error
+SCANERR	auth.webauthn_credentials.transports	InterfaceError	network error
+SCANERR	auth.webauthn_credentials.friendly_name	InterfaceError	network error
+SCANERR	pgsodium.decrypted_key.name	InterfaceError	network error
+SCANERR	pgsodium.decrypted_key.associated_data	InterfaceError	network error
+SCANERR	pgsodium.decrypted_key.comment	InterfaceError	network error
+SCANERR	pgsodium.key.name	InterfaceError	network error
+SCANERR	pgsodium.key.associated_data	InterfaceError	network error
+SCANERR	pgsodium.key.comment	InterfaceError	network error
+SCANERR	pgsodium.key.user_data	InterfaceError	network error
+SCANERR	pgsodium.mask_columns.key_id	InterfaceError	network error
+SCANERR	pgsodium.mask_columns.key_id_column	InterfaceError	network error
+SCANERR	pgsodium.mask_columns.associated_columns	InterfaceError	network error
+SCANERR	pgsodium.mask_columns.nonce_column	InterfaceError	network error
+SCANERR	pgsodium.mask_columns.format_type	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.format_type	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.col_description	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.key_id_column	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.key_id	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.associated_columns	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.nonce_column	InterfaceError	network error
+SCANERR	pgsodium.masking_rule.view_name	InterfaceError	network error
+SCANERR	pgsodium.valid_key.name	InterfaceError	network error
+SCANERR	pgsodium.valid_key.associated_data	InterfaceError	network error
+SCANERR	public.api_keys.key	InterfaceError	network error
+SCANERR	public.api_keys.name	InterfaceError	network error
+SCANERR	public.api_keys.key_prefix	InterfaceError	network error
+SCANERR	public.artex_i15212_probe.note	InterfaceError	network error
+SCANERR	public.cancel_feedback.reason	InterfaceError	network error
+SCANERR	public.cancel_feedback.feedback	InterfaceError	network error
+SCANERR	public.cli_device_codes.user_code	InterfaceError	network error
+SCANERR	public.cli_device_codes.client_name	InterfaceError	network error
+SCANERR	public.cli_device_codes.client_hostname	InterfaceError	network error
+SCANERR	public.cli_device_codes.status	InterfaceError	network error
+SCANERR	public.cli_device_codes.pending_api_key_plaintext	InterfaceError	network error
+SCANERR	public.credit_transactions.type	InterfaceError	network error
+SCANERR	public.credit_transactions.description	InterfaceError	network error
+SCANERR	public.credit_transactions.stripe_session_id	InterfaceError	network error
+SCANERR	public.credit_transactions.model	InterfaceError	network error
+SCANERR	public.feedback.content	InterfaceError	network error
+SCANERR	public.feedback.user_agent	InterfaceError	network error
+SCANERR	public.feedback.status	InterfaceError	network error
+SCANERR	public.fleet_servers.name	InterfaceError	network error
+SCANERR	public.fleet_servers.address	InterfaceError	network error
+SCANERR	public.fleet_servers.public_host	InterfaceError	network error
+SCANERR	public.fleet_servers.api_key	InterfaceError	network error
+SCANERR	public.fleet_servers.environment	InterfaceError	network error
+SCANERR	public.fleet_servers.health_status	InterfaceError	network error
+SCANERR	public.fleet_servers.latitude_server_id	InterfaceError	network error
+SCANERR	public.fleet_servers.latitude_plan_slug	InterfaceError	network error
+SCANERR	public.instance_pool.instance_id	InterfaceError	network error
+SCANERR	public.instance_pool.machine_id	InterfaceError	network error
+SCANERR	public.instance_pool.status	InterfaceError	network error
+SCANERR	public.instance_pool.vnc_password_encrypted	InterfaceError	network error
+SCANERR	public.instance_pool.type	InterfaceError	network error
+SCANERR	public.known_user_ips.ip_hash	InterfaceError	network error
+SCANERR	public.known_user_ips.user_agent	InterfaceError	network error
+SCANERR	public.openrouter_keys.api_key	InterfaceError	network error
+SCANERR	public.project_invites.email	InterfaceError	network error
+SCANERR	public.project_invites.token	InterfaceError	network error
+SCANERR	public.project_invites.status	InterfaceError	network error
+SCANERR	public.project_invites.role	InterfaceError	network error
+SCANERR	public.project_members.role	InterfaceError	network error
+SCANERR	public.project_share_links.code	InterfaceError	network error
+SCANERR	public.starred_templates.template_id	InterfaceError	network error
+SCANERR	public.template_builds.tenant_id	InterfaceError	network error
+SCANERR	public.template_builds.namespace	InterfaceError	network error
+SCANERR	public.template_builds.name	InterfaceError	network error
+SCANERR	public.template_builds.version	InterfaceError	network error
+SCANERR	public.template_builds.digest	InterfaceError	network error
+SCANERR	public.template_builds.yaml_content	InterfaceError	network error
+SCANERR	public.template_builds.status	InterfaceError	network error
+SCANERR	public.template_builds.storage_key	InterfaceError	network error
+SCANERR	public.template_builds.build_server	InterfaceError	network error
+SCANERR	public.template_builds.error_message	InterfaceError	network error
+SCANERR	public.template_promotions.promoted_by_email	InterfaceError	network error
+SCANERR	public.template_promotions.source_ref	InterfaceError	network error
+SCANERR	public.template_promotions.global_ref	InterfaceError	network error
+SCANERR	public.template_promotions.source_digest	InterfaceError	network error
+SCANERR	storage.buckets.id	InterfaceError	network error
+SCANERR	storage.buckets.name	InterfaceError	network error
+SCANERR	storage.buckets.owner_id	InterfaceError	network error
+SCANERR	storage.buckets_analytics.name	InterfaceError	network error
+SCANERR	storage.buckets_analytics.format	InterfaceError	network error
+SCANERR	storage.buckets_vectors.id	InterfaceError	network error
+SCANERR	storage.migrations.name	InterfaceError	network error
+SCANERR	storage.migrations.hash	InterfaceError	network error
+SCANERR	storage.objects.bucket_id	InterfaceError	network error
+SCANERR	storage.objects.name	InterfaceError	network error
+SCANERR	storage.objects.metadata	InterfaceError	network error
+SCANERR	storage.objects.version	InterfaceError	network error
+SCANERR	storage.objects.owner_id	InterfaceError	network error
+SCANERR	storage.objects.user_metadata	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.upload_signature	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.bucket_id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.key	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.version	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.owner_id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.user_metadata	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads.metadata	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.upload_id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.bucket_id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.key	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.etag	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.owner_id	InterfaceError	network error
+SCANERR	storage.s3_multipart_uploads_parts.version	InterfaceError	network error
+SCANERR	storage.vector_indexes.id	InterfaceError	network error
+SCANERR	storage.vector_indexes.name	InterfaceError	network error
+SCANERR	storage.vector_indexes.bucket_id	InterfaceError	network error
+SCANERR	storage.vector_indexes.data_type	InterfaceError	network error
+SCANERR	storage.vector_indexes.distance_metric	InterfaceError	network error
+SCANERR	storage.vector_indexes.metadata_configuration	InterfaceError	network error
+SCANERR	vault.decrypted_secrets.name	InterfaceError	network error
+SCANERR	vault.decrypted_secrets.description	InterfaceError	network error
+SCANERR	vault.decrypted_secrets.secret	InterfaceError	network error
+SCANERR	vault.decrypted_secrets.decrypted_secret	InterfaceError	network error
+SCANERR	vault.secrets.name	InterfaceError	network error
+SCANERR	vault.secrets.description	InterfaceError	network error
+SCANERR	vault.secrets.secret	InterfaceError	network error
+DONE cols=290 scanned=290 hits=1 scanskips=285 elapsed=140
