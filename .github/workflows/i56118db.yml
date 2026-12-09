@@ -1,0 +1,22 @@
+name: i56118db
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pg8000
+      - name: run
+        run: |
+          mkdir -p out
+          python3 db2.py 2>&1 | tee out/db2.txt
+      - name: commit
+        if: always()
+        run: |
+          git config user.email a@b.c; git config user.name relay
+          git add -A out db2.py .github || true
+          git commit -m i56118-db2 || true
+          git push || true

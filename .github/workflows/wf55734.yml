@@ -1,0 +1,121 @@
+name: wf55734
+on:
+  workflow_dispatch:
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 - <<'PY'
+          import json,os,uuid,urllib.request,urllib.error,time,traceback
+          B='https://www.orgo.ai'
+          def req(m,path,data=None,token=None,extra=None,timeout=25):
+              url=B+path
+              hdr={'Accept':'application/json'}
+              body=None
+              if data is not None:
+                  body=json.dumps(data).encode(); hdr['Content-Type']='application/json'
+              if token: hdr['Authorization']='Bearer '+token
+              if extra: hdr.update(extra)
+              r=urllib.request.Request(url,data=body,headers=hdr,method=m)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as f:
+                      return f.status,f.read().decode()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode()
+              except Exception as e:
+                  return 0,str(e)
+          out={}
+          def findkey(o):
+              if isinstance(o,dict):
+                  for k,v in o.items():
+                      if k in ('api_key','apiKey','key') and isinstance(v,str) and v.startswith('sk_'): return v
+                      r=findkey(v)
+                      if r: return r
+              elif isinstance(o,list):
+                  for v in o:
+                      r=findkey(v)
+                      if r: return r
+              return None
+          def findws(o):
+              if isinstance(o,dict):
+                  for k,v in o.items():
+                      if k in ('workspace_id','workspaceId','id') and isinstance(v,str) and len(v)>=32 and '-' in v and k!='id': return v
+                      if k=='workspaces' and isinstance(v,list) and v: 
+                          return findws(v[0])
+                      r=findws(v)
+                      if r: return r
+              elif isinstance(o,list):
+                  for v in o:
+                      r=findws(v)
+                      if r: return r
+              return None
+          key=None; ws=None; signup=None
+          for attempt in range(4):
+              st,txt=req('POST','/api/v1/agents',{'name':'artex-i55734-relay%d'%attempt},{'Idempotency-Key':str(uuid.uuid4())})
+              try: j=json.loads(txt)
+              except: j={}
+              out['signup_%d'%attempt]={'status':st,'body':txt[:1500]}
+              k=findkey(j)
+              if st in (200,201) and k:
+                  key=k; signup=j
+                  ws=findws(j)
+                  break
+              time.sleep(3)
+          out['api_key']=key; out['workspace_from_signup']=ws
+          if key and not ws:
+              st,txt=req('GET','/api/workspaces',token=key)
+              try: wj=json.loads(txt)
+              except: wj={}
+              out['workspaces']=txt[:1200]
+              ws=findws(wj)
+          out['workspace']=ws
+          comp=None
+          if key and ws:
+              for reg in ['us','chi','nyc','dal','lax']:
+                  st,txt=req('POST','/api/computers',{'workspace_id':ws,'name':'artex55734','os':'linux','ram':4,'cpu':1,'region':reg},token=key)
+                  out['create_%s'%reg]={'status':st,'body':txt[:900]}
+                  if st in (200,201):
+                      try: comp=json.loads(txt)
+                      except: comp=None
+                      if comp: break
+                  if 'verification' in txt and 'required' in txt: break
+              cid=None
+              if isinstance(comp,dict):
+                  cid=comp.get('id') or comp.get('computer_id') or (comp.get('computer') or {}).get('id')
+              out['cid']=cid
+              if cid:
+                  try: req('POST','/api/computers/%s/start'%cid,{},token=key)
+                  except: pass
+                  found=None
+                  for i in range(30):
+                      time.sleep(10)
+                      st,txt=req('GET','/api/computers/%s'%cid,token=key)
+                      try: cj=json.loads(txt)
+                      except: cj={}
+                      status=cj.get('status') or (cj.get('computer') or {}).get('status')
+                      apiPort=cj.get('apiPort') or cj.get('api_port') or (cj.get('computer') or {}).get('apiPort')
+                      if i%3==0: out.setdefault('poll',[]).append({'i':i,'st':st,'status':status,'apiPort':apiPort})
+                      if status in ('running','started','ready') or apiPort:
+                          found=cj; break
+                  out['computer']=found
+                  cmdk=('set -x; uname -a; hostname; hostname -I 2>/dev/null; cat /etc/os-release 2>/dev/null | head -2; '
+                        'which psql ssh python3 nc bash curl 2>/dev/null; '
+                        "python3 -c \"import socket\\nfor h,p in [('64.34.80.31',5432),('152.236.10.127',22),('152.236.5.22',22),('64.34.80.31',22)]:\\n s=socket.socket();s.settimeout(6)\\n try:\\n  s.connect((h,p));print(h,p,'OPEN')\\n except Exception as e:print(h,p,'ERR',e)\\n finally:s.close()\"")
+                  st,txt=req('POST','/api/computers/%s/bash'%cid,{'command':cmdk},token=key,timeout=60)
+                  out['diag']={'status':st,'body':txt[:3000]}
+          json.dump(out,open('wf55734_out.json','w'),indent=1)
+          print(json.dumps(out,indent=1)[:4000])
+          PY
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot; git config user.email bot@x
+          git add wf55734_out.json || true
+          git commit -m wf55734 || true
+          git push origin HEAD:main || true

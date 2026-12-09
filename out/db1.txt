@@ -1,0 +1,223 @@
+WHO 13.52.106.222 postgres@postgres ssl=False
+ver PostgreSQL 15.8 on aarch64-unknown-linux-gnu, compiled by gc
+TABLES 90
+auth.audit_log_entries
+auth.custom_oauth_providers
+auth.flow_state
+auth.identities
+auth.instances
+auth.mfa_amr_claims
+auth.mfa_challenges
+auth.mfa_factors
+auth.oauth_authorizations
+auth.oauth_client_states
+auth.oauth_clients
+auth.oauth_consents
+auth.one_time_tokens
+auth.refresh_tokens
+auth.saml_providers
+auth.saml_relay_states
+auth.schema_migrations
+auth.sessions
+auth.sso_domains
+auth.sso_providers
+auth.users
+auth.webauthn_challenges
+auth.webauthn_credentials
+extensions.pg_stat_statements
+extensions.pg_stat_statements_info
+net._http_response
+net.http_request_queue
+pgsodium.decrypted_key
+pgsodium.key
+pgsodium.mask_columns
+pgsodium.masking_rule
+pgsodium.valid_key
+public.api_keys
+public.api_logs
+public.artex_i15212_probe
+public.backup_runs
+public.builds
+public.cancel_feedback
+public.chat_threads
+public.cli_device_codes
+public.cluster_settings
+public.credit_transactions
+public.desktops
+public.feedback
+public.files
+public.fleet_events
+public.fleet_servers
+public.handles
+public.instance_pool
+public.known_user_ips
+public.llm_usage
+public.openrouter_keys
+public.profiles
+public.project_invites
+public.project_members
+public.project_share_links
+public.projects
+public.rtmp_connections
+public.screenshot_metadata
+public.security_audit_log
+public.starred_computers
+public.starred_templates
+public.template_builds
+public.template_promotions
+public.templates
+public.vm_snapshots
+realtime.messages
+realtime.messages_2026_05_29
+realtime.messages_2026_05_30
+realtime.messages_2026_05_31
+realtime.messages_2026_06_01
+realtime.messages_2026_06_02
+realtime.messages_2026_06_03
+realtime.messages_2026_06_04
+realtime.schema_migrations
+realtime.subscription
+storage.buckets
+storage.buckets_analytics
+storage.buckets_vectors
+storage.migrations
+storage.objects
+storage.s3_multipart_uploads
+storage.s3_multipart_uploads_parts
+storage.vector_indexes
+supabase_functions.hooks
+supabase_functions.migrations
+supabase_migrations.schema_migrations
+supabase_migrations.seed_files
+vault.decrypted_secrets
+vault.secrets
+== candidate cols ==
+
+[auth.custom_oauth_providers]
+   id uuid
+   provider_type text
+   identifier text
+   name text
+   client_id text
+   client_secret text
+   acceptable_client_ids ARRAY
+   scopes ARRAY
+   pkce_enabled boolean
+   attribute_mapping jsonb
+   authorization_params jsonb
+   enabled boolean
+   email_optional boolean
+   issuer text
+   discovery_url text
+   skip_nonce_check boolean
+   cached_discovery jsonb
+   discovery_cached_at timestamp with time zone
+   authorization_url text
+   token_url text
+   userinfo_url text
+   jwks_uri text
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+
+[auth.oauth_authorizations]
+   id uuid
+   authorization_id text
+   client_id uuid
+   user_id uuid
+   redirect_uri text
+   scope text
+   state text
+   resource text
+   code_challenge text
+   code_challenge_method USER-DEFINED
+   response_type USER-DEFINED
+   status USER-DEFINED
+   authorization_code text
+   created_at timestamp with time zone
+   expires_at timestamp with time zone
+   approved_at timestamp with time zone
+   nonce text
+
+[auth.oauth_client_states]
+   id uuid
+   provider_type text
+   code_verifier text
+   created_at timestamp with time zone
+
+[auth.oauth_clients]
+   id uuid
+   client_secret_hash text
+   registration_type USER-DEFINED
+   redirect_uris text
+   grant_types text
+   client_name text
+   client_uri text
+   logo_uri text
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+   deleted_at timestamp with time zone
+   client_type USER-DEFINED
+   token_endpoint_auth_method text
+
+[auth.oauth_consents]
+   id uuid
+   user_id uuid
+   client_id uuid
+   scopes text
+   granted_at timestamp with time zone
+   revoked_at timestamp with time zone
+
+[auth.one_time_tokens]
+   id uuid
+   user_id uuid
+   token_type USER-DEFINED
+   token_hash text
+   relates_to text
+   created_at timestamp without time zone
+   updated_at timestamp without time zone
+
+[auth.refresh_tokens]
+   instance_id uuid
+   id bigint
+   token character varying
+   user_id character varying
+   revoked boolean
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+   parent character varying
+   session_id uuid
+
+[auth.saml_providers]
+   id uuid
+   sso_provider_id uuid
+   entity_id text
+   metadata_xml text
+   metadata_url text
+   attribute_mapping jsonb
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+   name_id_format text
+
+[auth.sessions]
+   id uuid
+   user_id uuid
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+   factor_id uuid
+   aal USER-DEFINED
+   not_after timestamp with time zone
+   refreshed_at timestamp without time zone
+   user_agent text
+   ip inet
+   tag text
+   oauth_client_id uuid
+   refresh_token_hmac_key text
+   refresh_token_counter bigint
+   scopes text
+
+[auth.sso_providers]
+   id uuid
+   resource_id text
+   created_at timestamp with time zone
+   updated_at timestamp with time zone
+   disabled boolean

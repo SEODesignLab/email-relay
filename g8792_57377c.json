@@ -1,0 +1,494 @@
+{
+ "baseline_auth": {
+  "status": 200,
+  "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/.well-known/openid-configuration",
+  "headers": {
+   "Cache-Control": "no-cache, must-revalidate, no-transform, no-store",
+   "Content-Length": "6644",
+   "Content-Type": "application/json;charset=UTF-8",
+   "Referrer-Policy": "no-referrer",
+   "Set-Cookie": "_110ce=8be66119fa4447f5; Path=/",
+   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+   "X-Content-Type-Options": "nosniff",
+   "X-Frame-Options": "SAMEORIGIN",
+   "X-Xss-Protection": "1; mode=block",
+   "Date": "Wed, 09 Dec 2026 23:04:08 GMT",
+   "Connection": "close"
+  },
+  "body": "{\"issuer\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge\",\"authorization_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth\",\"token_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token\",\"introspection_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token/introspect\",\"userinfo_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/userinfo\",\"end_session_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/logout\",\"frontchannel_logout_session_supported\":true,\"frontchannel_logout_supported\":true,\"jwks_uri\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/certs\",\"check_session_iframe\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/login-status-iframe.html\",\"grant_types_supported\":[\"authorization_code\",\"implicit\",\"refresh_token\",\"password\",\"client_credentials\",\"urn:openid:params:grant-type:ciba\",\"urn:ietf:params:oauth:grant-type:device_code\"],\"acr_values_supported\":[\"0\",\"1\"],\"response_types_supported\":[\"code\",\"none\",\"id_token\",\"token\",\"id_token token\",\"code id_token\",\"code token\",\"code id_token token\"],\"subject_types_supported\":[\"public\",\"pairwise\"],\"prompt_values_supported\":[\"none\",\"login\",\"consent\"],\"id_token_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"id_token_encryption_alg_values_supported\":[\"ECDH-ES+A256KW\",\"ECDH-ES+A192KW\",\"ECDH-ES+A128KW\",\"RSA-OAEP\",\"RSA-OAEP-256\",\"RSA1_5\",\"ECDH-ES\"],\"id_token_encryption_enc_values_supported\":[\"A256GCM\",\"A192GCM\",\"A128GCM\",\"A128CBC-HS256\",\"A192CBC-HS384\",\"A256CBC-HS512\"],\"userinfo_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\",\"none\"],\"userinfo_encryption_alg_values_supported\":[\"ECDH-ES+A256KW\",\"ECDH-ES+A192KW\",\"ECDH-ES+A128KW\",\"RSA-OAEP\",\"RSA-OAEP-256\",\"RSA1_5\",\"ECDH-ES\"],\"userinfo_encryption_enc_values_supported\":[\"A256GCM\",\"A192GCM\",\"A128GCM\",\"A128CBC-HS256\",\"A192CBC-HS384\",\"A256CBC-HS512\"],\"request_object_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\",\"none\"],\"request_object_encryption_alg_values_supported\":[\"ECDH-ES+A256KW\",\"ECDH-ES+A192KW\",\"ECDH-ES+A128KW\",\"RSA-OAEP\",\"RSA-OAEP-256\",\"RSA1_5\",\"ECDH-ES\"],\"request_object_encryption_enc_values_supported\":[\"A256GCM\",\"A192GCM\",\"A128GCM\",\"A128CBC-HS256\",\"A192CBC-HS384\",\"A256CBC-HS512\"],\"response_modes_supported\":[\"query\",\"fragment\",\"form_post\",\"query.jwt\",\"fragment.jwt\",\"form_post.jwt\",\"jwt\"],\"registration_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/clients-registrations/openid-connect\",\"token_endpoint_auth_methods_supported\":[\"private_key_jwt\",\"client_secret_basic\",\"client_secret_post\",\"tls_client_auth\",\"client_secret_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"introspection_endpoint_auth_methods_supported\":[\"private_key_jwt\",\"client_secret_basic\",\"client_secret_post\",\"tls_client_auth\",\"client_secret_jwt\"],\"introspection_endpoint_auth_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"authorization_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"authorization_encryption_alg_values_supported\":[\"ECDH-ES+A256KW\",\"ECDH-ES+A192KW\",\"ECDH-ES+A128KW\",\"RSA-OAEP\",\"RSA-OAEP-256\",\"RSA1_5\",\"ECDH-ES\"],\"authorization_encryption_enc_values_supported\":[\"A256GCM\",\"A192GCM\",\"A128GCM\",\"A128CBC-HS256\",\"A192CBC-HS384\",\"A256CBC-HS512\"],\"claims_supported\":[\"aud\",\"sub\",\"iss\",\"auth_time\",\"name\",\"given_name\",\"family_name\",\"preferred_username\",\"email\",\"acr\"],\"claim_types_supported\":[\"normal\"],\"claims_parameter_supported\":true,\"scopes_supported\":[\"openid\",\"phone\",\"acr\",\"email\",\"web-origins\",\"offline_access\",\"address\",\"profile\",\"service_account\",\"roles\",\"basic\"],\"request_parameter_supported\":true,\"request_uri_parameter_supported\":true,\"require_request_uri_registration\":true,\"code_challenge_methods_supported\":[\"plain\",\"S256\"],\"tls_client_certificate_bound_access_tokens\":true,\"revocation_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/revoke\",\"revocation_endpoint_auth_methods_supported\":[\"private_key_jwt\",\"client_secret_basic\",\"client_secret_post\",\"tls_client_auth\",\"client_secret_jwt\"],\"revocation_endpoint_auth_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"HS256\",\"HS512\",\"ES256\",\"RS256\",\"HS384\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"backchannel_logout_supported\":true,\"backchannel_logout_session_supported\":true,\"device_authorization_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth/device\",\"backchannel_token_delivery_modes_supported\":[\"poll\",\"ping\"],\"backchannel_authentication_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/ext/ciba/auth\",\"backchannel_authentication_request_signing_alg_values_supported\":[\"PS384\",\"RS384\",\"EdDSA\",\"ES384\",\"ES256\",\"RS256\",\"ES512\",\"PS256\",\"PS512\",\"RS512\"],\"require_pushed_authorization_requests\":false,\"pushed_authorization_request_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/ext/par/request\",\"mtls_endpoint_aliases\":{\"token_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token\",\"revocation_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/revoke\",\"introspection_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token/introspect\",\"device_authorization_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth/device\",\"registration_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/clients-registrations/openid-connect\",\"userinfo_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/userinfo\",\"pushed_authorization_request_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/ext/par/request\",\"backchannel_authentication_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/ext/ciba/auth\"},\"authorization_response_iss_parameter_supported\":true}"
+ },
+ "baseline_auth_page": {
+  "status": 200,
+  "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge",
+  "headers": {
+   "Cache-Control": "no-cache",
+   "Content-Length": "643",
+   "Content-Type": "application/json;charset=UTF-8",
+   "Referrer-Policy": "no-referrer",
+   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+   "X-Content-Type-Options": "nosniff",
+   "X-Frame-Options": "SAMEORIGIN",
+   "X-Xss-Protection": "1; mode=block",
+   "Date": "Wed, 09 Dec 2026 23:04:08 GMT",
+   "Connection": "close"
+  },
+  "body": "{\"realm\":\"MomentumEdge\",\"public_key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiCe0bbfbYy9TMZbGlUn2EkwDemo91mevSrhOI13YbkwBnXJmre2SBN72Sey+IZvA5z4RrgmVLtI2qrnNNY7UmCw3g0R1hAi6qSOX5vIVZS0gVBxQE8bohls9ues3VX5yMzyhHvcJaMLgjwnBYL2h+guh/5HjY3XD4tXsacBg9QXPPgYTCDvcBoVqZpNqkjYfseoWSnYUIkK1JP1tN+GW00ZV3dG8Tmc+FIpxtupK13/fTo0ohkiFYqeKk259d7HXtRE/dOCccj1CRvWSWpL/ufpVoEY23xKo9kgbml3NcSLdhBawl2pfsoGzIFamn9F9pzkKgsbIIpSDSinRh+ieewIDAQAB\",\"token-service\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect\",\"account-service\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/account\",\"tokens-not-before\":1566230487}"
+ },
+ "logins": {
+  "iw.demo:demo|demo": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=Y5iV8GOlXRag0MVWrBqY5y1f6R4_JBGJaKeIh3UhrKM%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=WODHRpdidKO-ECl5c-V0KueY1MFMEBdr3j4hCq9GNpI"
+   },
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=mVM_cfF5_gOd1vZ2aAAMzXzy9fkslSHsbfarvLkjYBk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=-bGLBYVazEk&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWTVpVjhHT2xYUmFnME1WV3JCcVk1eTFmNlI0X0pCR0phS2VJaDNVaHJLTT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=mVM_cfF5_gOd1vZ2aAAMzXzy9fkslSHsbfarvLkjYBk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=-bGLBYVazEk&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWTVpVjhHT2xYUmFnME1WV3JCcVk1eTFmNlI0X0pCR0phS2VJaDNVaHJLTT0ifQ",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=mVM_cfF5_gOd1vZ2aAAMzXzy9fkslSHsbfarvLkjYBk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=-bGLBYVazEk&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWTVpVjhHT2xYUmFnME1WV3JCcVk1eTFmNlI0X0pCR0phS2VJaDNVaHJLTT0ifQ",
+   "redirects": []
+  },
+  "iw.demo:gnp1@nowcerts.com|pw": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=M8OAP2qIQCne7E0B8tnIaXn8XtLrY24LZIBtiMZvXO4%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=-QP6Aak4W2M3yctG_UUJvS2DNBXhp9IXy75miKOKcJU"
+   },
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AznQXh8QKYv4rrauqEW4r0ucBtRS3Fh8_OJ4IPHZyJI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Sh2E1svFW4c&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTThPQVAycUlRQ25lN0UwQjh0bklhWG44WHRMclkyNExaSUJ0aU1adlhPND0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AznQXh8QKYv4rrauqEW4r0ucBtRS3Fh8_OJ4IPHZyJI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Sh2E1svFW4c&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTThPQVAycUlRQ25lN0UwQjh0bklhWG44WHRMclkyNExaSUJ0aU1adlhPND0ifQ",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AznQXh8QKYv4rrauqEW4r0ucBtRS3Fh8_OJ4IPHZyJI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Sh2E1svFW4c&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTThPQVAycUlRQ25lN0UwQjh0bklhWG44WHRMclkyNExaSUJ0aU1adlhPND0ifQ",
+   "redirects": []
+  },
+  "iw.demo:henry.hasbrouck@momentumamp.com|pw": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=H7ACxSzhtxS_sNaqDpGaiyrrrhisKAq0iEWpPSzgRtc%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=cpaebZiHepo26ojRNC5TBDXzQgX9Jyairr_QhRmrzCM"
+   },
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=zYmLfiPQq6pTqsPIEKsNaYjzHzaI2nTxVvlXSWxmd_I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=nq7aBNaBgXY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiSDdBQ3hTemh0eFNfc05hcURwR2FpeXJycmhpc0tBcTBpRVdwUFN6Z1J0Yz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=zYmLfiPQq6pTqsPIEKsNaYjzHzaI2nTxVvlXSWxmd_I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=nq7aBNaBgXY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiSDdBQ3hTemh0eFNfc05hcURwR2FpeXJycmhpc0tBcTBpRVdwUFN6Z1J0Yz0ifQ",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=zYmLfiPQq6pTqsPIEKsNaYjzHzaI2nTxVvlXSWxmd_I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=nq7aBNaBgXY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiSDdBQ3hTemh0eFNfc05hcURwR2FpeXJycmhpc0tBcTBpRVdwUFN6Z1J0Yz0ifQ",
+   "redirects": []
+  },
+  "iw.demo:demouser@momentumtoolbox.com|pw": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=eEGM30iHeP6kqAQU0Te0YjOiRUDBVroBoeUMh8Ll4pE%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=r_Pa4ezztSh3RC4qQL3sW1VP0VFkRs0AjxSHUu3cSz0"
+   },
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=GIqbzXkpHNPWJ2Imii78tMy-ys5G6gOouqS-mQ95D00&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=DXvD9CiOahE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiZUVHTTMwaUhlUDZrcUFRVTBUZTBZak9pUlVEQlZyb0JvZVVNaDhMbDRwRT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=GIqbzXkpHNPWJ2Imii78tMy-ys5G6gOouqS-mQ95D00&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=DXvD9CiOahE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiZUVHTTMwaUhlUDZrcUFRVTBUZTBZak9pUlVEQlZyb0JvZVVNaDhMbDRwRT0ifQ",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=GIqbzXkpHNPWJ2Imii78tMy-ys5G6gOouqS-mQ95D00&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=DXvD9CiOahE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiZUVHTTMwaUhlUDZrcUFRVTBUZTBZak9pUlVEQlZyb0JvZVVNaDhMbDRwRT0ifQ",
+   "redirects": []
+  },
+  "iw.demo:lisa@envela.com|pw": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=2ByFQ8cHWOxzDvm9hjpMZStj3M1r26QdB0PvStm99l0%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=AvxEHQLA2Gu_c470FSea26rseD4TFAL9PVhvgfzwZZI"
+   },
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=UQJj6wgP_1lJTnR-BJOHrxlfwNijWEmUP7nQ2KLxfKk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=uOw976ymX7w&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMkJ5RlE4Y0hXT3h6RHZtOWhqcE1aU3RqM00xcjI2UWRCMFB2U3RtOTlsMD0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=UQJj6wgP_1lJTnR-BJOHrxlfwNijWEmUP7nQ2KLxfKk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=uOw976ymX7w&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMkJ5RlE4Y0hXT3h6RHZtOWhqcE1aU3RqM00xcjI2UWRCMFB2U3RtOTlsMD0ifQ",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=UQJj6wgP_1lJTnR-BJOHrxlfwNijWEmUP7nQ2KLxfKk&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=uOw976ymX7w&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMkJ5RlE4Y0hXT3h6RHZtOWhqcE1aU3RqM00xcjI2UWRCMFB2U3RtOTlsMD0ifQ",
+   "redirects": []
+  },
+  "iw.staging:demo": {
+   "page": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=um-1y3VzECHe8_OZH8hF2EqgCV-N7a-sEQClvU4SlUc%3D&redirect_uri=https://iw.staging.trustedchoice.cloud/login/oauth2/code/keycloak&nonce=-KV_pDiBC3a4XS6wkwMwhI4FQcQm7WvGkTr7g0BJYsE"
+   },
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=uNVkMUWnNavcKFIejG06_6Imk4HEjSNE40yPql9VCsg&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=vd1xTkKu4LA&client_data=eyJydSI6Imh0dHBzOi8vaXcuc3RhZ2luZy50cnVzdGVkY2hvaWNlLmNsb3VkL2xvZ2luL29hdXRoMi9jb2RlL2tleWNsb2FrIiwicnQiOiJjb2RlIiwic3QiOiJ1bS0xeTNWekVDSGU4X09aSDhoRjJFcWdDVi1ON2Etc0VRQ2x2VTRTbFVjPSJ9",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=uNVkMUWnNavcKFIejG06_6Imk4HEjSNE40yPql9VCsg&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=vd1xTkKu4LA&client_data=eyJydSI6Imh0dHBzOi8vaXcuc3RhZ2luZy50cnVzdGVkY2hvaWNlLmNsb3VkL2xvZ2luL29hdXRoMi9jb2RlL2tleWNsb2FrIiwicnQiOiJjb2RlIiwic3QiOiJ1bS0xeTNWekVDSGU4X09aSDhoRjJFcWdDVi1ON2Etc0VRQ2x2VTRTbFVjPSJ9",
+    "httperror": null
+   },
+   "cookies": [
+    [
+     "_5ba13",
+     "iw.staging.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.staging.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "SESSION",
+     "iw.staging.trustedchoice.cloud",
+     "/"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com",
+     "/"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com",
+     "/realms/MomentumEdge/"
+    ]
+   ],
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/1n6x4/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/zocial.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/login.css\" rel=\"stylesheet\" />\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\n    <!-- Hotjar Tracking Code for https://portal.momentumedge.com/ -->\n    <script> (function(h,o,t,j,a,r){ h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)}; h._hjSettings={hjid:2716091,hjsv:6}; a=o.getElementsByTagName('head')[0]; r=o.createElement('script');r.async=1; r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv; a.appendChild(r); })(wind",
+   "error_text": "Invalid username or password",
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=uNVkMUWnNavcKFIejG06_6Imk4HEjSNE40yPql9VCsg&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=vd1xTkKu4LA&client_data=eyJydSI6Imh0dHBzOi8vaXcuc3RhZ2luZy50cnVzdGVkY2hvaWNlLmNsb3VkL2xvZ2luL29hdXRoMi9jb2RlL2tleWNsb2FrIiwicnQiOiJjb2RlIiwic3QiOiJ1bS0xeTNWekVDSGU4X09aSDhoRjJFcWdDVi1ON2Etc0VRQ2x2VTRTbFVjPSJ9",
+   "redirects": []
+  }
+ },
+ "staging_page": {
+  "status": 200,
+  "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=kL0jxjHSKGn94p4tEa2Me-S5rRtr6PxHgDE5I0G5j7U%3D&redirect_uri=https://iw.staging.trustedchoice.cloud/login/oauth2/code/keycloak&nonce=MHEqX1ckDaR3CoyUVh4_wz_WfL22evNsn4BPSt3Yoyw",
+  "form": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=NlzSciSgwDumAV7e_AikO_fO0s8f2Qob_WpNirA5mik&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=q1x6lE0Ftjs&client_data=eyJydSI6Imh0dHBzOi8vaXcuc3RhZ2luZy50cnVzdGVkY2hvaWNlLmNsb3VkL2xvZ2luL29hdXRoMi9jb2RlL2tleWNsb2FrIiwicnQiOiJjb2RlIiwic3QiOiJrTDBqeGpIU0tHbjk0cDR0RWEyTWUtUzVyUnRyNlB4SGdERTVJMEc1ajdVPSJ9"
+ },
+ "token_password_demo": {
+  "momentum-edge": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "momentumedge": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "MomentumEdge": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "iw": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "trustedchoice": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "account": {
+   "status": 401,
+   "body": "{\"error\":\"unauthorized_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "admin-cli": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"Invalid user credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "security-admin-console": {
+   "status": 400,
+   "body": "{\"error\":\"unauthorized_client\",\"error_description\":\"Client not allowed for direct access grants\"}",
+   "error": null,
+   "httperror": true
+  },
+  "mcp": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "apimac": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  },
+  "momentum-edge-web": {
+   "status": 401,
+   "body": "{\"error\":\"invalid_client\",\"error_description\":\"Invalid client or Invalid client credentials\"}",
+   "error": null,
+   "httperror": true
+  }
+ },
+ "admin": {
+  "/admin/": {
+   "status": 403,
+   "url": "https://auth.demo.momentumedge.com/admin/",
+   "body_head": "Forbidden"
+  },
+  "/admin/master/console/": {
+   "status": 403,
+   "url": "https://auth.demo.momentumedge.com/admin/master/console/",
+   "body_head": "Forbidden"
+  },
+  "/admin/MomentumEdge/console/": {
+   "status": 403,
+   "url": "https://auth.demo.momentumedge.com/admin/MomentumEdge/console/",
+   "body_head": "Forbidden"
+  },
+  "/realms/MomentumEdge/account/": {
+   "status": 200,
+   "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?client_id=account-console&redirect_uri=https%3A%2F%2Fauth.demo.momentumedge.com%2Frealms%2FMomentumEdge%2Faccount&response_type=code&code_challenge=8-nnPo6WY8Ld6SUq_XQW8FqZn7Z_kELyBTU52f4kiBs&code_challenge_method=S256",
+   "body_head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='da"
+  }
+ }
+}

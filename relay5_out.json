@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "base": [
+   401,
+   "{\"error\":\"Authentication required\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"594fb088-024a-4b59-aaef-439884dcc486\"}"
+  ],
+  "mfa": [
+   401,
+   "{\"error\":\"Authentication required\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"07e90b16-c988-4b5e-9ead-487f86fa011b\"}"
+  ],
+  "mfaV": [
+   401,
+   "{\"error\":\"Authentication required\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"099c73fb-900e-43d6-a589-a3dc61b282b2\"}"
+  ],
+  "amr": [
+   401,
+   "{\"error\":\"Authentication required\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"b13acb02-5282-4f60-8ced-c75c85148f6c\"}"
+  ],
+  "all": [
+   401,
+   "{\"error\":\"Authentication required\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"af959025-9567-4c00-a897-c911d0e76a6b\"}"
+  ]
+ },
+ "truth": false
+}

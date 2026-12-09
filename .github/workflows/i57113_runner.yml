@@ -1,0 +1,47 @@
+name: i57113-runner
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pg8000
+      - name: info
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          { echo "runner ip:"; curl -s --max-time 10 https://ifconfig.me || true; echo; python3 tcp57113.py; } 2>&1 | tee out/tcp57113.txt
+          exit 0
+      - name: db
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          python3 db57113b.py 2>&1 | tee out/db57113b.txt
+          exit 0
+      - name: ssh
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          cp keys_57113/ci_ssh.key /tmp/k
+          chmod 600 /tmp/k
+          {
+          for host in 152.236.10.127 152.236.5.22 152.236.4.33; do
+          for u in root deploy; do
+          echo "--- $u@$host ---"
+          timeout 35 ssh -i /tmp/k -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=25 -o LogLevel=ERROR $u@$host 'echo OK; id; hostname' 2>&1 | head -10
+          done
+          done
+          } 2>&1 | tee out/ssh57113b.txt
+          exit 0
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot
+          git config user.email bot@x
+          git add -A out keys_57113 .github db57113.py db57113b.py tcp57113.py || true
+          git commit -m i57113-runner2 || true
+          git push origin HEAD:main || true

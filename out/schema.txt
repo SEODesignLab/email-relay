@@ -1,0 +1,14 @@
+CONNECT FAILED [
+ "64.34.80.31/orgo_v2/orgo/sslFalse: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "64.34.80.31/orgo_v2/orgo/sslTrue: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "64.34.80.31/postgres/orgo/sslFalse: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "64.34.80.31/postgres/orgo/sslTrue: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "64.34.80.31/orgo_web/orgo/sslFalse: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "64.34.80.31/orgo_web/orgo/sslTrue: InterfaceError Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/orgo_v2/orgo/sslFalse: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/orgo_v2/orgo/sslTrue: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/postgres/orgo/sslFalse: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/postgres/orgo/sslTrue: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/orgo_web/orgo/sslFalse: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None).",
+ "152.236.10.127/orgo_web/orgo/sslTrue: InterfaceError Can't create a connection to host 152.236.10.127 and port 5432 (timeout is 25 and source_address is None)."
+]
