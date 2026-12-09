@@ -1,13 +1,5 @@
-GET login 200 45531
-POST session 302 loc= https://github.com/sessions/two-factor/webauthn
-cookies-after-pw {'_gh_sess': '2%2BExYgawfB', '_device_id': 'x', 'last_write_ms': 'x', '__Host-ghlw': 'x', '_octo': 'x', 'logged_in': 'x'}
-GH ERR HTTPSConnectionPool(host='github.comhttps', port=443): Max retries exceeded with url: /github.com/sessions/two-factor/webauthn (Caused by NameResolutionError("HTTPSConnection(host='github.comhttps', port=443): Failed to resolve 'github.comhttps' ([Errno -2] Name or service not known)"))
-GET recovery page 200 57675
-  rec has recovery_code True
-  rec has recovery code True
-  rec has authenticity_token True
-  rec tok? True
-NGROK /tunnels 403 {"error_code":"ERR_NGROK_202","status_code":403,"msg":"The API authentication you specified does not look like a valid credential. API keys and instructions are available on your dashboard: https://dashboard.ngrok.com/api-keys","details":{"operation_id":"op_3NFyvsKK0WY7anKLV9yvRKigCe6"}}
-NGROK /endpoints 403 {"error_code":"ERR_NGROK_202","status_code":403,"msg":"The API authentication you specified does not look like a valid credential. API keys and instructions are available on your dashboard: https://dashboard.ngrok.com/api-keys","details":{"operation_id":"op_3NFyvwhrczuzs2jfkhI5f4DVsvo"}}
-NGROK /agent_ingresses 403 {"error_code":"ERR_NGROK_202","status_code":403,"msg":"The API authentication you specified does not look like a valid credential. API keys and instructions are available on your dashboard: https://dashboard.ngrok.com/api-keys","details":{"operation_id":"op_3NFyw3aNv6zNxwWq906qiLgRGbg"}}
-NGROK /credentials 403 {"error_code":"ERR_NGROK_202","status_code":403,"msg":"The API authentication you specified does not look like a valid credential. API keys and instructions are available on your dashboard: https://dashboard.ngrok.com/api-keys","details":{"operation_id":"op_3NFyw0RcAcpwW6QcbSO3tiSkWpF"}}
+OP vaults 404 
+GH login 302 https://github.com/sessions/two-factor/webauthn
+GH recovery page 200 hascode True
+GH code 90b25-8d4fd -> 302 https://github.com/login sess False
+GH code 71ae7-6ed6f -> 404 None sess False
