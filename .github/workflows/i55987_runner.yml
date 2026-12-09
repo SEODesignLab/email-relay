@@ -1,5 +1,5 @@
 name: i55987 runner
-on: [push, workflow_dispatch]
+on: [workflow_dispatch]
 permissions:
   contents: write
 jobs:
@@ -19,4 +19,5 @@ jobs:
           git config user.name ci
           git add -A
           git commit -m "i55987 result" || echo "no changes"
-          git push
+          git pull --rebase origin main || true
+          git push origin HEAD:refs/heads/i55987-results --force
