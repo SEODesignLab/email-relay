@@ -1,0 +1,39 @@
+http 30 tcp 8
+nctok:lisa@envela.com 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:demouser@momentumamp.com 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:demouser@momentumtoolbox.com 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:henry.hasbrouck@momentumamp.com 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:gnp1@nowcerts.com 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:insurancegig 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:A00009 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:testuser 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:test 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+nctok:test 400 {"error":"invalid_grant","error_description":"The user name or password is incorrect."}
+get:https://www.demo.trustedchoice.cloud/ 404 404 page not found 
+get:https://iw.demo.trustedchoice.cloud/iw/ 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+get:https://iw.demo.trustedchoice.cloud/iw/#/admin/agencies 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+get:https://iw.staging.trustedchoice.cloud/ 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+get:https://staging.apimac.momentumamp.com/ 200 <!DOCTYPE html><html><head><meta charset="utf-8" /><meta content="width=device-width, initial-scale=1.0" name="viewport"
+get:https://staging.apimac.momentumamp.com/api/webhooks/agency 404 <!DOCTYPE html> <html> <head>   <title>The page you were looking for doesn't exist (404)</title>   <meta name="viewport"
+get:https://ncpolicyagent-stage.insurancegig.com/ 404 {"detail":"Not Found"}
+get:https://www.insurancegig.com/ 200 <!DOCTYPE html><!--  This site was created in Webflow. http://www.webflow.com  --> <!--  Last Published: Thu Dec 09 2021
+get:https://null-ref-express-farmers.nowcerts.com/ 403 <!DOCTYPE html> <html> <head>     <title>Web App - Unavailable</title>     <style type="text/css">         html { 
+get:https://null-ref-express-farmers.nowcerts.com/api/odata/PolicyAdditionalInterestDetailList?$count=true&$orderby=changedate&$skip=0&$top=2 403 <!DOCTYPE html> <html> <head>     <title>Web App - Unavailable</title>     <style type="text/css">         html { 
+get:https://api-azure-staging.btisinc.com/swagger/v1/swagger.json 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx/1.
+get:https://inscentric.mystagingwebsite.com/ 200 <!DOCTYPE html> <html lang="en-US"> <head> 	<meta charset="UTF-8" /> <meta http-equiv="X-UA-Compatible" content="IE=edge
+get:https://support.momentumamp.com/ 200 <!DOCTYPE html> <html lang="en" data-date-format="non_us" dir="ltr">  <head>    <meta name="csrf-param" content="authent
+get:https://momentumamp.freshdesk.com/ 200 <!DOCTYPE html> <html lang="en" data-date-format="non_us" dir="ltr">  <head>    <meta name="csrf-param" content="authent
+get:https://nc-integrations-api-prod.azurewebsites.net/swagger/v1/swagger.json 418 "I'm a teapot"
+get:https://paperclip-production-a332.up.railway.app/ 404 {"status":"error","code":404,"message":"Application not found","request_id":"C2YDNG24T2iN31ZXwUFZXw"}
+get:https://app.momentumamp.com/ 0 <urlopen error [Errno -2] Name or service not known>
+get:https://portal.staging.momentumedge.com/api/internal/mcp/keys 401 {"errorCode":"INVALID_SERVICE_CREDENTIAL","message":"Invalid MCP service credential","resolution":"","resolutionUrl":""}
+tc-login-int 404 {"timestamp":"2026-12-09T22:52:36.359+00:00","status":404,"error":"Not Found","path":"/iw/api/login"}
+tc-login-root 404 {"timestamp":"2026-12-09T22:52:36.455+00:00","status":404,"error":"Not Found","path":"/api/login"}
+50.206.88.162:22 closed timed out
+152.236.10.126:22 closed [Errno 111] Connection refused
+152.236.4.33:22 closed timed out
+69.67.149.85:22 closed timed out
+67.213.119.129:22 closed timed out
+91.242.214.249:22 closed timed out
+152.236.10.127:22 closed timed out
+152.236.5.22:22 closed timed out
