@@ -1,0 +1,57 @@
+name: am10
+on:
+  push:
+    paths: [".github/workflows/am10.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  bodyfetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        env:
+          PAIRS: |
+            [{"k": "am_us_1a33558ea116f3b69065bde49d373c96c016346e62d7bb3491ee92d0f8827d0a", "i": "manolo-agent@agentmail.to", "m": "<CAOVKWh-BqHAqrYo-2L4cTTetP4TERAfwhMZWk044DtkP4QROPA@mail.gmail.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "auth@valentina-hr.ai", "m": "<0100019f18a8316b-bbbd351f-7166-4a89-8759-d7f9999470af-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "auth@valentina-hr.ai", "m": "<0100019f18a64e0f-564daff7-8255-453f-ab42-f3928c4fb531-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<CALjJVCSPx-NwmjpOe0Wbu+==nEMVo3n-H0bWFc7ZwSw9sz6WDw@mail.gmail.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<010001a02595e253-e915e1c2-c74a-4831-bc6a-bc37f3755782-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<010001a00baf04ac-cc8dd548-e215-415a-98c6-1fbf9456878f-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019fed676c97-92021eb3-8c11-4cec-aade-c3ab13cb9607-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019fb4fb9081-ab71a30d-726a-45d5-99bf-fbd004972268-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f90882fc9-c622fad6-b810-4650-822f-c8fed38cc4f5-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f9084092c-6777e058-6e52-4c93-a492-dd15a2b336d7-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f8119d57a-fcc035d2-8d53-4ed3-8785-cac9a9f9914e-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f811292e6-dead36ff-16cd-46d7-8959-82b16b9ac194-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<CALjJVCRNcpYVpohfOzNsrts=SH5a_3kFczQjBPN1pFt=kGtpUg@mail.gmail.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<CAN-55o2ROcin-CRRsE01_MkgMaW51oGfcTOxkQ8NPCebjuB9Mg@mail.gmail.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f66fca345-bf701ef4-7797-423a-afc0-1f3b837c0f78-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f5d60efaf-ad3854c8-9a8f-4103-aacc-517692fb640e-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f1438fbab-b9116c52-a2a3-4506-a548-2bb11f11dad7-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f00c35489-3eeea97d-c28e-4efa-98d7-4f125adba409-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019f00affd0a-ca9b6c4a-de6e-4e44-a4a6-2eab311282b7-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ee1922556-11c60151-1370-4879-b940-70fefbf6cd5f-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ea4a57d6b-ce2f955e-f6f8-4db7-ab25-4179555979bb-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ea49cbf43-6e9ef8a5-d840-4220-b3b5-b421bbf80e33-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ea479c757-a6192e39-6c3d-4a50-8ee2-a6689de626e2-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ea4622eb8-1437de48-fe39-4c28-825f-cadb9b1ad411-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019ea1ba74ca-7188546d-debd-4144-ae9b-5d588a835892-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e9cc293bd-7dce896f-47f1-4429-9080-c909538d846b-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e92a349a6-74b76012-d541-41d5-b4c2-a01f63a921b4-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e929aeb4b-42afffe3-e6b5-441e-8f64-61946f77da2a-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<CAN-55o2d+LTTqVXxH7FcQs6eqqwfj8OM9kBZSfBrt-VuZSaViw@mail.gmail.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e8db930fd-86063bec-a4f0-44e9-bd93-ccd66614d634-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e8d37c99f-d70d9c70-f3e0-4a36-ab8e-9d22bdc6e531-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<600c4f4cfd3abac23dfd278c1fd85423b369b5eb-20060652-110354466@google.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e809206d0-be8fa138-1b93-4236-87f0-a229a40d54a9-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e80919fa3-812a9d9c-f8fd-408b-8015-4bd480be9006-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<0100019e8071c0f7-3f229393-2a24-475c-90d6-f3fdffb36fd9-000000@email.amazonses.com>"}, {"k": "am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a", "i": "neurodna@agentmail.to", "m": "<CAN-55o2ZKKL-nsCQ8rPbaRjGLh0yYEnoXL_Bk5SOpdnAMAY6OQ@mail.gmail.com>"}]
+        run: |
+          import os, json, urllib.request, urllib.parse, urllib.error, concurrent.futures as cf
+          BASE = 'https://api.agentmail.to'
+          PAIRS = json.loads(os.environ['PAIRS'])
+          
+          
+          def get(k, inbox, mid):
+              url = BASE + '/v0/inboxes/' + urllib.parse.quote(inbox, safe='@') + '/messages/' + urllib.parse.quote(mid, safe='@+=')
+              for t in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + k, 'Accept': 'application/json'})
+                      with urllib.request.urlopen(req, timeout=25) as f:
+                          return f.status, json.loads(f.read().decode() or '{}')
+                  except urllib.error.HTTPError as e:
+                      if t == 2:
+                          return e.code, {'_err': 'http'}
+                  except Exception as ex:
+                      if t == 2:
+                          return 0, {'_err': str(ex)[:100]}
+              return 0, {}
+          
+          
+          def one(p):
+              st, j = get(p['k'], p['i'], p['m'])
+              return {'inbox': p['i'], 'mid': p['m'], 'status': st, 'subject': j.get('subject'), 'from': j.get('from'), 'ts': j.get('timestamp'), 'body': j.get('body'), 'html': (j.get('html') or '')[:20000], 'err': j.get('_err')}
+          
+          
+          out = []
+          with cf.ThreadPoolExecutor(max_workers=6) as ex:
+              for r in ex.map(one, PAIRS):
+                  out.append(r)
+          json.dump(out, open('am10_out.json', 'w'))
+          print('done', len(out), 'ok', sum(1 for r in out if r['status'] == 200))
+      - name: commit
+        run: |
+          git config user.name bot
+          git config user.email bot@x
+          git add am10_out.json
+          git commit -m am10 || true
+          git -c http.proxy=http://172.28.0.2:3128 push origin HEAD:main
