@@ -1,0 +1,22 @@
+name: i55987 runner
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: pip install pg8000
+      - name: probe
+        run: python3 my55987.py
+      - name: commit back
+        run: |
+          mkdir -p out
+          git config user.email ci@example.com
+          git config user.name ci
+          git add -A
+          git commit -m "i55987 result" || echo "no changes"
+          git push
