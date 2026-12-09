@@ -1,0 +1,128 @@
+name: am9
+on:
+  push:
+    paths:
+      - ".github/workflows/am9.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: sweep
+        env:
+          KEYS: |
+          am_us_06055853713cb47723eb9d7bb5cb4b9f5419867dd704360e3339911de5c0d9cc
+          am_us_17311723de07f890b09a83aabe9f0a92325e763a3ff81b8b3de21de801f81197
+          am_us_183ba731c78cb5c3c988e45897d107d2f34d8970b448ac897d012cb85655a5ef
+          am_us_1a33558ea116f3b69065bde49d373c96c016346e62d7bb3491ee92d0f8827d0a
+          am_us_1deb575d569fca44ce28a4a3ef236ee5cca2dc9463e59a05cd6eb8ed5695b051
+          am_us_1f63705bd674c10ebb929c85abe0a9b60fcd06fc3d99135bade821ed0a2126db
+          am_us_268d7d59b81617224a926f81e806db85dfbd50ab22016e4412a1e2ffe3d0cd39
+          am_us_2843bc6e2c04afc002a45216521e302417d3c6f7f51bdc76fdad7a682b9c9a71
+          am_us_3b3d8fea74eef10716bfee75519b92f4e73e1790d36a1bbb02a6171c36958888
+          am_us_499506559dc61dd8b5918b82edb36765d50584e45fc99ed61c1a85d56b00a9c2
+          am_us_4f0a64b25b7edc5e73fd6cef91f4b95b069ab5c43a3d3db29913c40411847378
+          am_us_52d198e5530743c5e8317a562ba02a18a396066399870e9ba89c8b75fe905fb6
+          am_us_628355aa0dbf7ac54e6c03a4ad3498270eb5b7193d570f129db97df2d926ba6d
+          am_us_65a354c8011ea3ac3022df6838f1c2c18ad8fb01bb5dd403ce08308c1d2e2f78
+          am_us_6e513e0f8c2c674e8fe2c9fe92467073d20f36d2e2072a94d353a707758235b0
+          am_us_70d7025871a986d05df6fc635e3c279d75c35f96b16730438000b0ebd35cbd20
+          am_us_78b89137ea52ba3a0d83fff051dca493e35a3008e6ec41cb43b7689479ef76b7
+          am_us_7c5aa3b69ae26dae5454e3e44378d06b99754314de011940aea36fc35897bcae
+          am_us_81477e7b54667e70c9465cb9f0e7436390b9db1073b187c958ead34e38121e99
+          am_us_86bc38139083babbb3145b107439a76c19d1a9b23de92b34103e33fbfd9e75cd
+          am_us_8c12ade21bb5703bc7f798fa6e4c1bc5f173737d85dee0ceb8b5dfc412cc4963
+          am_us_a21382b88e2816d6f84659fa774c0a2e060f4425cc75ba2866fce7a8a7688f8c
+          am_us_a3d5e32868e0648601a806e5829fc864547d575b012d2a284cd39e20369b87ea
+          am_us_a5985883a9e2b1f0be77ddcc2a57c0a81e0583a0bc19929e19a0bd983eda8977
+          am_us_a6f9c5e21b8dbb3c0e8d5396fddfd5a6d37fc505354dd4aa3641cdbf2dc9e77a
+          am_us_ab33bf2a8d94b6921ce63eeee14536d9a25de10bd0ec3b35269b9c8ae4a0a9eb
+          am_us_af153f1f815c9576aa8558206cecb0e9fd0791f5b06d527e06649c42dc531f5b
+          am_us_af153f1fb2e9e5e5b39ff3f72e9ef1d3b9a9a9dd9d0e8a6b7c5c4d3e2f1a0b9c
+          am_us_b5a640f31c0b4c36b670912cb9e13dfe1f3216dd1b24de922f2ba81c96d43434
+          am_us_bc2ff3eeb1c47a902b889d884719e51176a320e17c452efb29ef15a4357a051e
+          am_us_be96068ecb3b62f5d53314aa90b2444e8ad09e797ecc93850c9f4d7ee224918f
+          am_us_bea11f8a6da33ece42835a4b97d99b18b1adb184c4c645e5d3d7dbb8397447fa
+          am_us_cf7809b3c92f69137be5a81418376b2615d946379df2b97b53bf85959ac2001c
+          am_us_d270ca0ddc1320051bcd4f9ef32282a8ba3ef9165e3793923249707448bcbeb1
+          am_us_dad106fc125488ed02784449b88d2aeb5868a0c209d1887f3c856ac0c535dfbf
+          am_us_e93893edf3535da9932bd8c64454f52e171cc1e48c1acf8f03ad87805247ff7f
+          am_us_eb07c0dad10c11b07a7f1ad2b5046670d360f0fc61a23099a1ed70ca01abce2f
+          am_us_eb2ff669c0425ed7b65ecfac73551c3f143ed4a6719e219d8b6b7862f91c81a7
+          am_us_ef3d54d75cf7966f13c93c9dad75a17fc4c84275eebd32c67cf72ae264a62b7b
+          am_us_ef436aac6d9bd8696fdacf5a836eb21e8edcf5aceb47988fb34fed466e9b10f6
+          am_us_fcb69de9d94c9522a01aefb3c0b15c189d5779322ad06789355ecad35393fb60
+          am_us_fd60319cb55d08d8b010f45381a14f2a2f89a0d64c1b1310fc3a2af7221f9a7a
+          am_us_pod_47a1b637aec7f70f8b8e04e0d70cc15348c0c31f3e10ce7e3e32ef1eb6a3cc6d
+          am_us_pod_6d4a753f6e71f1a407bd1665302367980c6c13ffc3de418fb0cd7206bc91485b
+          am_us_pod_d6e81782f37c16b687bfd3612bc11a73e8206b5f697216f360866adf0580cd72
+          am_us_pod_f00dbcca62bf2f1ee3e1e2392cf8389823b5d9d7358ad5e0512abcbba4ad5366
+        run: |
+          python3 - <<'PYEOF'
+import os,json,re,urllib.request,urllib.parse,urllib.error,concurrent.futures as cf
+KEYS=[k.strip() for k in os.environ['KEYS'].splitlines() if k.strip()]
+BASE='https://api.agentmail.to'
+KW=re.compile(r'reset|verif|magic|invit|confirm|sign.?in|sign.?up|one.?time|\botp\b|code|password|activation|welcome|booking|receipt|invoice|order|payment',re.I)
+EXT=re.compile(r'github|vercel|stripe|supabase|google|cal\.com|tiktok|facebook|meta|amazon|aws|slack|openai|anthropic|notion|linear|render|heroku|railway|fly\.io|cloudflare|namecheap|godaddy|paypal|twilio|sendgrid|resend|discord|apple|microsoft|linkedin|twitter',re.I)
+def api(key,path,tries=2):
+    for i in range(tries):
+        try:
+            r=urllib.request.Request(BASE+path,headers={'Authorization':'Bearer '+key,'Accept':'application/json'})
+            with urllib.request.urlopen(r,timeout=20) as f:
+                return f.status,json.loads(f.read().decode() or '{}')
+        except urllib.error.HTTPError as e:
+            try: b=json.loads(e.read().decode() or '{}')
+            except: b={}
+            if e.code in (401,403,404): return e.code,b
+            if i==tries-1: return e.code,b
+        except Exception as ex:
+            if i==tries-1: return 0,{'_err':str(ex)[:100]}
+    return 0,{}
+def one(key):
+    res={'key':key,'pods':[],'inboxes':[],'msgs':[],'errors':[]}
+    st,j=api(key,'/v0/pods?limit=100')
+    if st!=200:
+        res['errors'].append(['pods',st,str(j)[:120]]); return res
+    for p in j.get('pods',[]):
+        pid=p.get('pod_id'); res['pods'].append({'pod':pid,'org':p.get('organization_id'),'name':p.get('name')})
+        st2,ib=api(key,'/v0/pods/%s/inboxes?limit=100'%pid)
+        if st2!=200:
+            res['errors'].append(['inboxes',st2,str(ib)[:80]]); continue
+        for bx in ib.get('inboxes',[]):
+            em=bx.get('email')
+            if not em: continue
+            res['inboxes'].append({'pod':pid,'inbox':em,'updated':bx.get('updated_at')})
+            st3,j3=api(key,'/v0/inboxes/%s/messages?limit=100'%urllib.parse.quote(em,safe='@'))
+            if st3!=200:
+                res['errors'].append(['msgs',st3,em]); continue
+            for m in j3.get('messages',[]):
+                fr=m.get('from','')
+                if isinstance(fr,dict): fr=fr.get('email') or str(fr)
+                res['msgs'].append({'inbox':em,'key':key[:20],'mid':m.get('message_id') or m.get('id'),'ts':m.get('timestamp'),'from':str(fr)[:200],'subject':(m.get('subject') or '')[:300],'preview':(m.get('preview') or '')[:1500]})
+    return res
+out={'keys':[],'errors':[],'inboxes':[],'msgs':[]}
+with cf.ThreadPoolExecutor(max_workers=8) as ex:
+    results=list(ex.map(one,KEYS))
+for r in results:
+    out['keys'].append({'key':r['key'][:20],'pods':r['pods'],'inbox_count':len(r['inboxes']),'msgs_count':len(r['msgs'])})
+    out['errors'].extend(r['errors']); out['inboxes'].extend(r['inboxes']); out['msgs'].extend(r['msgs'])
+seen=set(); um=[]
+for m in out['msgs']:
+    k=(m['inbox'],m.get('mid'),m.get('subject'))
+    if k in seen: continue
+    seen.add(k); um.append(m)
+out['msgs']=um
+json.dump(out,open('am9_out.json','w'))
+print('keys',len(KEYS),'pods',sum(len(k['pods']) for k in out['keys']),'inboxes',len(out['inboxes']),'msgs',len(um),'errors',len(out['errors']))
+PYEOF
+      - name: commit
+        run: |
+          git config user.email a@b.c
+          git config user.name artexx
+          git add am9_out.json
+          git commit -m "am9 result" || true
+          git push
