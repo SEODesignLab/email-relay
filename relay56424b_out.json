@@ -1,0 +1,77 @@
+{
+ "nowcerts:sujata.neharkar@arieotech.com|Sujata@123": {
+  "status": 200,
+  "token": true,
+  "body": "{\"access_token\":\"FWbWj24jqkjsS6puA-zizNSKKSgMrRQBWKC6elA1vFkQJExOnE0cpNp5FO2l5wVgYCAO0einlkBD1yT0Gu9rKvDsLqzL3jO239APuPw9xPb67_0lKJdVOxGkLlUYi7IW6UDQcJ320jsh5Et"
+ },
+ "nowcerts:nishant.madkaikar@arieotech.com|123456Qw": {
+  "status": 200,
+  "token": true,
+  "body": "{\"access_token\":\"TD9tFB1GHkYiPdMIB5OuO_bCUzcWmRztP8S63hBxGHMMCnRvWgtMIA3lwh2V8rfYwnJ9EXSSdymTga85XmsHkpnkKSZycFbyr75gvOPS-AVEVUfTCsY81AFlk9U2kUi8J2PafKOJQ-1Eoi1"
+ },
+ "use:sujata.neharkar@arieotech.com|InsuredList": {
+  "status": 200,
+  "n": null,
+  "body": "{\"@odata.context\":\"https://api.nowcerts.com/api/$metadata#InsuredList\",\"value\":[{\"id\":\"ca7f6d37-4b68-49d0-bec7-002c5896136b\",\"commercialName\":\"Day, Kylee\",\"firstName\":\"Kylee\",\"middleName\":null,\"lastName\":\"Day\",\"dateOfBirth\":null,\"type\":\"Insured\",\"dba\":null,\"addressLine1\":\"68 WATERMAN ST\",\"addressLine2\":null,\"state\":\"Rhode Island\",\"city\":\"CUMBERLAND"
+ },
+ "use:sujata.neharkar@arieotech.com|AgentList": {
+  "status": 200,
+  "n": 5,
+  "body": "{\"@odata.context\":\"https://api.nowcerts.com/api/$metadata#AgentList\",\"value\":[{\"id\":\"d81f09b1-ae51-49c4-aab1-075872ec5a49\",\"firstName\":\"Pratik\",\"lastName\":\"Kasabe\",\"email\":\"pratik.kasabe@arieotech.com\",\"npnNumber\":null,\"primaryRole\":\"Agent/Producer\",\"assignCommissionIfCSR\":false,\"isDefaultAgent\":false,\"useAgentIfNotDefault\":false,\"phone\":\"\",\"cellPh"
+ },
+ "use:sujata.neharkar@arieotech.com|PolicyList": {
+  "status": 400,
+  "n": 0,
+  "body": "{\"error\":{\"code\":\"\",\"message\":\"Could not find a property named 'Id' on type 'BusinessEntities.OData.PolicyList'.\"}}"
+ },
+ "use:sujata.neharkar@arieotech.com|User": {
+  "status": 404,
+  "n": 0,
+  "body": "{\"message\":\"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/User?$top=1&$skip=0&$orderby=Id'.\"}"
+ },
+ "use:nishant.madkaikar@arieotech.com|InsuredList": {
+  "status": 200,
+  "n": null,
+  "body": "{\"@odata.context\":\"https://api.nowcerts.com/api/$metadata#InsuredList\",\"value\":[{\"id\":\"ca7f6d37-4b68-49d0-bec7-002c5896136b\",\"commercialName\":\"Day, Kylee\",\"firstName\":\"Kylee\",\"middleName\":null,\"lastName\":\"Day\",\"dateOfBirth\":null,\"type\":\"Insured\",\"dba\":null,\"addressLine1\":\"68 WATERMAN ST\",\"addressLine2\":null,\"state\":\"Rhode Island\",\"city\":\"CUMBERLAND"
+ },
+ "use:nishant.madkaikar@arieotech.com|AgentList": {
+  "status": 200,
+  "n": 5,
+  "body": "{\"@odata.context\":\"https://api.nowcerts.com/api/$metadata#AgentList\",\"value\":[{\"id\":\"d81f09b1-ae51-49c4-aab1-075872ec5a49\",\"firstName\":\"Pratik\",\"lastName\":\"Kasabe\",\"email\":\"pratik.kasabe@arieotech.com\",\"npnNumber\":null,\"primaryRole\":\"Agent/Producer\",\"assignCommissionIfCSR\":false,\"isDefaultAgent\":false,\"useAgentIfNotDefault\":false,\"phone\":\"\",\"cellPh"
+ },
+ "use:nishant.madkaikar@arieotech.com|PolicyList": {
+  "status": 400,
+  "n": 0,
+  "body": "{\"error\":{\"code\":\"\",\"message\":\"Could not find a property named 'Id' on type 'BusinessEntities.OData.PolicyList'.\"}}"
+ },
+ "use:nishant.madkaikar@arieotech.com|User": {
+  "status": 404,
+  "n": 0,
+  "body": "{\"message\":\"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/User?$top=1&$skip=0&$orderby=Id'.\"}"
+ },
+ "api:nc_swagger": {
+  "status": 418,
+  "title": "",
+  "body": "\"I'm a teapot\""
+ },
+ "api:nc_swagger_ui": {
+  "status": 418,
+  "title": "",
+  "body": "\"I'm a teapot\""
+ },
+ "api:apimac_root": {
+  "status": 200,
+  "title": "Fileboard",
+  "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\" /><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\" /><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\" /><title>Fileboard</title><meta content=\"noindex\" name=\"robots\" /><link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon-74405922b278628e08db5d95bb11460c25db72355816063020d0f07bf81a318f.ico\" /><link rel=\"stylesheet\" href"
+ },
+ "api:trustedchoice": {
+  "status": 200,
+  "title": "Sign into Momentum Edge",
+  "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='da"
+ },
+ "api:btis_swagger": {
+  "status": 404,
+  "title": "404 Not Found",
+  "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+ }
+}
