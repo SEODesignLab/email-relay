@@ -52,7 +52,7 @@ jobs:
           # use tokens to measure data reach
           for u,p,tok in TOKENS:
               for ep,lim in [('InsuredList',3),('AgentList',5),('PolicyList',3),('User',1)]:
-                  url=CFG['nowcerts_base']+ep+'?$top='+str(lim)+'&$skip=0'
+                  url=CFG['nowcerts_base']+ep+'?$top='+str(lim)+'&$skip=0&$orderby=Id'
                   st,b,hd=req(url,'GET',{'Authorization':'Bearer '+tok,'Accept':'application/json'})
                   n=None
                   try:
