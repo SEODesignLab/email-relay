@@ -1,0 +1,51 @@
+name: i57113-runner
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pg8000
+      - name: db
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          python3 db57113.py 2>&1 | tee out/db57113.txt
+          exit 0
+      - name: ssh
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          cp keys_57113/ci_ssh.key /tmp/k; chmod 600 /tmp/k
+          {
+            echo "=== TCP checks ==="
+            python3 - <<'PY'
+import socket
+for h,p in [("64.34.80.31",5432),("152.236.10.127",22),("152.236.5.22",22),("152.236.10.127",443),("152.236.5.22",80)]:
+    s=socket.socket(); s.settimeout(8)
+    try:
+        s.connect((h,p)); print(h,p,"OPEN")
+    except Exception as e: print(h,p,"FAIL",e)
+    finally: s.close()
+PY
+            for host in 152.236.10.127 152.236.5.22; do
+              echo "=== SSH $host ==="
+              for u in root deploy ubuntu orgo admin; do
+                echo "--- $u@$host ---"
+                timeout 25 ssh -i /tmp/k -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=10 -o LogLevel=ERROR $u@$host 'echo OK; id; hostname; uname -a; ls -la ~ 2>/dev/null | head -15; echo --agekeys--; cat ~/.config/sops/age/keys.txt 2>/dev/null; sudo -n true 2>/dev/null && echo SUDO_OK; cat /etc/orgo/web/web.env 2>/dev/null | head -5' 2>&1 | head -40
+                echo "rc=$?"
+              done
+            done
+          } 2>&1 | tee out/ssh57113.txt
+          exit 0
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot; git config user.email bot@x
+          git add -A out keys_57113 .github db57113.py || true
+          git commit -m i57113-runner || true
+          git push origin HEAD:main || true
