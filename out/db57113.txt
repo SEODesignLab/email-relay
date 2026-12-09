@@ -1,0 +1,8 @@
+CONNFAIL db=orgo_v2 mode=plain err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+CONNFAIL db=orgo_v2 mode=ssl err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+CONNFAIL db=orgo mode=plain err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+CONNFAIL db=orgo mode=ssl err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+CONNFAIL db=postgres mode=plain err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+CONNFAIL db=postgres mode=ssl err=Can't create a connection to host 64.34.80.31 and port 5432 (timeout is 25 and source_address is None).
+=== CONNECTED db=None mode=None ===
+NO_CONNECTION
