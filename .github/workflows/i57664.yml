@@ -15,7 +15,6 @@ jobs:
         run: |
           mkdir -p out
           {
-            echo "runner ip:"; curl -s --max-time 10 https://ifconfig.me || true; echo
             echo "== www health =="; curl -s -m 20 -w "\nHTTP %{http_code}\n" https://www.orgo.ai/api/health || true
             echo "== www root =="; curl -s -m 20 -o /dev/null -w "HTTP %{http_code} size %{size_download}\n" https://www.orgo.ai/ || true
             echo "== mint =="; curl -s -m 30 -X POST https://www.orgo.ai/api/v1/agents -H 'Content-Type: application/json' -d '{"name":"artex-i57664-gha"}' -w "\nHTTP %{http_code}\n" || true
