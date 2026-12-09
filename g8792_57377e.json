@@ -1,0 +1,234 @@
+{
+ "http": {
+  "https://trust.orgo.ai/": {
+   "status": 200,
+   "url": "https://trust.orgo.ai/",
+   "server": "cloudflare",
+   "ct": "text/html",
+   "ms": 511,
+   "title": "Orgo Trust Center",
+   "body": "<!doctype html>\n<html data-version=\"3b02702f74b8fac69a286142302a7d3dff37c801\" data-environment=\"prod\" data-signature-manifest-url=\"https://assets.vanta.com/static/signature-manifest.3b02702f74b8fac69a286142302a7d3dff37c801.json\" data-backend-proxy-url=\"null\" data-api-version-endpoint-url=\"https://static.vanta.com/api/version\" data-datadog-application-id=\"37f50307-46bd-4697-b21d-c039ffcb1aaf\" data-datadog-client-token=\"pub043e3a57772658a58a4bb910ce747aa1\" data-datadog-environment=\"prod\" data-datadog-site=\"datadoghq.com\" data-deployed-at=\"2026-12-09T23:17:18Z\">\n  <head data-slugid=\"bgank0gr8xuhsvym5qv6zf\">\n    <meta charset=\"UTF-8\">\n    <meta name=\"keywords\" content=\"Trust, Security, Compliance, Automation\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" href=\"/favicon.ico\">\n    <link rel=\"preload\" href=\"https://assets.vanta.com/static/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw-BiZvS1hC.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\">\n    <link rel=\"preload\" href=\"https://assets.vanta.com/static/L0x8DFMnlVwD4h3hu_qnZypEiw-Dezxn0EJ.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\">\n    <link rel=\"canonical\" href=\"https://trust.orgo.ai\">\n    <title>Orgo Trust Center</title>\n    <meta name=\"description\" content=\"Trust Centers are the fastest and most transparent way to demonstrate your company&apos;s commitment to security\">\n    <meta property=\"og:type\" content=\"website\">\n    <meta property=\"og:title\" content=\"Orgo Trust Center\">\n    <meta property=\"og:description\" content=\"Trust Centers are the fastest and most transparent way to demonstrate your company&apos;s commitment to security\">\n    <meta property=\"og:image\" content=\"https://trust.orgo.ai/doc?s=z20p9fgn9nqmmrc0vurfx2\">\n    <meta name=\"twitter:card\" content=\"summary_large_image\">\n    <meta name=\"twitter:title\" content=\"Orgo Trust Center\">\n    <meta name=\"twitter:description\" content=\"Trust Centers are the fastest and most transparent way to demonstrate your company&apos;s commitment to security\">\n    <meta name=\"twitter:image\" content=\"https://trust.orgo.ai/doc?s=z20p9fgn9nqmmrc0vurfx2\">\n    \n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/rolldown-runtime-C0FnF6B9.js\" integrity=\"sha384-pW9rzzCA2EwWl7P9me1nisRT8ORnuXx2XtSvDMw4/grX5nRHWde7efbsOY6KGLpe\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-react-Cdt6WJaF.js\" integrity=\"sha384-ZrAmeLAw5w6s0PceOAvfNwNCVHkzBUQ/GmyrakiPupH28ErzvesfTT9yAfPHfqRU\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-services-BINbePXK.js\" integrity=\"sha384-rbpv0g5n6N5kVY4CWIjPdh5yhHRght8paKmR//8QmRmpfgHE50ukF2D15gPai45m\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-utils-DaKcmCkO.js\" integrity=\"sha384-XD9e0DCzmSb9d98Slb8A+CC2kvNYPSFq5q0zB/0HGc5jcilKFGPY/mQHIRtreAeQ\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-graphql-A_coLXko.js\" integrity=\"sha384-WaAd20PeR0hZI3ah9kkp5B77LY9a74LQ3eJn0BqeeYJAZhT+ZB2WwVUUmTNxHgPE\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/codegen-CCEiom_P.js\" integrity=\"sha384-1Gdg54HjbK6cC0JVNQhDXRKJmKRu/eVMfhu/yx3Mk1Kxjdv+YNR0MR7taJE5uHsR\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/spaced-list-CqwzFPX8.js\" integrity=\"sha384-qfCoXwOmA3dgjYdIiEiMRZGNGjeMFgaJmy1rWhx1OTVEWxxRYHHSq0KC8Os48jmJ\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/constants-DfQy-2jN.js\" integrity=\"sha384-My/qt0PW8fwgQNT3r9d1SsCNdY3amUE2NuYDlEJhzwUb8LInjb/7hCwu0Ra4mGZN\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/useSize-CCd9fkww.js\" integrity=\"sha384-OxK0y7SWNB7FlppeK5Vj6Gxn9dWElRfvOcbESeBYatclG17UIIhhSb5cscMjczVc\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/modalV2IdEnums-DQI5Dqgz.js\" integrity=\"sha384-56lMwz4cStE7EG++teYJeUTLTGJDdHqK7woMt6Xso7cE6cSQWidmqMch71rDIJTZ\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-ui-D9M_w_d1.js\" integrity=\"sha384-ornSMeHj0jyvrqUzdwIIZiQPs4uM0YSRp+JMWue3iJAB60Eiesm+U/n6tgx1ZtSN\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-CpZFM8QP.js\" integrity=\"sha384-sjMnjSHcEMP8r51LVG4b9qJkZQxOAyk9ao9HjnGS7gkrmhYO7dWEV+J8Jk4AYryg\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/vendor-features-BLZmiDrb.js\" integrity=\"sha384-jUDlMeDuGVhk+1x6FFhaUcDuwjo5uC/jrBq+TMSq5S7vNnG7uiQaLLBLZCSjWQOw\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/alpaca-yQvmb0GR.js\" integrity=\"sha384-hTTyCOtgdQ/bVTX6ly2zzNqEX0slrn2DKZPrSynDUcUpg4MLIYEkdqs3aCccudMV\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://assets.vanta.com/static/shared-packages-DWuieydK.js\" integrity=\"sha384-HRqk9ODmoWCc+walKpi5Ka8GmrwwpoosKbWDFXVNLwoX/+OBkkuFWX9aeFr4LsmQ\">\n    <link rel=\"stylesheet\" crossorigin href=\"https://assets.vanta.com/static/alpaca-C5wz4yXZ.css\" integrity=\"sha384-0Z8Q0vQsAC4EjOaaOIu2rjEf+wWAQz7oD4Xc+gidI1QpmYo7KLqTOEz4QC/ETU6s\">\n    <link rel=\"stylesheet\" crossorigin href=\"https://assets.vanta.com/static/index-trust-report-CpTSDJmW.css\" integrity=\"sha384-VJC76aFa2owQbsq4xLFGVHxBgsPXP8LTs+JlbWH3tVt+0WxQZv/eJ6F/ytpKV64W\">\n  </head>\n  <body id=\"body\">\n  <script data-vanta-entry-loader>(function() {\n  var manifestPreload = document.createElement('link');\n  manifestPreload.rel = 'preload';\n  manifestPreload.as = 'fetch';\n  manifestPreload.type = \"application/json\";\n  manifestPreload.crossOrigin = \"anonymous\";\n  manifestPreload.href = \"https://assets.vanta.com/static/signature-manifest.3b02702f74b8fac69a286142302a7d3dff37c801.json\";\n  document.head.appendChild(manifestPreload);\n\n  var externalScripts = [{\"src\":\"https://assets.vanta.com/static/index-trust-report-B4KgqKpz.js\",\"integrity\":\"sha384-Dl/RjUp9tEdBtysdDtOLBPFZOi7CkwzsYl8MNAasXl"
+  },
+  "https://orgo.ai/install.sh": {
+   "status": 200,
+   "url": "https://www.orgo.ai/install.sh",
+   "server": null,
+   "ct": "application/x-sh",
+   "ms": 284,
+   "title": "",
+   "body": "#!/usr/bin/env bash\n# Orgo CLI installer\n# Usage: curl -fsSL https://orgo.ai/install.sh | bash\n#\n# Design:\n# - Zero prerequisites beyond curl + tar. No system Node required, no\n#   Node version manager, no sudo.\n# - Downloads an official Node prebuilt from nodejs.org into ~/.orgo/node\n#   so it can't conflict with any existing Node install.\n# - Installs the orgo npm package into ~/.orgo/npm-global, then drops a\n#   self-contained wrapper at ~/.local/bin/orgo that pins both Node and\n#   the CLI entry path. User only needs ~/.local/bin on PATH.\n# - Idempotent: re-running upgrades cleanly.\n\nset -euo pipefail\n\nNODE_VERSION=\"${ORGO_NODE_VERSION:-22.12.0}\"\nPACKAGE=\"${ORGO_PACKAGE:-orgo}\"\nPACKAGE_VERSION=\"${ORGO_PACKAGE_VERSION:-latest}\"\nORGO_HOME=\"${ORGO_HOME:-$HOME/.orgo}\"\nNODE_DIR=\"$ORGO_HOME/node\"\nNPM_PREFIX=\"$ORGO_HOME/npm-global\"\nBIN_DIR=\"$HOME/.local/bin\"\n\n# --- Styles ---------------------------------------------------------------\nbold()  { printf '\\033[1m%s\\033[0m' \"$1\"; }\ndim()   { printf '\\033[2m%s\\033[0m' \"$1\"; }\ngreen() { printf '\\033[32m%s\\033[0m' \"$1\"; }\nred()   { printf '\\033[31m%s\\033[0m' \"$1\"; }\n\nsay()  { printf '  %s\\n' \"$1\"; }\ninfo() { say \"$(dim \"$1\")\"; }\nok()   { say \"$(green '*') $1\"; }\ndie()  { printf '  %s %s\\n' \"$(red 'x')\" \"$1\" >&2; exit 1; }\n\nprintf '\\n  %s\\n' \"$(bold 'Installing Orgo CLI')\"\ninfo \"Cloud computers for AI agents.\"\nprintf '\\n'\n\n# --- Prerequisites --------------------------------------------------------\nneed() { command -v \"$1\" >/dev/null 2>&1 || die \"$1 is required but not installed.\"; }\nneed curl\nneed tar\nneed uname\n\n# --- Platform detection ---------------------------------------------------\nOS=\"$(uname -s)\"\nARCH=\"$(uname -m)\"\n\n# Rosetta 2: an x86 shell on an Apple Silicon Mac. Prefer the native arm64.\nif [ \"$OS\" = \"Darwin\" ] && [ \"$ARCH\" = \"x86_64\" ] && [ \"$(sysctl -n sysctl.proc_translated 2>/dev/null)\" = \"1\" ]; then\n  ARCH=\"arm64\"\nfi\n\n# Always use .tar.gz \u2014 .tar.xz needs the `xz` binary, which is missing on\n# minimal Linux images (Alpine slim, Debian slim, fresh Docker bases).\n# gzip is part of coreutils, always present. The size delta (~30 vs ~22 MB)\n# isn't worth a tool dependency.\ncase \"$OS $ARCH\" in\n  \"Darwin arm64\")    NODE_PLATFORM=\"darwin-arm64\"  ;;\n  \"Darwin x86_64\")   NODE_PLATFORM=\"darwin-x64\"    ;;\n  \"Linux x86_64\")    NODE_PLATFORM=\"linux-x64\"     ;;\n  \"Linux aarch64\")   NODE_PLATFORM=\"linux-arm64\"   ;;\n  \"Linux armv7l\")    NODE_PLATFORM=\"linux-armv7l\"  ;;\n  *) die \"Unsupported platform: $OS $ARCH. Windows: see https://docs.orgo.ai.\" ;;\nesac\nNODE_EXT=\"tar.gz\"\ninfo \"Platform: $OS / $ARCH\"\n\n# --- Locate or install Node -----------------------------------------------\n#\n# Strategy: always use our isolated Node at $NODE_DIR. A system Node could\n# be reused, but isolating gives predictable upgrades without touching the\n# user's existing toolchain.\n\nnode_major_at() {\n  \"$1\" --version 2>/dev/null | sed 's/^v//' | cut -d. -f1\n}\n\nif [ -x \"$NODE_DIR/bin/node\" ] && [ \"$(node_major_at \"$NODE_DIR/bin/node\")\" -ge 20 ] 2>/dev/null; then\n  ok \"Node $(\"$NODE_DIR/bin/node\" --version) already installed at $NODE_DIR.\"\nelse\n  info \"Installing Node v$NODE_VERSION to $NODE_DIR ...\"\n  mkdir -p \"$ORGO_HOME\"\n  rm -rf \"$NODE_DIR\" \"$NODE_DIR.tmp\"\n\n  NODE_URL=\"https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-${NODE_PLATFORM}.${NODE_EXT}\"\n  TARBALL=\"$ORGO_HOME/node-${NODE_VERSION}.${NODE_EXT}\"\n\n  info \"  Downloading: $NODE_URL\"\n  if ! curl -fL --progress-bar \"$NODE_URL\" -o \"$TARBALL\"; then\n    die \"Node download failed. URL: $NODE_URL\"\n  fi\n\n  info \"  Extracting ...\"\n  mkdir -p \"$NODE_DIR.tmp\"\n  tar -xzf \"$TARBALL\" -C \"$NODE_DIR.tmp\" --strip-components=1\n  mv \"$NODE_DIR.tmp\" \"$NODE_DIR\"\n  rm -f \"$TARBALL\"\n\n  if [ ! -x \"$NODE_DIR/bin/node\" ]; then\n    die \"Node was extracted but $NODE_DIR/bin/node is missing or not executable.\"\n  fi\n  ok \"Installed Node $(\"$NODE_DIR/bin/node\" --version).\"\nfi\n\nNODE_BIN=\"$NODE_DIR/bin/node\"\nNPM_BIN=\"$NODE_DIR/bin/npm\"\n\n# --- Install the orgo npm package (isolated prefix) -----------------------\n#\n# Goes to $NPM_PREFIX/lib/node_modules/orgo. Never touches the user's\n# global npm config.\n\ninfo \"Installing $PACKAGE@$PACKAGE_VERSION ...\"\nmkdir -p \"$NPM_PREFIX\"\n\nif ! \"$NPM_BIN\" install --prefix \"$NPM_PREFIX\" -g \"$PACKAGE@$PACKAGE_VERSION\" --no-fund --no-audit --loglevel=error; then\n  die \"npm install $PACKAGE failed.\"\nfi\n\nCLI_ENTRY=\"$NPM_PREFIX/lib/node_modules/$PACKAGE/dist/cli.js\"\nif [ ! -f \"$CLI_ENTRY\" ]; then\n  die \"Install completed but $CLI_ENTRY is missing. Package layout may have changed.\"\nfi\n\n# --- Wrapper at ~/.local/bin/orgo -----------------------------------------\n#\n# Pins Node + CLI entry so the user only needs ~/.local/bin on PATH.\n# Self-contained \u2014 no PATH plumbing required for Node.\n\nmkdir -p \"$BIN_DIR\"\nWRAPPER=\"$BIN_DIR/orgo\"\ncat > \"$WRAPPER\" <<WRAP\n#!/usr/bin/env bash\n# Generated by https://orgo.ai/install.sh -- do not edit by hand.\n# Re-run the installer to upgrade: curl -fsSL https://orgo.ai/install.sh | bash\nexec \"$NODE_BIN\" \"$CLI_ENTRY\" \"\\$@\"\nWRAP\nchmod +x \"$WRAPPER\"\n\nINSTALLED_VERSION=\"$(\"$WRAPPER\" --version 2>/dev/null || echo '?')\"\nok \"Installed $PACKAGE v$INSTALLED_VERSION to $WRAPPER\"\n\n# --- PATH check -----------------------------------------------------------\ncase \":$PATH:\" in\n  *\":$BIN_DIR:\"*)\n    printf '\\n  %s\\n' \"$(bold 'Get started')\"\n    info \"Run  $(bold 'orgo login')  to sign in.\"\n    ;;\n  *)\n    SHELL_NAME=\"$(basename \"${SHELL:-bash}\")\"\n    case \"$SHELL_NAME\" in\n      zsh)  PROFILE=\"$HOME/.zshrc\"  ;;\n      bash) PROFILE=\"$HOME/.bashrc\" ;;\n      fish) PROFILE=\"$HOME/.config/fish/config.fish\" ;;\n      *)    PROFILE=\"your shell profile\" ;;\n    esac\n    printf '\\n  %s\\n' \"$(bold 'One more step')\"\n    info \"Add ~/.local/bin to your PATH:\"\n    if [ \"$SHELL_NAME\" = \"fish\" ]; then\n      say \"    $(bold \"fish_add_path \\$HOME/.local/bin\")\"\n    else\n      say \"    $(bold \"echo 'export PATH=\\\"\\$HOME/.local/bin:\\$PATH\\\"' >> $PROFILE\")\"\n      say \"    $(bold \"source $PROFILE\")\"\n    fi\n    printf '"
+  },
+  "https://docs.orgo.ai/api-reference/account/capacity": {
+   "status": 200,
+   "url": "https://docs.orgo.ai/api-reference/account/capacity",
+   "server": "Vercel",
+   "ct": "text/html; charset=utf-8",
+   "ms": 92,
+   "title": "Orgo - Cloud computers for AI agents",
+   "body": "<!doctype html>\n<html\n  class=\"dark\"\n  data-banner-state=\"visible\"\n  data-assistant-state=\"closed\"\n  data-page-mode=\"none\"\n  data-current-path=\"/\" lang=\"en\">\n  <head>\n    <!-- AI agents: this page is available as Markdown at /api-reference/account/capacity.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />\n    <title>Orgo - Cloud computers for AI agents</title>\n    <script>(function(c){var P=c.primary,F=c.fallbacks,found,probes={},checks={},down,reported;window.__mintAssets=P;function owned(el){return !el.closest('#root')&&!el.hasAttribute('data-precedence')}function type(r){return (r.headers.get('content-type')||'').toLowerCase()}function fits(r,rest){var t=type(r),f=rest.split('?')[0];return r.ok&&(/\\.css$/.test(f)?t.indexOf('text/css')>=0:/\\.m?js$/.test(f)?/javascript|ecmascript/.test(t):t.indexOf('text/html')<0)}function broken(rest){return down?Promise.resolve(true):checks[rest]||(checks[rest]=fetch(P+rest).then(function(r){return !fits(r,rest)&&(!r.headers.has('x-mintlify-client-version')||type(r).indexOf('text/html')>=0)},function(){return false}).then(function(yes){if(yes)down=true;else delete checks[rest];return yes}))}function adopt(b){found=b;window.__mintAssets=b;var s=document.querySelectorAll('style');for(var i=0;i<s.length;i++)if(owned(s[i])&&s[i].textContent.indexOf(P)>=0)s[i].textContent=s[i].textContent.split(P).join(b);var l=document.querySelectorAll('link[href^=\"'+P+'\"]');for(var j=0;j<l.length;j++)l[j].setAttribute('href',b+l[j].getAttribute('href').slice(P.length))}function pick(rest){if(found)return Promise.resolve(found);return probes[rest]||(probes[rest]=F.reduce(function(p,b){return p.then(function(hit){return hit||fetch(b+rest).then(function(r){return fits(r,rest)?b:null},function(){return null})})},Promise.resolve(null)).then(function(b){if(b&&!found)adopt(b);if(!b)delete probes[rest];return found||null}))}function report(b,rest){if(reported)return;reported=true;console.error('[mintlify] /_mintlify/* is not reachable, so the reverse proxy for this site is likely misconfigured. Site owner? See https://www.mintlify.com/docs/deploy/reverse-proxy#pages-load-without-styles. Otherwise, let the owner know.');var sent=null;try{sent=sessionStorage.getItem('mint-proxy-status')}catch(e){}if(!c.report||sent)return;try{fetch(c.report,{method:'POST',keepalive:true,headers:{'content-type':'text/plain'},body:JSON.stringify({hostname:location.host,pathname:location.pathname,asset:rest,fallback:b,guard:2})}).then(function(r){if(r.ok)try{sessionStorage.setItem('mint-proxy-status','1')}catch(e){}},function(){})}catch(e){}}function swap(el,url){if(el.tagName==='LINK')return el.setAttribute('href',url);if(!owned(el)||!el.parentNode)return;var n=document.createElement('script');if(el.type)n.type=el.type;if(el.crossOrigin!==null)n.crossOrigin=el.crossOrigin;n.src=url;el.parentNode.replaceChild(n,el)}addEventListener('error',function(e){var el=e.target,attr=el&&el.tagName==='LINK'?'href':el&&el.tagName==='SCRIPT'?'src':null;if(!attr)return;var u=el.getAttribute(attr);if(!u||u.lastIndexOf(P,0)!==0)return;var rest=u.slice(P.length);broken(rest).then(function(yes){if(yes)pick(rest).then(function(b){if(b)swap(el,b+rest);report(b,rest)})})},true)})({\"primary\":\"/_mintlify/assets/\",\"fallbacks\":[\"/mintlify-assets/_next/static/_mintlify/assets/\"],\"report\":\"https://orgo.mintlify.site/_mintlify/api/proxy-status\"})</script><link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"/_mintlify/assets/fonts/inter/Inter-latin.woff2\"><script type=\"text/javascript\">!function(){var b=\"\";\nfunction a(p){if(p==null)return\"/\";p=\"\"+p;if(\"\"===p)return\"/\";return\"/\"===p.charAt(0)?p:\"/\"+p}\nfunction u(p){if(p==null)return p;p=\"\"+p;if(!p||p.charAt(p.length-1)===\"/\")return p.slice(0,-1);return p}\nfunction i(p){if(p==null)return p;p=\"\"+p;if(6<=p.length&&p.substring(p.length-6)===\"/index\")return p.substring(0,p.length-6);if(\"index\"===p)return\"\";return p}\nvar p=(location.pathname||\"\").split(\"?\")[0].split(\"#\")[0]||\"\";\nif(b)if(p===b)p=\"\";else if(0===p.indexOf(b+\"/\"))p=p.substring(b.length);\np=a(p);p=u(p);p=i(p);p=\"\"===p||\"index\"===p?\"/\":a(p);\ndocument.documentElement.setAttribute(\"data-current-path\",p);\n}();</script><script type=\"text/javascript\">(() => {\n  const isIOS =\n    /iP(hone|ad|od)/.test(navigator.userAgent) ||\n    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);\n  if (!isIOS) return;\n  const apply = () => {\n    for (const meta of document.querySelectorAll('meta[name=\"viewport\"]')) {\n      const content = meta.getAttribute('content') || '';\n      if (!content.includes('maximum-scale')) {\n        meta.setAttribute('content', content + ', maximum-scale=1');\n      }\n    }\n  };\n  apply();\n  new MutationObserver(apply).observe(document.head, {\n    childList: true,\n    subtree: true,\n    attributes: true,\n    attributeFilter: ['content'],\n  });\n})();</script><script type=\"text/javascript\">!function(){\nfunction read(){try{\nvar e=performance.getEntriesByType?performance.getEntriesByType(\"navigation\"):[];\nvar st=(e[0]&&e[0].serverTiming)||[];\nvar g={};\nfor(var i=0;i<st.length;i++){var n=st[i].name,d=st[i].description;if(!d)continue;try{d=decodeURIComponent(d)}catch(x){}\nif(n===\"country\")g.country=d;else if(n===\"region\")g.region=d;else if(n===\"continent\")g.continent=d;}\nvar w=window;w.mintlify=w.mintlify||{};w.mintlify.geo=g;\n}catch(x){}}\nread();document.addEventListener(\"DOMContentLoaded\",read);\n}();</script><script type=\"text/javascript\">!function(){try{\nvar w=window;w.mintlify=w.mintlify||{};\nvar q=w.mintlify.__apiPlaygroundInputsQueue;\nif(!Array.isArray(q)){q=[];w.mintlify.__apiPlaygroundInputsQueue=q;}\nw.mintlify.api=w.mintlify.api||{};\nw.mintlify.api.playground=w.mintlify.api.playground||{};\nif(typeof w.mintlify.api.playground.setServerVariables!==\"function\"){\nw.mintlify.api.playground.setServerVariables=function(v){q.pus"
+  },
+  "https://registry.fly.io/v2/": {
+   "status": 401,
+   "url": "https://registry.fly.io/v2/",
+   "server": "Fly/96f5d6a5 (2026-12-07)",
+   "ct": "text/plain; charset=utf-8",
+   "ms": 146,
+   "title": "",
+   "body": "{\"errors\":[{\"code\":\"UNAUTHORIZED\", \"message\":\"not allowed\"}]}\n"
+  },
+  "http://152.236.10.126/": {
+   "status": null,
+   "url": "http://152.236.10.126/",
+   "error": "URLError(TimeoutError('timed out'))",
+   "ms": 20015
+  },
+  "https://152.236.10.126/": {
+   "status": null,
+   "url": "https://152.236.10.126/",
+   "error": "URLError(TimeoutError('timed out'))",
+   "ms": 20015
+  }
+ },
+ "tcp": {
+  "152.236.10.126": {
+   "22": {
+    "open": false,
+    "err": "ConnectionRefusedError(111, 'Connection refused')",
+    "ms": 27
+   },
+   "80": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "443": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "5432": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "9000": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "9100": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   }
+  },
+  "152.236.10.127": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "443": {
+    "open": true,
+    "ms": 17
+   },
+   "5432": {
+    "open": false,
+    "err": "ConnectionRefusedError(111, 'Connection refused')",
+    "ms": 17
+   }
+  },
+  "152.236.5.22": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5003
+   },
+   "443": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5004
+   }
+  },
+  "64.34.89.247": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "80": {
+    "open": false,
+    "err": "ConnectionRefusedError(111, 'Connection refused')",
+    "ms": 7
+   },
+   "443": {
+    "open": true,
+    "ms": 7
+   }
+  },
+  "185.209.179.145": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "80": {
+    "open": false,
+    "err": "ConnectionRefusedError(111, 'Connection refused')",
+    "ms": 6
+   },
+   "443": {
+    "open": true,
+    "ms": 7
+   }
+  },
+  "185.209.179.147": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5004
+   },
+   "80": {
+    "open": false,
+    "err": "ConnectionRefusedError(111, 'Connection refused')",
+    "ms": 6
+   },
+   "443": {
+    "open": true,
+    "ms": 6
+   }
+  },
+  "10.10.215.145": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5002
+   },
+   "80": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "443": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   }
+  },
+  "10.10.215.129": {
+   "22": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "80": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   },
+   "443": {
+    "open": false,
+    "err": "TimeoutError('timed out')",
+    "ms": 5005
+   }
+  }
+ },
+ "paperclip": {
+  "/api/auth/login": {
+   "status": 404,
+   "url": "https://paperclip-production-a332.up.railway.app/api/auth/login",
+   "server": "railway-hikari",
+   "ct": "application/json",
+   "ms": 24,
+   "title": "",
+   "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"nFPKAYvqRsKnvQL6BhdwDg\"}"
+  },
+  "/api/login": {
+   "status": 404,
+   "url": "https://paperclip-production-a332.up.railway.app/api/login",
+   "server": "railway-hikari",
+   "ct": "application/json",
+   "ms": 17,
+   "title": "",
+   "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"Z--6zYMxSJKtylx8Cx5-qw\"}"
+  },
+  "/api/auth/signin": {
+   "status": 404,
+   "url": "https://paperclip-production-a332.up.railway.app/api/auth/signin",
+   "server": "railway-hikari",
+   "ct": "application/json",
+   "ms": 38,
+   "title": "",
+   "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"7OTaPVXhSdSBwhdWaP71AA\"}"
+  },
+  "/auth/login": {
+   "status": 404,
+   "url": "https://paperclip-production-a332.up.railway.app/auth/login",
+   "server": "railway-hikari",
+   "ct": "application/json",
+   "ms": 30,
+   "title": "",
+   "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"51z4NFh8TRiF-nGYGbGh5g\"}"
+  }
+ }
+}
