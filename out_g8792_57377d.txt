@@ -1,0 +1,19 @@
+https://portal.demo.momentumedge.com/ demo -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.demo.momentumedge.com/ testuser -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.demo.momentumedge.com/ test -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.demo.momentumedge.com/ test -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.demo.momentumedge.com/ A00009 -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.demo.momentumedge.com/ demouser@momentumtoolbox.com -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://portal.staging.momentumedge.com/ demo -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://portal.staging.momentumedge.com/ testuser -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://portal.staging.momentumedge.com/ test -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://portal.staging.momentumedge.com/ test -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://portal.staging.momentumedge.com/ A00009 -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://portal.staging.momentumedge.com/ demouser@momentumtoolbox.com -> Invalid username or password 200 https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?sessi
+https://iw.demo.trustedchoice.cloud/iw/ demo -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://iw.demo.trustedchoice.cloud/iw/ testuser -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://iw.demo.trustedchoice.cloud/iw/ test -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://iw.demo.trustedchoice.cloud/iw/ test -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://iw.demo.trustedchoice.cloud/iw/ A00009 -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+https://iw.demo.trustedchoice.cloud/iw/ demouser@momentumtoolbox.com -> Invalid username or password 200 https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_
+done

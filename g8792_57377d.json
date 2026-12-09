@@ -1,0 +1,997 @@
+{
+ "baseline": {
+  "status": 200,
+  "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/.well-known/openid-configuration",
+  "headers": {
+   "Cache-Control": "no-cache, must-revalidate, no-transform, no-store",
+   "Content-Length": "6644",
+   "Content-Type": "application/json;charset=UTF-8",
+   "Referrer-Policy": "no-referrer",
+   "Set-Cookie": "_110ce=730743a3cbbbc3f6; Path=/",
+   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+   "X-Content-Type-Options": "nosniff",
+   "X-Frame-Options": "SAMEORIGIN",
+   "X-Xss-Protection": "1; mode=block",
+   "Date": "Wed, 09 Dec 2026 23:08:37 GMT",
+   "Connection": "close"
+  },
+  "body": "{\"issuer\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge\",\"authorization_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth\",\"token_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token\",\"introspection_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/token/introspect\",\"userinfo_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/userinfo\",\"end_session_endpoint\":\"https://auth.demo.momentumedge.com/realms/MomentumEdge/protoc"
+ },
+ "baseline2": {
+  "status": 200,
+  "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/protocol/openid-connect/auth?response_type=code&client_id=fulcrum&scope=openid&state=71me3GhGx_7kcv6GnOlwVfiNsK66X4EUQyimKlqJZIY%3D&redirect_uri=https://portal.demo.momentumedge.com/login/oauth2/code/keycloak&nonce=w0uEZYMO9Z8G_mC85J3AQIuL_ZEcB43lstDHMtcm0_0",
+  "headers": {
+   "Cache-Control": "no-store, must-revalidate, max-age=0",
+   "Content-Language": "en",
+   "Content-Length": "10271",
+   "Content-Security-Policy": "frame-src 'self' *.iubenda.com/ https://vars.hotjar.com; frame-ancestors 'self' https://store.staging.trustedchoice.cloud; object-src 'none';",
+   "Content-Type": "text/html;charset=utf-8",
+   "Referrer-Policy": "no-referrer",
+   "Set-Cookie": "AUTH_SESSION_ID=YmQ0YWE5YzAtZDdhNy00NTUxLTkzZWUtMjE1ODIyZDc5MzdkLm1PYTZ0bEtDMV9XTnczQUNWNk1hM29VaUdOeEcyRjZKZWhSYi1sX2RYcGF3eUV4MUoycEl4Vi1NN1RsRFVYYVItN2JUU2g3eGRQSlJRUXNtMnJxZnpR.auth-svc-59bf8d6676-r2mwj-56496;Version=1;Path=/realms/MomentumEdge/;Secure;HttpOnly;SameSite=None",
+   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+   "X-Content-Type-Options": "nosniff",
+   "X-Frame-Options": "SAMEORIGIN",
+   "X-Robots-Tag": "none",
+   "X-Xss-Protection": "1; mode=block",
+   "Date": "Wed, 09 Dec 2026 23:08:37 GMT",
+   "Connection": "close"
+  },
+  "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n   "
+ },
+ "attempts": [
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "demo",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=MA_NHBtEoUoaiR_yWrYcYhmusb_tE7G406bIFLZdBdM&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=K8fBtzmOkFI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoia0xiODRVZjctNHZ2WkNtT1BUSjlZMndKa1BTNFkxZ3JOczZFMXlxM3lzbz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=MA_NHBtEoUoaiR_yWrYcYhmusb_tE7G406bIFLZdBdM&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=K8fBtzmOkFI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoia0xiODRVZjctNHZ2WkNtT1BUSjlZMndKa1BTNFkxZ3JOczZFMXlxM3lzbz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=MA_NHBtEoUoaiR_yWrYcYhmusb_tE7G406bIFLZdBdM&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=K8fBtzmOkFI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoia0xiODRVZjctNHZ2WkNtT1BUSjlZMndKa1BTNFkxZ3JOczZFMXlxM3lzbz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "testuser",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=HnKEUFuPecHcJgVUx1JE2ncLL_zyELYuNJX2O8H423A&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=ZbR4HZCHAFA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRU1oVTYyeUxNRmlMcE9aV3RuZ0haMTZjTk1VR014RWRMMVQzQjV5RGtxTT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=HnKEUFuPecHcJgVUx1JE2ncLL_zyELYuNJX2O8H423A&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=ZbR4HZCHAFA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRU1oVTYyeUxNRmlMcE9aV3RuZ0haMTZjTk1VR014RWRMMVQzQjV5RGtxTT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=HnKEUFuPecHcJgVUx1JE2ncLL_zyELYuNJX2O8H423A&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=ZbR4HZCHAFA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRU1oVTYyeUxNRmlMcE9aV3RuZ0haMTZjTk1VR014RWRMMVQzQjV5RGtxTT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=w-i4YttKNUfH1wIhg_xq7Pn_hvvFit8zFB8dqygqKM0&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=48-6kYE2X6U&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWUpRb3V4bUtUWEF1dW9XakpzRE1nS1RiRTJkcTUwOGd0alRJQTh3Wm9qND0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=w-i4YttKNUfH1wIhg_xq7Pn_hvvFit8zFB8dqygqKM0&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=48-6kYE2X6U&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWUpRb3V4bUtUWEF1dW9XakpzRE1nS1RiRTJkcTUwOGd0alRJQTh3Wm9qND0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=w-i4YttKNUfH1wIhg_xq7Pn_hvvFit8zFB8dqygqKM0&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=48-6kYE2X6U&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWUpRb3V4bUtUWEF1dW9XakpzRE1nS1RiRTJkcTUwOGd0alRJQTh3Wm9qND0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7vqCDYIdmFN9WACFn1fvPDe8Rd4YJXB5682XgoWPS2g&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=eLOohg46TsY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiVUl6aEVBdV9yWlJIZzRMVVkzMEdfVFZZLVY3VmlYN3lUbUpnYmhnRXZEYz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7vqCDYIdmFN9WACFn1fvPDe8Rd4YJXB5682XgoWPS2g&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=eLOohg46TsY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiVUl6aEVBdV9yWlJIZzRMVVkzMEdfVFZZLVY3VmlYN3lUbUpnYmhnRXZEYz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7vqCDYIdmFN9WACFn1fvPDe8Rd4YJXB5682XgoWPS2g&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=eLOohg46TsY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiVUl6aEVBdV9yWlJIZzRMVVkzMEdfVFZZLVY3VmlYN3lUbUpnYmhnRXZEYz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "A00009",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=DSrf3qY5VGRbEgt-JMuEU_sezhoSbeqEvA3uiCH1I8I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=VqoFosr6jeU&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRWMzQl9ncV9FUldlZ081b1VNcG1zME5lYi1iUUwxZlBlbUpXdHcwdS1uYz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=DSrf3qY5VGRbEgt-JMuEU_sezhoSbeqEvA3uiCH1I8I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=VqoFosr6jeU&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRWMzQl9ncV9FUldlZ081b1VNcG1zME5lYi1iUUwxZlBlbUpXdHcwdS1uYz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=DSrf3qY5VGRbEgt-JMuEU_sezhoSbeqEvA3uiCH1I8I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=VqoFosr6jeU&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiRWMzQl9ncV9FUldlZ081b1VNcG1zME5lYi1iUUwxZlBlbUpXdHcwdS1uYz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.demo.momentumedge.com/",
+   "page_url": "https://portal.demo.momentumedge.com/",
+   "user": "demouser@momentumtoolbox.com",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.demo.momentumedge.com"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AUfCLsVOFCoZ_F7V3lFqPNpk5wbmn93XmMk8aad1YOI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=qVjJQLQTHSE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTlMxRW5uVFllY2JMWl9qU0Z6eDh0Q0RqLXFGTGdhN3pqSEI3QTljQmk4OD0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AUfCLsVOFCoZ_F7V3lFqPNpk5wbmn93XmMk8aad1YOI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=qVjJQLQTHSE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTlMxRW5uVFllY2JMWl9qU0Z6eDh0Q0RqLXFGTGdhN3pqSEI3QTljQmk4OD0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=AUfCLsVOFCoZ_F7V3lFqPNpk5wbmn93XmMk8aad1YOI&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=qVjJQLQTHSE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTlMxRW5uVFllY2JMWl9qU0Z6eDh0Q0RqLXFGTGdhN3pqSEI3QTljQmk4OD0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "demo",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7zto8YdiOK9CIU0Jj_3NcQe1aHCFmwhNAYzjIa-d1xw&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=Rqo280Vx4yY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQy1DSjVfdFhSd29WTVREbllodDBkTzhHNGJKd092YmQxTmwxcjE5bHpTaz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7zto8YdiOK9CIU0Jj_3NcQe1aHCFmwhNAYzjIa-d1xw&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=Rqo280Vx4yY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQy1DSjVfdFhSd29WTVREbllodDBkTzhHNGJKd092YmQxTmwxcjE5bHpTaz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=7zto8YdiOK9CIU0Jj_3NcQe1aHCFmwhNAYzjIa-d1xw&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=Rqo280Vx4yY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQy1DSjVfdFhSd29WTVREbllodDBkTzhHNGJKd092YmQxTmwxcjE5bHpTaz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "testuser",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=miObIoqAJIQ6Q4n6pDdo2VGlTUnvEfNntE56r0_qbRU&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=uEmsv1kOXwY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoic0tHdmxtby1idzBMMVdnT2d5UHJSc2w0c2JhV2JZYkw1WDlWZ2VwUzVvMD0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=miObIoqAJIQ6Q4n6pDdo2VGlTUnvEfNntE56r0_qbRU&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=uEmsv1kOXwY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoic0tHdmxtby1idzBMMVdnT2d5UHJSc2w0c2JhV2JZYkw1WDlWZ2VwUzVvMD0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=miObIoqAJIQ6Q4n6pDdo2VGlTUnvEfNntE56r0_qbRU&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=uEmsv1kOXwY&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0Ijoic0tHdmxtby1idzBMMVdnT2d5UHJSc2w0c2JhV2JZYkw1WDlWZ2VwUzVvMD0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=KL8Si4Yh9VeHTbKCBHxkONsxLJ1ybazQQYiZXaUJw_E&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=flre2ZgyA2E&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWWFkZVdQbjVLYk84NHpnbkZRWnk4dkRzZzVwcXJiWWJfcGd6UkxSUTR2VT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=KL8Si4Yh9VeHTbKCBHxkONsxLJ1ybazQQYiZXaUJw_E&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=flre2ZgyA2E&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWWFkZVdQbjVLYk84NHpnbkZRWnk4dkRzZzVwcXJiWWJfcGd6UkxSUTR2VT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=KL8Si4Yh9VeHTbKCBHxkONsxLJ1ybazQQYiZXaUJw_E&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=flre2ZgyA2E&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiWWFkZVdQbjVLYk84NHpnbkZRWnk4dkRzZzVwcXJiWWJfcGd6UkxSUTR2VT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=VIsll3jiE0mNCWRrkzVw7u_-SH-H2VJm1FYvC6yy4T8&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=7UpuPHiRQww&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTGctdUFJOVptNUtnT2VGc2ZENXdKcXJJQnVyT1dYNGV5V1RqeEYtWThiST0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=VIsll3jiE0mNCWRrkzVw7u_-SH-H2VJm1FYvC6yy4T8&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=7UpuPHiRQww&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTGctdUFJOVptNUtnT2VGc2ZENXdKcXJJQnVyT1dYNGV5V1RqeEYtWThiST0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=VIsll3jiE0mNCWRrkzVw7u_-SH-H2VJm1FYvC6yy4T8&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=7UpuPHiRQww&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiTGctdUFJOVptNUtnT2VGc2ZENXdKcXJJQnVyT1dYNGV5V1RqeEYtWThiST0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "A00009",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qfbff76SkUjITBpXjkw6-Ejz30eB5UYygxcZzuv5Ux0&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=WtrMPVETPiE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiS1NranNVeVlSTzIyekpVT2hYMUdqeEYySDRzTzhyUHRwa0oycHJpcUg3TT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qfbff76SkUjITBpXjkw6-Ejz30eB5UYygxcZzuv5Ux0&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=WtrMPVETPiE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiS1NranNVeVlSTzIyekpVT2hYMUdqeEYySDRzTzhyUHRwa0oycHJpcUg3TT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qfbff76SkUjITBpXjkw6-Ejz30eB5UYygxcZzuv5Ux0&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=WtrMPVETPiE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiS1NranNVeVlSTzIyekpVT2hYMUdqeEYySDRzTzhyUHRwa0oycHJpcUg3TT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://portal.staging.momentumedge.com/",
+   "page_url": "https://portal.staging.momentumedge.com/",
+   "user": "demouser@momentumtoolbox.com",
+   "auth_cookies": [
+    [
+     "_5ba13",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "XSRF-TOKEN",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "SESSION",
+     "portal.staging.momentumedge.com"
+    ],
+    [
+     "_56b53",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.staging.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.staging.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=WcfMJAlQc09eYi6wBLogZ6FxZjd9wMyybKKD2hj7Wvo&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=CwCObFFRVgA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZfd3M1SFlJeVUybTU4bzZOSExaYTVhMUE1QzRyUlozbmR0NWRHMlRjTT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=WcfMJAlQc09eYi6wBLogZ6FxZjd9wMyybKKD2hj7Wvo&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=CwCObFFRVgA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZfd3M1SFlJeVUybTU4bzZOSExaYTVhMUE1QzRyUlozbmR0NWRHMlRjTT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.staging.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=WcfMJAlQc09eYi6wBLogZ6FxZjd9wMyybKKD2hj7Wvo&execution=fff58941-86a2-447b-89e0-b5c5c0881481&client_id=fulcrum&tab_id=CwCObFFRVgA&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLnN0YWdpbmcubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZfd3M1SFlJeVUybTU4bzZOSExaYTVhMUE1QzRyUlozbmR0NWRHMlRjTT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "demo",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=YYH4s1aXXYy2oTgJ9p4wOS_1uKXCUMx5NkpK1W1om0I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=l2a8ay_OhqI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMk1XYXlTVTQyV1VtbjhIWVE2RE9NMzh3TGR5TlhvNUwyNmM1NTZPdGJYTT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=YYH4s1aXXYy2oTgJ9p4wOS_1uKXCUMx5NkpK1W1om0I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=l2a8ay_OhqI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMk1XYXlTVTQyV1VtbjhIWVE2RE9NMzh3TGR5TlhvNUwyNmM1NTZPdGJYTT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=YYH4s1aXXYy2oTgJ9p4wOS_1uKXCUMx5NkpK1W1om0I&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=l2a8ay_OhqI&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiMk1XYXlTVTQyV1VtbjhIWVE2RE9NMzh3TGR5TlhvNUwyNmM1NTZPdGJYTT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "testuser",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=tuR1SmqwPqw_j_g_Dd3LJP_GPPEXWJGqZoTIc7KLBCY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=f8fGo1cVYW0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZXcTBuV1JnY3Vqc1NUWUJUaU53RkpoNS1zU0NuM2FqQ0ZKbWNjYmRWYz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=tuR1SmqwPqw_j_g_Dd3LJP_GPPEXWJGqZoTIc7KLBCY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=f8fGo1cVYW0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZXcTBuV1JnY3Vqc1NUWUJUaU53RkpoNS1zU0NuM2FqQ0ZKbWNjYmRWYz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=tuR1SmqwPqw_j_g_Dd3LJP_GPPEXWJGqZoTIc7KLBCY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=f8fGo1cVYW0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiNmZXcTBuV1JnY3Vqc1NUWUJUaU53RkpoNS1zU0NuM2FqQ0ZKbWNjYmRWYz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=fFD7puEF1cY2SFBqnHYIO23Sl58QGgwlSTSuapOEfsY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=6dsc2tQQXZ0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiLU1JaW9zVnRlNW9ETGdsVHdxUVA0RFhxakhmMmd6UGkzNHRlUUlIaDY3az0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=fFD7puEF1cY2SFBqnHYIO23Sl58QGgwlSTSuapOEfsY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=6dsc2tQQXZ0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiLU1JaW9zVnRlNW9ETGdsVHdxUVA0RFhxakhmMmd6UGkzNHRlUUlIaDY3az0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=fFD7puEF1cY2SFBqnHYIO23Sl58QGgwlSTSuapOEfsY&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=6dsc2tQQXZ0&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiLU1JaW9zVnRlNW9ETGdsVHdxUVA0RFhxakhmMmd6UGkzNHRlUUlIaDY3az0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "test",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=hLKl133tercExDeX7Wf-pvQkoP-oYHL8bceCdWAJ4lw&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=gS_zz5x8i5o&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiV0Y5dmk0VjlkeVQtQkNtZGtzN0I1N2poOVpHemxnZXkyaC1peWFqNmJRWT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=hLKl133tercExDeX7Wf-pvQkoP-oYHL8bceCdWAJ4lw&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=gS_zz5x8i5o&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiV0Y5dmk0VjlkeVQtQkNtZGtzN0I1N2poOVpHemxnZXkyaC1peWFqNmJRWT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=hLKl133tercExDeX7Wf-pvQkoP-oYHL8bceCdWAJ4lw&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=gS_zz5x8i5o&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiV0Y5dmk0VjlkeVQtQkNtZGtzN0I1N2poOVpHemxnZXkyaC1peWFqNmJRWT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "A00009",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qdKXqJOtfiaIPya8UTCx0abaCOdK2m7vV18CzkVyods&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=RtkBj3BTQpE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiUWtzejM1MzF0X0pPVFlUUzZGV1B6Wkx2VlF6eDZOUC1ESk4tbzVYVFZoaz0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qdKXqJOtfiaIPya8UTCx0abaCOdK2m7vV18CzkVyods&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=RtkBj3BTQpE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiUWtzejM1MzF0X0pPVFlUUzZGV1B6Wkx2VlF6eDZOUC1ESk4tbzVYVFZoaz0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=qdKXqJOtfiaIPya8UTCx0abaCOdK2m7vV18CzkVyods&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=RtkBj3BTQpE&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiUWtzejM1MzF0X0pPVFlUUzZGV1B6Wkx2VlF6eDZOUC1ESk4tbzVYVFZoaz0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  },
+  {
+   "label": "https://iw.demo.trustedchoice.cloud/iw/",
+   "page_url": "https://iw.demo.trustedchoice.cloud/iw/",
+   "user": "demouser@momentumtoolbox.com",
+   "auth_cookies": [
+    [
+     "_e9c51",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "XSRF-TOKEN",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "SESSION",
+     "iw.demo.trustedchoice.cloud"
+    ],
+    [
+     "_110ce",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "AUTH_SESSION_ID",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_AUTH_SESSION_HASH",
+     "auth.demo.momentumedge.com"
+    ],
+    [
+     "KC_RESTART",
+     "auth.demo.momentumedge.com"
+    ]
+   ],
+   "form_action": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=c_R9ziDl7f9l0HteCnmdZglfM_6N9DmIAEHy-cPsM1E&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Zj71Bd1R1F4&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQjlIOGJNdEVXdkd3V203RjFmWU13eEhFdUkwempDQWEwYnBOTzJOY1A2WT0ifQ",
+   "hidden": {
+    "username": "",
+    "password": "",
+    "rememberMe": "",
+    "credentialId": "",
+    "login": "Log In"
+   },
+   "post": {
+    "status": 200,
+    "url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=c_R9ziDl7f9l0HteCnmdZglfM_6N9DmIAEHy-cPsM1E&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Zj71Bd1R1F4&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQjlIOGJNdEVXdkd3V203RjFmWU13eEhFdUkwempDQWEwYnBOTzJOY1A2WT0ifQ",
+    "httperror": null
+   },
+   "final_url": "https://auth.demo.momentumedge.com/realms/MomentumEdge/login-actions/authenticate?session_code=c_R9ziDl7f9l0HteCnmdZglfM_6N9DmIAEHy-cPsM1E&execution=e7bb8b24-2e82-4970-ac06-91b4f753edfc&client_id=fulcrum&tab_id=Zj71Bd1R1F4&client_data=eyJydSI6Imh0dHBzOi8vcG9ydGFsLmRlbW8ubW9tZW50dW1lZGdlLmNvbS9sb2dpbi9vYXV0aDIvY29kZS9rZXljbG9hayIsInJ0IjoiY29kZSIsInN0IjoiQjlIOGJNdEVXdkd3V203RjFmWU13eEhFdUkwempDQWEwYnBOTzJOY1A2WT0ifQ",
+   "error": "Invalid username or password",
+   "redirects": [],
+   "page_snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"> <head> <!-- Google Tag Manager --> <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script> <!-- End Google Tag Manager --> <meta charset=\"utf-8\"> <meta http-equiv=\"Content-Type\" cont",
+   "portal_after": null
+  }
+ ]
+}
