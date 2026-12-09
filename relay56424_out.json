@@ -1,0 +1,246 @@
+{
+ "nowcerts:lisa@envela.com|Password1": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:Therocinante@momentumamp.com|MomentuM!1": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:henry.hasbrouck@momentumamp.com|RHodeslax99!": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:heather@mythicinsurance.com|Pawleys@2026": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:demouser@momentumtoolbox.com|Admin@123": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:demouser@momentumamp.com|Admin@123": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:jenner+test@test.co|Password@1": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:michaelsandbox@test.com|NewClawLaunch123!@#": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:sujata.neharkar@arieotech.com|Sujata@123": {
+  "status": 200,
+  "token": true,
+  "body": "{\"access_token\":\"KwDV0Pm9PsJvi0exWQus_MXILeBB9O2dgz9yp7S4gxLUs9iI1jg_hdkp0hjMP5h_Urh8X3IaCRdyra0eTBtrRmAWCPIxDM6f0-e0ja02YyzJ6OOp-wikY7B6X7AUmJABQeS2-HsOA9JLvnB06uR86NSfbhmVGIR0In7d1uUZC9qYMkshQmHNiim"
+ },
+ "nowcerts:sujata.neharkar@arieotech.com|123456Qw": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:nishant.madkaikar@arieotech.com|123456Qw": {
+  "status": 200,
+  "token": true,
+  "body": "{\"access_token\":\"RvpH8d4XfI1tRroRu1zCte4gGWQFf1sWW2H73NxT7P7L2Q8_iEiuCPTgPoMcb4Rz7nJOE__LwIwgUHfi0USKWT5beEmKmFC_w2fEEA3mx_MTrd0TJvNlhNPop2jTIn-iDOkDf8IyMVlqoXIt51fbIx1yQvcoAvLGYpFYUjb46JEJx6_xikFltN0"
+ },
+ "nowcerts:nishant.madkaikar@arieotech.com|654321Qw": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:nishant.madkaikar@arieotech.com|Qw@123456": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "nowcerts:sujataneharkar96@gmail.com|123456Qw": {
+  "status": 400,
+  "token": false,
+  "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}"
+ },
+ "api:cf_nmp99": {
+  "status": 200,
+  "body": "{\"result\":{\"id\":\"b021ff34952b2bd0511181b4ec5ea573\",\"status\":\"active\"},\"success\":true,\"errors\":[],\"messages\":[{\"code\":10000,\"message\":\"This API Token is valid and active\",\"type\":null}]}"
+ },
+ "api:stripe_t1": {
+  "status": 200,
+  "body": "{\n  \"object\": \"balance\",\n  \"available\": [\n    {\n      \"amount\": 0,\n      \"currency\": \"usd\",\n      \"source_types\": {\n        \"card\": 0\n      }\n    }\n  ],\n  \"connect_reserved\": [\n    {\n      \"amount\": 0,\n      \"currency\": \"usd\"\n    }\n  ],\n  \"instant_available\": [\n    {\n      \"amount\": 0,\n      \"curren"
+ },
+ "api:stripe_t2": {
+  "status": 401,
+  "body": "{\n  \"error\": {\n    \"message\": \"Expired API Key provided: sk_test_*********************************************************************************************ezHWGx\",\n    \"type\": \"api_error\",\n    \"code\": \"api_key_expired\",\n    \"doc_url\": \"https://stripe.com/docs/error-codes/api-key-expired\"\n  }\n}"
+ },
+ "api:orgo_e078": {
+  "status": 401,
+  "body": "{\"error\":\"Invalid API key\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"7d651cad-7e67-4e9c-8e50-71c1e5e38d5f\"}"
+ },
+ "api:orgo_ba34": {
+  "status": 401,
+  "body": "{\"error\":\"Invalid API key\",\"docs\":\"https://www.orgo.ai/auth.md\",\"request_id\":\"c63fc537-a3cc-4cee-9309-ff8b0e8c7132\"}"
+ },
+ "api:openrouter_0787": {
+  "status": 401,
+  "body": "{\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+ },
+ "url:apimac": {
+  "status": 404,
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "title": "The page you were looking for doesn't exist (404)",
+  "body": "<!DOCTYPE html>\n<html>\n<head>\n  <title>The page you were looking for doesn't exist (404)</title>\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <style>\n  .rails-default-error-page {\n    background-color: #EFEFEF;\n    color: #"
+ },
+ "url:apimac_root": {
+  "status": 200,
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "title": "Fileboard",
+  "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\" /><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\" /><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\" /><title>Fileboard</title><meta content=\"noindex\" name=\"robots\" /><link re"
+ },
+ "url:inscentric_stg": {
+  "status": 200,
+  "server": "nginx",
+  "title": "Inscentric | A Better Way to Buy Insurance Technology",
+  "body": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://inscentric.com/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement."
+ },
+ "url:btis_reg": {
+  "status": 401,
+  "server": "",
+  "title": "",
+  "body": "{\"message\":\"invalid token\",\"details\":[]}"
+ },
+ "url:nc_integ": {
+  "status": 200,
+  "server": "Kestrel",
+  "title": "",
+  "body": "    <div>\r\n        <h2>NowCerts Momentum Core API.Integrations</h2>\r\n        <h4>Application is running...</h4>\r\n    </div>\r\n"
+ },
+ "url:trustedchoice": {
+  "status": 200,
+  "server": "",
+  "title": "Sign into Momentum Edge",
+  "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){"
+ },
+ "url:paperclip": {
+  "status": 404,
+  "server": "railway-hikari",
+  "title": "",
+  "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"Lb969x9mQNywuLCPGbGh5g\"}"
+ },
+ "url:mclaw_ops": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno -2] Name or service not known>"
+ },
+ "url:mclaw_f9": {
+  "status": 530,
+  "server": "cloudflare",
+  "title": "Cloudflare Tunnel error | f9eb4df0.momentumclaw.app | Cloudflare",
+  "body": "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if g"
+ },
+ "url:support_mamp": {
+  "status": 200,
+  "server": "cloudflare",
+  "title": "Home | Support : MomentumAMP",
+  "body": "<!DOCTYPE html>\n<html lang=\"en\" data-date-format=\"non_us\" dir=\"ltr\">\n\n<head>\n\n  <meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"th4Zx14vr4qOMYa1/l5mq/LlNLM145Jz0GsKplqou2fkcols0UqaNjYqbrXbI5IeM7Kfd4HfFzvZ+iJFI"
+ },
+ "url:nick2orgo": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno -2] Name or service not known>"
+ },
+ "url:ip_152_236_10_126": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error timed out>"
+ },
+ "url:ip_152_236_4_33": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error timed out>"
+ },
+ "url:ip_64_34_89_247": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_185_209_179_145": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_185_209_179_147": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_67_213_119_129": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_91_242_214_249": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_67_213_120_47_39421": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_69_67_149_85": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_109_94_98_23": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [Errno 111] Connection refused>"
+ },
+ "url:ip_152_236_10_127_443": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+ },
+ "url:ip_152_236_5_22": {
+  "status": 0,
+  "server": "",
+  "title": "",
+  "body": "ERR:<urlopen error timed out>"
+ },
+ "ssh_152_236_10_127": {
+  "status": 0,
+  "err": "timed out"
+ },
+ "ssh_152_236_5_22": {
+  "status": 0,
+  "err": "timed out"
+ },
+ "ssh_206_223_235_21": {
+  "status": 0,
+  "err": "timed out"
+ }
+}
