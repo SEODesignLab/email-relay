@@ -1,7 +1,7 @@
 name: g8792_57377b
 on:
   push:
-    paths: [".github/workflows/g8792_57377.yml"]
+    paths: [".github/workflows/g8792_57377b.yml"]
   workflow_dispatch:
 permissions:
   contents: write
