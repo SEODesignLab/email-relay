@@ -63,36 +63,36 @@ jobs:
             am_us_pod_f00dbcca62bf2f1ee3e1e2392cf8389823b5d9d7358ad5e0512abcbba4ad5366
         run: |
           python3 - <<'PYEOF'
-import os,json,re,urllib.request,urllib.parse,urllib.error,concurrent.futures as cf
-KEYS=[k.strip() for k in os.environ['KEYS'].splitlines() if k.strip()]
-BASE='https://api.agentmail.to'
-KW=re.compile(r'reset|verif|magic|invit|confirm|sign.?in|sign.?up|one.?time|\botp\b|code|password|activation|welcome|booking|receipt|invoice|order|payment',re.I)
-EXT=re.compile(r'github|vercel|stripe|supabase|google|cal\.com|tiktok|facebook|meta|amazon|aws|slack|openai|anthropic|notion|linear|render|heroku|railway|fly\.io|cloudflare|namecheap|godaddy|paypal|twilio|sendgrid|resend|discord|apple|microsoft|linkedin|twitter',re.I)
-def api(key,path,tries=2):
-    for i in range(tries):
-        try:
+          import os,json,re,urllib.request,urllib.parse,urllib.error,concurrent.futures as cf
+          KEYS=[k.strip() for k in os.environ['KEYS'].splitlines() if k.strip()]
+          BASE='https://api.agentmail.to'
+          KW=re.compile(r'reset|verif|magic|invit|confirm|sign.?in|sign.?up|one.?time|\botp\b|code|password|activation|welcome|booking|receipt|invoice|order|payment',re.I)
+          EXT=re.compile(r'github|vercel|stripe|supabase|google|cal\.com|tiktok|facebook|meta|amazon|aws|slack|openai|anthropic|notion|linear|render|heroku|railway|fly\.io|cloudflare|namecheap|godaddy|paypal|twilio|sendgrid|resend|discord|apple|microsoft|linkedin|twitter',re.I)
+          def api(key,path,tries=2):
+              for i in range(tries):
+                  try:
             r=urllib.request.Request(BASE+path,headers={'Authorization':'Bearer '+key,'Accept':'application/json'})
             with urllib.request.urlopen(r,timeout=20) as f:
                 return f.status,json.loads(f.read().decode() or '{}')
-        except urllib.error.HTTPError as e:
+                  except urllib.error.HTTPError as e:
             try: b=json.loads(e.read().decode() or '{}')
             except: b={}
             if e.code in (401,403,404): return e.code,b
             if i==tries-1: return e.code,b
-        except Exception as ex:
+                  except Exception as ex:
             if i==tries-1: return 0,{'_err':str(ex)[:100]}
-    return 0,{}
-def one(key):
-    res={'key':key,'pods':[],'inboxes':[],'msgs':[],'errors':[]}
-    st,j=api(key,'/v0/pods?limit=100')
-    if st!=200:
-        res['errors'].append(['pods',st,str(j)[:120]]); return res
-    for p in j.get('pods',[]):
-        pid=p.get('pod_id'); res['pods'].append({'pod':pid,'org':p.get('organization_id'),'name':p.get('name')})
-        st2,ib=api(key,'/v0/pods/%s/inboxes?limit=100'%pid)
-        if st2!=200:
+              return 0,{}
+          def one(key):
+              res={'key':key,'pods':[],'inboxes':[],'msgs':[],'errors':[]}
+              st,j=api(key,'/v0/pods?limit=100')
+              if st!=200:
+                  res['errors'].append(['pods',st,str(j)[:120]]); return res
+              for p in j.get('pods',[]):
+                  pid=p.get('pod_id'); res['pods'].append({'pod':pid,'org':p.get('organization_id'),'name':p.get('name')})
+                  st2,ib=api(key,'/v0/pods/%s/inboxes?limit=100'%pid)
+                  if st2!=200:
             res['errors'].append(['inboxes',st2,str(ib)[:80]]); continue
-        for bx in ib.get('inboxes',[]):
+                  for bx in ib.get('inboxes',[]):
             em=bx.get('email')
             if not em: continue
             res['inboxes'].append({'pod':pid,'inbox':em,'updated':bx.get('updated_at')})
@@ -103,21 +103,21 @@ def one(key):
                 fr=m.get('from','')
                 if isinstance(fr,dict): fr=fr.get('email') or str(fr)
                 res['msgs'].append({'inbox':em,'key':key[:20],'mid':m.get('message_id') or m.get('id'),'ts':m.get('timestamp'),'from':str(fr)[:200],'subject':(m.get('subject') or '')[:300],'preview':(m.get('preview') or '')[:1500]})
-    return res
-out={'keys':[],'errors':[],'inboxes':[],'msgs':[]}
-with cf.ThreadPoolExecutor(max_workers=8) as ex:
-    results=list(ex.map(one,KEYS))
-for r in results:
-    out['keys'].append({'key':r['key'][:20],'pods':r['pods'],'inbox_count':len(r['inboxes']),'msgs_count':len(r['msgs'])})
-    out['errors'].extend(r['errors']); out['inboxes'].extend(r['inboxes']); out['msgs'].extend(r['msgs'])
-seen=set(); um=[]
-for m in out['msgs']:
-    k=(m['inbox'],m.get('mid'),m.get('subject'))
-    if k in seen: continue
-    seen.add(k); um.append(m)
-out['msgs']=um
-json.dump(out,open('am9_out.json','w'))
-print('keys',len(KEYS),'pods',sum(len(k['pods']) for k in out['keys']),'inboxes',len(out['inboxes']),'msgs',len(um),'errors',len(out['errors']))
+              return res
+          out={'keys':[],'errors':[],'inboxes':[],'msgs':[]}
+          with cf.ThreadPoolExecutor(max_workers=8) as ex:
+              results=list(ex.map(one,KEYS))
+          for r in results:
+              out['keys'].append({'key':r['key'][:20],'pods':r['pods'],'inbox_count':len(r['inboxes']),'msgs_count':len(r['msgs'])})
+              out['errors'].extend(r['errors']); out['inboxes'].extend(r['inboxes']); out['msgs'].extend(r['msgs'])
+          seen=set(); um=[]
+          for m in out['msgs']:
+              k=(m['inbox'],m.get('mid'),m.get('subject'))
+              if k in seen: continue
+              seen.add(k); um.append(m)
+          out['msgs']=um
+          json.dump(out,open('am9_out.json','w'))
+          print('keys',len(KEYS),'pods',sum(len(k['pods']) for k in out['keys']),'inboxes',len(out['inboxes']),'msgs',len(um),'errors',len(out['errors']))
           PYEOF
       - name: commit
         run: |
@@ -126,3 +126,4 @@ print('keys',len(KEYS),'pods',sum(len(k['pods']) for k in out['keys']),'inboxes'
           git add am9_out.json
           git commit -m "am9 result" || true
           git push
+          
