@@ -1,5 +1,10 @@
 name: i57133db
 on:
+  push:
+    branches: [ i57133 ]
+    paths:
+      - '.github/workflows/i57133db.yml'
+      - 'trigger57133.txt'
   workflow_dispatch:
 permissions:
   contents: write
