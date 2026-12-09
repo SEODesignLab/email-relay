@@ -1,0 +1,56 @@
+kc-root-full 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+kc-realms 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+kc-admin 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:master 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:momentum 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:momentum-edge 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:momentumedge 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:trustedchoice 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:iw 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:edge 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+wellknown:Momentum-Edge 200 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" lang="en">  <h
+apimac-login 404 <!DOCTYPE html> <html> <head>   <title>The page you were looking for doesn't exist (404)</title>   <meta name="viewport" content="width=device-width,initial-scale=1">   <style>   .
+apimac-signin 404 <!DOCTYPE html> <html> <head>   <title>The page you were looking for doesn't exist (404)</title>   <meta name="viewport" content="width=device-width,initial-scale=1">   <style>   .
+tok:master:admin-cli 403 {"timestamp":"2026-12-09T22:57:20.760+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:master:account 403 {"timestamp":"2026-12-09T22:57:20.790+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:master:security-admin-console 403 {"timestamp":"2026-12-09T22:57:20.845+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:master:momentum-edge 403 {"timestamp":"2026-12-09T22:57:20.864+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:master:iw 403 {"timestamp":"2026-12-09T22:57:20.961+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:master:momentumedgedev 403 {"timestamp":"2026-12-09T22:57:20.943+00:00","status":403,"error":"Forbidden","path":"/iw/realms/master/protocol/openid-connect/token"}
+tok:momentum:admin-cli 403 {"timestamp":"2026-12-09T22:57:20.941+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum:account 403 {"timestamp":"2026-12-09T22:57:20.947+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum:security-admin-console 403 {"timestamp":"2026-12-09T22:57:20.932+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum:momentum-edge 403 {"timestamp":"2026-12-09T22:57:20.932+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum:iw 403 {"timestamp":"2026-12-09T22:57:20.940+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum:momentumedgedev 403 {"timestamp":"2026-12-09T22:57:20.936+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum/protocol/openid-connect/token"}
+tok:momentum-edge:admin-cli 403 {"timestamp":"2026-12-09T22:57:20.950+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentum-edge:account 403 {"timestamp":"2026-12-09T22:57:20.948+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentum-edge:security-admin-console 403 {"timestamp":"2026-12-09T22:57:20.939+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentum-edge:momentum-edge 403 {"timestamp":"2026-12-09T22:57:20.939+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentum-edge:iw 403 {"timestamp":"2026-12-09T22:57:20.971+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentum-edge:momentumedgedev 403 {"timestamp":"2026-12-09T22:57:20.992+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentum-edge/protocol/openid-connect/token"}
+tok:momentumedge:admin-cli 403 {"timestamp":"2026-12-09T22:57:21.052+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:momentumedge:account 403 {"timestamp":"2026-12-09T22:57:21.054+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:momentumedge:security-admin-console 403 {"timestamp":"2026-12-09T22:57:21.051+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:momentumedge:momentum-edge 403 {"timestamp":"2026-12-09T22:57:21.051+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:momentumedge:iw 403 {"timestamp":"2026-12-09T22:57:21.046+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:momentumedge:momentumedgedev 403 {"timestamp":"2026-12-09T22:57:21.051+00:00","status":403,"error":"Forbidden","path":"/iw/realms/momentumedge/protocol/openid-connect/token"}
+tok:trustedchoice:admin-cli 403 {"timestamp":"2026-12-09T22:57:21.054+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+tok:trustedchoice:account 403 {"timestamp":"2026-12-09T22:57:21.046+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+tok:trustedchoice:security-admin-console 403 {"timestamp":"2026-12-09T22:57:21.056+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+tok:trustedchoice:momentum-edge 403 {"timestamp":"2026-12-09T22:57:21.050+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+tok:trustedchoice:iw 403 {"timestamp":"2026-12-09T22:57:21.047+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+tok:trustedchoice:momentumedgedev 403 {"timestamp":"2026-12-09T22:57:21.050+00:00","status":403,"error":"Forbidden","path":"/iw/realms/trustedchoice/protocol/openid-connect/token"}
+nctok2:sujata.neharkar@arieotech.com 200 {"access_token":"QvzXfvDQZte8oRKBqbUxCZqcHsbfPfZvbhr1g4GZcdeZDvTjftXXY5qU5JCK4TpGLFv2wSZYpwb1vuCHONS-1UV1Jt-Px-JUIeT87djKRG1qRphWUmLv6CtxKHjgCI_j6g6av7fAbhs07rJ13zsMhuSZleWSXue_MI5
+nctok2:travis.lewis@insurancegig.com 200 {"access_token":"urnNpsjtcT89EglH05Bz7ezGLg6E9FuqxleqDT1XmujZBSX829n8NxkN3_E_tTp_lWXikuSuAfHS6fL3dlUdQglhZ38Hs5JwswDdjbgLBXoPxfPZsv46fE8kJp0Ht57bpad5B8TJhRJYPLg9XLGkBN2ZAIvD7vekrVy
+apimac-webhook-post 401 {"success":false,"error":"Missing signature headers"}
+od2:InsuredList:nctok2:sujata.neharkar@arieotech.com 200 {"@odata.context":"https://api.nowcerts.com/api/$metadata#InsuredList","@odata.count":1407,"value":[{"id":"ca7f6d37-4b68-49d0-bec7-002c5896136b","commercialName":"Day, Kylee","firs
+od2:AgentList:nctok2:sujata.neharkar@arieotech.com 200 {"@odata.context":"https://api.nowcerts.com/api/$metadata#AgentList","@odata.count":50,"value":[{"id":"d81f09b1-ae51-49c4-aab1-075872ec5a49","firstName":"Pratik","lastName":"Kasabe
+od2:PolicyList:nctok2:sujata.neharkar@arieotech.com 400 {"error":{"code":"","message":"Could not find a property named 'Id' on type 'BusinessEntities.OData.PolicyList'."}}
+od2:CustomerList:nctok2:sujata.neharkar@arieotech.com 404 {"message":"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/CustomerList?$count=true&$top=3&$skip=0&$orderby=Id'."}
+od2:AgencyList:nctok2:sujata.neharkar@arieotech.com 404 {"message":"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/AgencyList?$count=true&$top=3&$skip=0&$orderby=Id'."}
+od2:InsuredList:nctok2:travis.lewis@insurancegig.com 200 {"@odata.context":"https://api.nowcerts.com/api/$metadata#InsuredList","@odata.count":1407,"value":[{"id":"ca7f6d37-4b68-49d0-bec7-002c5896136b","commercialName":"Day, Kylee","firs
+od2:AgentList:nctok2:travis.lewis@insurancegig.com 200 {"@odata.context":"https://api.nowcerts.com/api/$metadata#AgentList","@odata.count":50,"value":[{"id":"d81f09b1-ae51-49c4-aab1-075872ec5a49","firstName":"Pratik","lastName":"Kasabe
+od2:PolicyList:nctok2:travis.lewis@insurancegig.com 400 {"error":{"code":"","message":"Could not find a property named 'Id' on type 'BusinessEntities.OData.PolicyList'."}}
+od2:CustomerList:nctok2:travis.lewis@insurancegig.com 404 {"message":"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/CustomerList?$count=true&$top=3&$skip=0&$orderby=Id'."}
+od2:AgencyList:nctok2:travis.lewis@insurancegig.com 404 {"message":"No HTTP resource was found that matches the request URI 'https://api.nowcerts.com/api/AgencyList?$count=true&$top=3&$skip=0&$orderby=Id'."}
