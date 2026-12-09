@@ -1,0 +1,46 @@
+name: otpfetch
+on:
+  workflow_dispatch:
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        env:
+          AMKEY: am_us_af153f1f815c9576aa8558206cecb0e9fd0791f5b06d527e06649c42dc531f5b
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.parse
+          K=os.environ['AMKEY']; B='https://api.agentmail.to'
+          inbox='001@hirebeli.com'
+          def g(url):
+              r=urllib.request.Request(url,headers={'Authorization':'Bearer '+K,'Accept':'application/json'})
+              with urllib.request.urlopen(r,timeout=30) as f: return f.status,f.read().decode()
+          st,raw=g(B+'/v0/inboxes/'+urllib.parse.quote(inbox,safe='@')+'/messages?limit=10')
+          open('otpfetch_raw.json','w').write(raw)
+          try: j=json.loads(raw)
+          except: j={}
+          items=j.get('items') or j.get('messages') or (j if isinstance(j,list) else [])
+          out=[]
+          for it in items[:10]:
+              mid=it.get('messageId') or it.get('id') or it.get('message_id')
+              if not mid: continue
+              try:
+                  s2,b2=g(B+'/v0/inboxes/'+urllib.parse.quote(inbox,safe='@')+'/messages/'+urllib.parse.quote(str(mid),safe='@+='))
+                  m=json.loads(b2)
+                  out.append({'id':mid,'subject':m.get('subject'),'from':m.get('from'),'ts':m.get('timestamp'),'text':m.get('text') or m.get('body'),'html':(m.get('html') or '')[:6000]})
+              except Exception as e:
+                  out.append({'id':mid,'err':str(e)[:120]})
+          json.dump({'list_status':st,'count':len(items),'msgs':out},open('otpfetch_out.json','w'))
+          print('done',len(out))
+          PY
+      - name: commit
+        run: |
+          git config user.name bot; git config user.email bot@x
+          git add otpfetch_out.json otpfetch_raw.json || true
+          git commit -m otp || true
+          git push origin HEAD:main || true

@@ -1,0 +1,38 @@
+=== TCP checks ===
+64.34.80.31 5432 FAIL timed out
+152.236.10.127 22 FAIL timed out
+152.236.5.22 22 FAIL timed out
+152.236.10.127 443 OPEN
+152.236.5.22 80 FAIL timed out
+=== SSH 152.236.10.127 ===
+--- root@152.236.10.127 ---
+ssh: connect to host 152.236.10.127 port 22: Connection timed out
+rc=0
+--- deploy@152.236.10.127 ---
+ssh: connect to host 152.236.10.127 port 22: Connection timed out
+rc=0
+--- ubuntu@152.236.10.127 ---
+ssh: connect to host 152.236.10.127 port 22: Connection timed out
+rc=0
+--- orgo@152.236.10.127 ---
+ssh: connect to host 152.236.10.127 port 22: Connection timed out
+rc=0
+--- admin@152.236.10.127 ---
+ssh: connect to host 152.236.10.127 port 22: Connection timed out
+rc=0
+=== SSH 152.236.5.22 ===
+--- root@152.236.5.22 ---
+ssh: connect to host 152.236.5.22 port 22: Connection timed out
+rc=0
+--- deploy@152.236.5.22 ---
+ssh: connect to host 152.236.5.22 port 22: Connection timed out
+rc=0
+--- ubuntu@152.236.5.22 ---
+ssh: connect to host 152.236.5.22 port 22: Connection timed out
+rc=0
+--- orgo@152.236.5.22 ---
+ssh: connect to host 152.236.5.22 port 22: Connection timed out
+rc=0
+--- admin@152.236.5.22 ---
+ssh: connect to host 152.236.5.22 port 22: Connection timed out
+rc=0

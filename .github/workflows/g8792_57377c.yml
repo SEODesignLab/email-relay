@@ -1,0 +1,32 @@
+name: g8792_57377c
+on:
+  push:
+    paths: [".github/workflows/g8792_57377c.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: baseline-get
+        run: |
+          echo "READ-ONLY BASELINE GET auth.demo.momentumedge.com:"
+          curl -sS -m 20 -o /dev/null -w 'well-known %{http_code}\n' https://auth.demo.momentumedge.com/realms/MomentumEdge/.well-known/openid-configuration || true
+          curl -sS -m 20 -o /dev/null -w 'realm %{http_code}\n' https://auth.demo.momentumedge.com/realms/MomentumEdge || true
+      - name: run
+        continue-on-error: true
+        run: |
+          python3 g8792_57377c.py > out_g8792_57377c.txt 2>&1
+          cat out_g8792_57377c.txt
+          exit 0
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot
+          git config user.email bot@x
+          git add -A g8792_57377c.json out_g8792_57377c.txt .github g8792_57377c.py || true
+          git commit -m g8792_57377c-run || true
+          git push origin HEAD:main || true

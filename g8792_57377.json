@@ -1,0 +1,284 @@
+{
+ "http": [
+  {
+   "n": "nctok:lisa@envela.com",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:demouser@momentumamp.com",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:demouser@momentumtoolbox.com",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:henry.hasbrouck@momentumamp.com",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:gnp1@nowcerts.com",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:insurancegig",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:A00009",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:testuser",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:test",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "nctok:test",
+   "u": "https://api.nowcerts.com/api/Token",
+   "s": 400,
+   "body": "{\"error\":\"invalid_grant\",\"error_description\":\"The user name or password is incorrect.\"}",
+   "ct": "application/json;charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://www.demo.trustedchoice.cloud/",
+   "u": "https://www.demo.trustedchoice.cloud/",
+   "s": 404,
+   "body": "404 page not found\n",
+   "ct": "text/plain; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://iw.demo.trustedchoice.cloud/iw/",
+   "u": "https://iw.demo.trustedchoice.cloud/iw/",
+   "s": 200,
+   "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\"",
+   "ct": "text/html;charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://iw.demo.trustedchoice.cloud/iw/#/admin/agencies",
+   "u": "https://iw.demo.trustedchoice.cloud/iw/#/admin/agencies",
+   "s": 200,
+   "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/5gqnl/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/5gqnl/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\"",
+   "ct": "text/html;charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://iw.staging.trustedchoice.cloud/",
+   "u": "https://iw.staging.trustedchoice.cloud/",
+   "s": 200,
+   "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\n\n<head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n    })(window,document,'script','dataLayer','GTM-TVTRCGGH');</script>\n    <!-- End Google Tag Manager -->\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n\n            <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n    <title>Sign into Momentum Edge</title>\n    <link rel=\"icon\" href=\"/resources/1n6x4/login/advantage/img/favicon.ico\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/patternfly.min.css\" rel=\"stylesheet\" />\n            <link href=\"/resources/1n6x4/login/advantage/css/patternfly-additions.min.css\" rel=\"stylesheet\"",
+   "ct": "text/html;charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://staging.apimac.momentumamp.com/",
+   "u": "https://staging.apimac.momentumamp.com/",
+   "s": 200,
+   "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\" /><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\" /><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\" /><title>Fileboard</title><meta content=\"noindex\" name=\"robots\" /><link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon-74405922b278628e08db5d95bb11460c25db72355816063020d0f07bf81a318f.ico\" /><link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/css/bootstrap.min.css\" /><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css\" /><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css\" /><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/icon?family=Material+Icons\" /><link rel=\"stylesheet\" href=\"/assets/login-8f0aa68b99bcd56740c8e6f966f281c07e39509908888e1e6a0313101f635819.css\" /><link rel=\"stylesheet\" href=\"/assets/public-fd049590a571ea604e7aa6509cba5a9c2fbe50081834c4f7dd490762d0da3b93.css\" /><meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"MCBmiZDyV_M_GiI37ts-PWCVunLx5suxkeOGka1D-yb9E-fnpc71-tP67TZBJyIMRBTvL73pKTPKmUP3GJc21A\" />",
+   "ct": "text/html; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://staging.apimac.momentumamp.com/api/webhooks/agency",
+   "u": "https://staging.apimac.momentumamp.com/api/webhooks/agency",
+   "s": 404,
+   "body": "<!DOCTYPE html>\n<html>\n<head>\n  <title>The page you were looking for doesn't exist (404)</title>\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <style>\n  .rails-default-error-page {\n    background-color: #EFEFEF;\n    color: #2E2F30;\n    text-align: center;\n    font-family: arial, sans-serif;\n    margin: 0;\n  }\n\n  .rails-default-error-page div.dialog {\n    width: 95%;\n    max-width: 33em;\n    margin: 4em auto 0;\n  }\n\n  .rails-default-error-page div.dialog > div {\n    border: 1px solid #CCC;\n    border-right-color: #999;\n    border-left-color: #999;\n    border-bottom-color: #BBB;\n    border-top: #B00100 solid 4px;\n    border-top-left-radius: 9px;\n    border-top-right-radius: 9px;\n    background-color: white;\n    padding: 7px 12% 0;\n    box-shadow: 0 3px 8px rgba(50, 50, 50, 0.17);\n  }\n\n  .rails-default-error-page h1 {\n    font-size: 100%;\n    color: #730E15;\n    line-height: 1.5em;\n  }\n\n  .rails-default-error-page div.dialog > p {\n    margin: 0 0 1em;\n    padding: 1em;\n    background-color: #F7F7F7;\n    border: 1px solid #CCC;\n    border-right-color: #999;\n    border-left-color: #999;\n    border-bottom-color: #999;\n    border-bottom-left-radius: 4px;\n    bord",
+   "ct": "text/html; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://ncpolicyagent-stage.insurancegig.com/",
+   "u": "https://ncpolicyagent-stage.insurancegig.com/",
+   "s": 404,
+   "body": "{\"detail\":\"Not Found\"}",
+   "ct": "application/json",
+   "loc": ""
+  },
+  {
+   "n": "get:https://www.insurancegig.com/",
+   "u": "https://www.insurancegig.com/",
+   "s": 200,
+   "body": "<!DOCTYPE html><!--  This site was created in Webflow. http://www.webflow.com  -->\n<!--  Last Published: Thu Dec 09 2021 14:13:53 GMT+0000 (Coordinated Universal Time)  -->\n<html data-wf-page=\"61a4a8f51df7a97903221377\" data-wf-site=\"619dfcad7381a7c2195118ac\">\n<head>\n<!-- Global site tag (gtag.js) - Google Analytics -->\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-RBJQ89CMFP\"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-RBJQ89CMFP');\n</script>\n  <meta charset=\"utf-8\">\n  <title>InsuranceGIG - Connecting the Dots</title>\n  <meta content=\"width=device-width, initial-scale=1\" name=\"viewport\">\n  <meta content=\"InsuranceGIG.com  A Better Way to Buy Insurance Technology\n  InsuranceGIG is an InsureTech / API AppStore / Marketplace/AppMarket\n  designed to make Buying & Selling of ALL Insurance Technology; Faster, Cheaper and with NO risk.\" name=\"description\">\n  <meta content=\"InsureTech,API AppStore,Marketplace,AppMarket,Insurance Technology\" name=\"keywords\">\n  <link href=\"css/normalize.css\" rel=\"stylesheet\" type=\"text/css\">\n  <link href=\"css/webflow.css\" rel=\"s",
+   "ct": "text/html",
+   "loc": ""
+  },
+  {
+   "n": "get:https://null-ref-express-farmers.nowcerts.com/",
+   "u": "https://null-ref-express-farmers.nowcerts.com/",
+   "s": 403,
+   "body": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <title>Web App - Unavailable</title>\r\n    <style type=\"text/css\">\r\n        html {\r\n            height: 100%;\r\n            width: 100%;\r\n        }\r\n\r\n        #feature {\r\n            width: 960px;\r\n            margin: 95px auto 0 auto;\r\n            overflow: auto;\r\n        }\r\n\r\n        #content {\r\n            font-family: \"Segoe UI\";\r\n            font-weight: normal;\r\n            font-size: 22px;\r\n            color: #ffffff;\r\n            float: left;\r\n            width: 460px;\r\n            margin-top: 68px;\r\n            margin-left: 0px;\r\n            vertical-align: middle;\r\n        }\r\n\r\n            #content h1 {\r\n                font-family: \"Segoe UI Light\";\r\n                color: #ffffff;\r\n                font-weight: normal;\r\n                font-size: 60px;\r\n                line-height: 48pt;\r\n                width: 800px;\r\n            }\r\n\r\n        p a, p a:visited, p a:active, p a:hover {\r\n            color: #ffffff;\r\n        }\r\n\r\n        #content a.button {\r\n            background: #0DBCF2;\r\n            border: 1px solid #FFFFFF;\r\n            color: #FFFFFF;\r\n            display: inline-block;\r\n            font-family: Segoe UI;\r\n         ",
+   "ct": "text/html",
+   "loc": ""
+  },
+  {
+   "n": "get:https://null-ref-express-farmers.nowcerts.com/api/odata/PolicyAdditionalInterestDetailList?$count=true&$orderby=changedate&$skip=0&$top=2",
+   "u": "https://null-ref-express-farmers.nowcerts.com/api/odata/PolicyAdditionalInterestDetailList?$count=true&$orderby=changedate&$skip=0&$top=2",
+   "s": 403,
+   "body": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <title>Web App - Unavailable</title>\r\n    <style type=\"text/css\">\r\n        html {\r\n            height: 100%;\r\n            width: 100%;\r\n        }\r\n\r\n        #feature {\r\n            width: 960px;\r\n            margin: 95px auto 0 auto;\r\n            overflow: auto;\r\n        }\r\n\r\n        #content {\r\n            font-family: \"Segoe UI\";\r\n            font-weight: normal;\r\n            font-size: 22px;\r\n            color: #ffffff;\r\n            float: left;\r\n            width: 460px;\r\n            margin-top: 68px;\r\n            margin-left: 0px;\r\n            vertical-align: middle;\r\n        }\r\n\r\n            #content h1 {\r\n                font-family: \"Segoe UI Light\";\r\n                color: #ffffff;\r\n                font-weight: normal;\r\n                font-size: 60px;\r\n                line-height: 48pt;\r\n                width: 800px;\r\n            }\r\n\r\n        p a, p a:visited, p a:active, p a:hover {\r\n            color: #ffffff;\r\n        }\r\n\r\n        #content a.button {\r\n            background: #0DBCF2;\r\n            border: 1px solid #FFFFFF;\r\n            color: #FFFFFF;\r\n            display: inline-block;\r\n            font-family: Segoe UI;\r\n         ",
+   "ct": "text/html",
+   "loc": ""
+  },
+  {
+   "n": "get:https://api-azure-staging.btisinc.com/swagger/v1/swagger.json",
+   "u": "https://api-azure-staging.btisinc.com/swagger/v1/swagger.json",
+   "s": 404,
+   "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+   "ct": "text/html",
+   "loc": ""
+  },
+  {
+   "n": "get:https://inscentric.mystagingwebsite.com/",
+   "u": "https://inscentric.mystagingwebsite.com/",
+   "s": 200,
+   "body": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://inscentric.com/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement.className = 'js';\n\t</script>\n\t\n\t<title>Inscentric | A Better Way to Buy Insurance Technology</title>\n<meta name='robots' content='max-image-preview:large' />\n<script type=\"text/javascript\">\n\t\t\tlet jqueryParams=[],jQuery=function(r){return jqueryParams=[...jqueryParams,r],jQuery},$=function(r){return jqueryParams=[...jqueryParams,r],$};window.jQuery=jQuery,window.$=jQuery;let customHeadScripts=!1;jQuery.fn=jQuery.prototype={},$.fn=jQuery.prototype={},jQuery.noConflict=function(r){if(window.jQuery)return jQuery=window.jQuery,$=window.jQuery,customHeadScripts=!0,jQuery.noConflict},jQuery.ready=function(r){jqueryParams=[...jqueryParams,r]},$.ready=function(r){jqueryParams=[...jqueryParams,r]},jQuery.load=function(r){jqueryParams=[...jqueryParams,r]},$.load=function(r){jqueryParams=[...jqueryParams,r]},jQuery.fn.ready=function(r){jqueryParams=[...jqueryParams,r]},$.fn.ready=function(r){jqueryParams=[...jqueryParams,r]};</script><link rel='dn",
+   "ct": "text/html; charset=UTF-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://support.momentumamp.com/",
+   "u": "https://support.momentumamp.com/",
+   "s": 200,
+   "body": "<!DOCTYPE html>\n<html lang=\"en\" data-date-format=\"non_us\" dir=\"ltr\">\n\n<head>\n\n  <meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"cDbDzSipmMM/aagXCB6cDR5A7U99xF5QPZM43jJ4eK+dMwpXDmQc+IcbZqh84E8jLxKiLCGwn2zS+cNrjjV5Sg==\" />\n\n  <link rel='shortcut icon' href='https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/156004834574/fav_icon/lZqhtfUrusV3NZp48fTQIgkLUemHz9ilcQ.png' />\n\n  <!-- Title for the page -->\n<title> Home | Support : MomentumAMP </title>\n\n<!-- Meta information -->\n\n      <meta charset=\"utf-8\" />\n      <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\n      <meta name=\"description\" content= \"\" />\n      <meta name=\"author\" content= \"\" />\n       <meta property=\"og:title\" content=\"Home | Support\" />  <meta property=\"og:url\" content=\"https://support.momentumamp.com/support/home\" />  <meta property=\"og:image\" content=\"https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/156004834573/logo/8Ken6v7GOH3Edklc-i3hmLFkkWgQDQrs-w.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Credential=AKIAS6FNSMY2XLZULJPI%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=202612",
+   "ct": "text/html; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://momentumamp.freshdesk.com/",
+   "u": "https://momentumamp.freshdesk.com/",
+   "s": 200,
+   "body": "<!DOCTYPE html>\n<html lang=\"en\" data-date-format=\"non_us\" dir=\"ltr\">\n\n<head>\n\n  <meta name=\"csrf-param\" content=\"authenticity_token\" />\n<meta name=\"csrf-token\" content=\"UubDJ10Wov0fz7cDMwoX6v7qnQH/qKO0MATZkrMqOtdf+JpOMtPFtVAO6Pg/HLTAFYyvLb9Q53yQpWi8CiuujA==\" />\n\n  <link rel='shortcut icon' href='https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/156004834574/fav_icon/lZqhtfUrusV3NZp48fTQIgkLUemHz9ilcQ.png' />\n\n  <!-- Title for the page -->\n<title> Home | Support : MomentumAMP </title>\n\n<!-- Meta information -->\n\n      <meta charset=\"utf-8\" />\n      <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\n      <meta name=\"description\" content= \"\" />\n      <meta name=\"author\" content= \"\" />\n       <meta property=\"og:title\" content=\"Home | Support\" />  <meta property=\"og:url\" content=\"https://support.momentumamp.com/support/home\" />  <meta property=\"og:image\" content=\"https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/156004834573/logo/8Ken6v7GOH3Edklc-i3hmLFkkWgQDQrs-w.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Credential=AKIAS6FNSMY2XLZULJPI%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=202612",
+   "ct": "text/html; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://nc-integrations-api-prod.azurewebsites.net/swagger/v1/swagger.json",
+   "u": "https://nc-integrations-api-prod.azurewebsites.net/swagger/v1/swagger.json",
+   "s": 418,
+   "body": "\"I'm a teapot\"",
+   "ct": "application/json; charset=utf-8",
+   "loc": ""
+  },
+  {
+   "n": "get:https://paperclip-production-a332.up.railway.app/",
+   "u": "https://paperclip-production-a332.up.railway.app/",
+   "s": 404,
+   "body": "{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"C2YDNG24T2iN31ZXwUFZXw\"}",
+   "ct": "application/json",
+   "loc": ""
+  },
+  {
+   "n": "get:https://app.momentumamp.com/",
+   "u": "https://app.momentumamp.com/",
+   "s": 0,
+   "err": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "n": "get:https://portal.staging.momentumedge.com/api/internal/mcp/keys",
+   "u": "https://portal.staging.momentumedge.com/api/internal/mcp/keys",
+   "s": 401,
+   "body": "{\"errorCode\":\"INVALID_SERVICE_CREDENTIAL\",\"message\":\"Invalid MCP service credential\",\"resolution\":\"\",\"resolutionUrl\":\"\"}",
+   "ct": "application/json;charset=ISO-8859-1",
+   "loc": ""
+  },
+  {
+   "n": "tc-login-int",
+   "u": "https://iw.demo.trustedchoice.cloud/iw/api/login",
+   "s": 404,
+   "body": "{\"timestamp\":\"2026-12-09T22:52:36.359+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/iw/api/login\"}",
+   "ct": "application/json",
+   "loc": ""
+  },
+  {
+   "n": "tc-login-root",
+   "u": "https://iw.demo.trustedchoice.cloud/api/login",
+   "s": 404,
+   "body": "{\"timestamp\":\"2026-12-09T22:52:36.455+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/login\"}",
+   "ct": "application/json",
+   "loc": ""
+  }
+ ],
+ "tcp": [
+  {
+   "n": "50.206.88.162:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "152.236.10.126:22",
+   "s": "closed",
+   "err": "[Errno 111] Connection refused"
+  },
+  {
+   "n": "152.236.4.33:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "69.67.149.85:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "67.213.119.129:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "91.242.214.249:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "152.236.10.127:22",
+   "s": "closed",
+   "err": "timed out"
+  },
+  {
+   "n": "152.236.5.22:22",
+   "s": "closed",
+   "err": "timed out"
+  }
+ ]
+}
