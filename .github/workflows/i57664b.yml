@@ -1,0 +1,37 @@
+name: i57664b
+on:
+  push:
+    paths: [".github/workflows/i57664b.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          R=$(date +%s)
+          : > out/i57664_mint.txt
+          for i in 1 2 3 4; do
+            echo "== attempt $i ==" >> out/i57664_mint.txt
+            curl -s -m 30 -X POST https://www.orgo.ai/api/v1/agents \
+              -H 'Content-Type: application/json' -H 'User-Agent: Mozilla/5.0' \
+              -d "{\"name\":\"artex-i57664-${R}-${i}\"}" -w "\nHTTP %{http_code}\n" >> out/i57664_mint.txt 2>&1 || true
+            sleep 3
+          done
+          echo "== bops health ==" >> out/i57664_mint.txt
+          curl -s -m 20 -w "\nHTTP %{http_code}\n" https://bops.orgo.ai/api/health >> out/i57664_mint.txt 2>&1 || true
+          exit 0
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot
+          git config user.email bot@x
+          git add -A out || true
+          git commit -m i57664-mint || true
+          git push origin HEAD:refs/heads/i57664-results --force || true
