@@ -1,0 +1,31 @@
+name: i61090api
+on:
+  push:
+    branches: [ i57133 ]
+    paths:
+      - '.github/workflows/i61090api.yml'
+      - 'trigger61090.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pg8000
+      - name: run
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          python3 db61090.py 2>&1 | tee out/db61090.txt
+          exit 0
+      - name: commit
+        if: always()
+        run: |
+          git config user.email a@b.c; git config user.name relay
+          git add -A out db61090.py .github || true
+          git commit -m i61090api || true
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
