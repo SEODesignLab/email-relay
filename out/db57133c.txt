@@ -1,0 +1,246 @@
+START 23:55:54
+=== CONF_cluster_settings (1) ===
+CONF_cluster_settings	baace2ac-5e12-42c7-955e-bc11cb71c827	200	2026-03-03 12:07:40.287955+00:00	
+ERR CONF_settings DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '42P01', 'M': 'relation "public.settings" does not exist', 'P': '15', 'F': 'parse_relation.c', 'L': '1371', 'R': 'parserOpenTable'})
+ERR CONF_server_settings DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '42P01', 'M': 'relation "public.server_settings" does not exist', 'P': '15', 'F': 'parse_relation.c', 'L': '1371', 'R': 'parserOpenTable'})
+ERR CONF_app_settings DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '42P01', 'M': 'relation "public.app_settings" does not exist', 'P': '15', 'F': 'parse_relation.c', 'L': '1371', 'R': 'parserOpenTable'})
+=== FLEET_COLS (16) ===
+FLEET_COLS	id	uuid
+FLEET_COLS	name	text
+FLEET_COLS	address	text
+FLEET_COLS	public_host	text
+FLEET_COLS	api_key	text
+FLEET_COLS	environment	text
+FLEET_COLS	enabled	boolean
+FLEET_COLS	max_vms	integer
+FLEET_COLS	health_status	text
+FLEET_COLS	last_health_check	timestamp with time zone
+FLEET_COLS	created_at	timestamp with time zone
+FLEET_COLS	latitude_server_id	text
+FLEET_COLS	latitude_plan_slug	text
+FLEET_COLS	latitude_hourly_rate	numeric
+FLEET_COLS	supports_templates	boolean
+FLEET_COLS	dedicated_project_id	uuid
+=== FLEET_SERVERS (6) ===
+FLEET_SERVERS	a9c81786-a9d7-49c5-b7c9-679505d5e222	orgo-dal-rs4-4	http://185.26.8.113:9000	185.26.8.113	44ba4aa5ecad1bad07efe7ff3fa7cd05b12927eda1283c1fd918728d95d3140d	production	True	50	unhealthy	2026-06-01 11:00:37.009000+00:00	2026-05-30 00:08:20.305773+00:00	sv_1GjbanKp30L2w	rs4-metal-large	6.4400	False	
+FLEET_SERVERS	e887d2d9-6f0d-463d-8e7d-1849130b1f6b	orgo-dal-rs4-5	http://185.26.8.201:9000	185.26.8.201	44ba4aa5ecad1bad07efe7ff3fa7cd05b12927eda1283c1fd918728d95d3140d	production	True	50	healthy	2026-06-01 11:00:39.604000+00:00	2026-05-30 00:08:20.305773+00:00	sv_XDO7NYJgD5Pgw	rs4-metal-large	6.4400	False	
+FLEET_SERVERS	3f410c65-e730-4401-ba91-bbb30a93f2d4	orgo-chi-rs4-1	http://91.242.214.39:9000	91.242.214.39	11acea203a467e93858a9a491df319a568942191a103b4ada08bf82fabff1ea2	production	False	50	unhealthy	2026-05-30 21:09:14.346000+00:00	2026-05-18 05:17:22.611403+00:00	sv_X6KG5meVJ5yPB	rs4-metal-large		False	
+FLEET_SERVERS	81f55dc2-2637-44df-82be-d1573039a055	orgo-mia2-rs4-2	http://69.67.150.195:9000	69.67.150.195	11acea203a467e93858a9a491df319a568942191a103b4ada08bf82fabff1ea2	production	False	50	unhealthy	2026-05-30 21:09:14.492000+00:00	2026-05-21 23:25:28.945912+00:00	sv_zrPm0dmowNKOw	rs4-metal-large		False	
+FLEET_SERVERS	34268211-17ab-41e2-a872-49289b28844e	orgo-mia2-rs4-1	http://67.213.116.19:9000	67.213.116.19	11acea203a467e93858a9a491df319a568942191a103b4ada08bf82fabff1ea2	production	False	50	unhealthy	2026-05-30 21:09:15.023000+00:00	2026-05-20 22:37:30.219928+00:00	sv_zZOo0lqQMNKQY	rs4-metal-large		False	
+FLEET_SERVERS	610b3a7c-c685-4da6-a753-02d0c19332f2	prod-chi-5	http://67.213.119.157:9000	67.213.119.157	44ba4aa5ecad1bad07efe7ff3fa7cd05b12927eda1283c1fd918728d95d3140d	production	False	180	healthy	2026-05-08 19:21:32.341000+00:00	2026-03-09 18:58:11.739500+00:00	sv_dexA0qLWBalQV	rs4-metal-xlarge	3.4000	False	
+=== APIKEYS_COUNT (1) ===
+APIKEYS_COUNT	6380
+=== APIKEYS (30) ===
+APIKEYS	ea1fb34a-3f47-4d2c-b135-f9ff2218fcfa	bb5597bc-028e-4748-9a9e-4e0876f8c27a	87fa6903f90b18cb57f992c73c6ec60423f5a1d97374ffc39da364751a04e273fc3dac74d08708523997de0f555ff40e6ad988660f56fdb816c8f95abe12f70a			2026-05-11 21:42:10.375033+00:00
+APIKEYS	4ab66994-eeb8-4232-bd2c-e82d7c749e51	19c49ece-b243-461f-a333-98c86518264e	ab56befebd189f6ea8991af12f828968407e2913f462d3ac03bf8f6f17f0b6408f259b7435247a48c2400f7beb06b6177d368c41f25fe4824c39f9e67984d29c			2026-05-11 22:25:36.625866+00:00
+APIKEYS	3367a631-b234-4619-ae03-419f27144bdf	3792b200-1cf0-4fc2-9534-d124cf117d96	edef52d375826fdccb575c54a73e26b8695ca4c3586256b0ba48e6eb3e7035fe0d30fa2131524b487214ca3f17d8b4a2db9b670b24b2817d63416c5fb9d36477			2026-05-11 21:03:23.583759+00:00
+APIKEYS	050159c2-dc42-442c-94fb-4cfcc9abacd1	7fb57f26-86d2-463d-8e25-766cfec18376	f24880ccc72cf43fa7c299d44b8d9180240658efbb36a8a86031df0e2362cb2da3ea023f8541788e5f7e9f19fca67e3de5ab762e092372bce23bf9b0d36b0627			2026-05-11 22:38:40.493057+00:00
+APIKEYS	cb6016b6-bdfd-496e-9c13-72ed7634cbe0	db146485-679b-40ff-ba34-b834d7daed5a	1fd267d6538abe598905cc2778e4bab09dc72a33cde0017cdd87250524616fc4fe2b8abd3bbc47a62af8b5fb14e9139dd090c47c8c983269c749d95ab957f814			2026-05-10 18:41:36.013247+00:00
+APIKEYS	337d80cf-c5fa-4880-83dc-def94352e2dd	4c009c19-fa49-4aad-bd0d-12698856e02f	e098b21cd4f65e43f0fda09109e91bff9deec202bfb76f2375c28a69140638f40a82e51218b1800eb0b95794e99be04d507a49276c37ba5d08ec3facf2078f6e			2026-03-27 15:43:35.299076+00:00
+APIKEYS	9d424c22-171d-443a-8110-69d8d1cad315	9f60817e-7880-48b5-83b6-297a98d05ecb	7548ed233c544073d2cf2cf6ceb859d647e331cfe3919a3db8c56f8810877d7d3f7b59bc1dab43cb1582ff9dd3f069e816351c2a42380e1e48126523c00e3728			2026-05-10 23:25:11.340968+00:00
+APIKEYS	0eabbca6-ece0-42ab-b981-b8ba51ee6cf5	648d33a4-c2a4-4cb3-b99e-1b0701ab23f1	108b0500fad4a9e584a494b526677b42e3230d8373642cbee540f864a9008a442374eaddf7c4857fc35db3d248b004e31ef64be14c92b398adabbe3479b7236a			2026-05-13 21:22:54.103584+00:00
+APIKEYS	b7c45ad7-3076-4803-8c4a-b51174556063	1dc0b2e0-e3d6-448b-8be0-c03610e7906b	479b6a49d107269a75793dcfed3c66cd23ae285c176f1a3d66651bc734287b4a543d49c8d709795c21a82c83ff49b1416ed2caa1062443e46f97a445c8329cf5	test	sk_live_69d1…	2026-05-24 04:56:48.241043+00:00
+APIKEYS	a9cd7b8e-058f-4728-bb41-66f110c1ea6b	1dc0b2e0-e3d6-448b-8be0-c03610e7906b	92656e0d2b7a085e9d5130b7d5c04870ce358b453703c53ed1205a133e5cb0746728761501f809fed3bf8e1e0795899f54ef7cddb07f58bce3ed9a237b4e952f		sk_live_7373…	2026-05-24 04:57:18.458987+00:00
+APIKEYS	4a491184-c3fa-49d7-9358-91c6b8900b23	1dc0b2e0-e3d6-448b-8be0-c03610e7906b	277959e4db38e426bba980179fdb8c686107697d919d03f097bcd57e4a501f3c4dbfbd570c654445b31fcd0f07124aec09f672c72603e47fef05ed6fcfd2e93e	testing	sk_live_8d23…	2026-05-24 04:56:22.122733+00:00
+APIKEYS	f1a7fafb-b4c6-4bf2-accf-d94d9b01cc9f	e885d2a9-94ab-4d8b-b51b-dea309d8fea6	8c84b68c1d7f94ad428969d7d28ea89b6ba3cf9b2a31f864b779218bfae0e090004f95ba8f334cb799cefaa16a05a6ee677e5adb8cb721359c797d55364c8f6f			2026-05-24 02:30:02.058914+00:00
+APIKEYS	9b0ce094-4816-4416-99f9-5dbe7eeb5422	676ad84a-9207-4f87-965e-581f8ac6260f	f0c63f318da61c91e3499ea2a48b6585c926ef983c39f37d6a83f6496b17dc4571e6f1b7ee284a3854b68ecb5123bc3deabca59304e46891d914434c65667bc6			2026-05-14 11:02:13.075679+00:00
+APIKEYS	2e4ca356-7f96-45a7-aedf-e0c54a269232	79b96c7d-695c-471f-a1d6-5ad2774a5d83	d269fb41205137551a08189e78efe8e58cb5f13dfdd77e8a0359b3d2cb51a751d7c34b5a24cfd1ac9d7e48bde577acd27bdf9bd2ac67502ebd1d68db7bf2f5e5			2026-05-11 19:14:48.126496+00:00
+APIKEYS	13b5402b-0a4f-4d38-8828-fd37cead1ebc	752f36f6-9170-4fae-b45b-59da5a6efee0	52cf25abaecb4cf3c5f0cc69ab45d9f693c24cb97ee8e1e75b97a0ac4e59344ebf646abca0acbd7a1715710b27986a18cc6df66f140b57e6e89a5f871b6e2cf8			2026-05-14 09:35:38.257320+00:00
+APIKEYS	d312cad0-e4be-4e40-8ef0-bee8dbab0e2a	f9630690-e99b-42f7-841d-50d453d7acaf	3e564c65606a6471d9e1d9f0e28e1ff1a9eb94517732a724220e01faf0d3b917223a7d9d5399ba0e5cb40804eec5269a3a77785d9407853dcab783379505f025			2026-05-14 09:07:28.508716+00:00
+APIKEYS	ff0042f2-1e02-4af8-a6d6-1c5d9d82dca1	a1461811-369e-42d8-a5a6-5a924dfa3bd2	dc8c894a3223b4410d1328d16d6897e530aabcc8f5d6cdbaa57c64f61bf2285e67951cc16d212ab8abf36f5778ece2e5e17beb402afae11dfb8271d0a1220d9b			2026-05-14 08:41:10.766046+00:00
+APIKEYS	a5e71bdb-b75e-487a-b5ee-16cf470dac42	81bbb5a4-8f36-42db-b801-49f10943c94b	5a7e52bf9f646d12e040254fb490280f650c843c677cef5a7550440244b260c0f3ae6c26ff136d2a3396f9e17a778cbe106b607d2a3eb6000f5fd0bb34231f46			2026-05-14 08:39:12.834064+00:00
+APIKEYS	af7558fa-2d66-43b3-b528-f7a85804bd4a	3e42a98f-fb1c-43e9-a3d9-ee9ac6b65bc2	0a1f3385d717067d70d5112c9d259e78b7bf0ebb0c53a4a752817f9d4a25422391de34498d23e213f67ae49c1299cf52b5c2b5c1baf095703f34e085c8ee7d82			2026-05-14 08:27:45.829961+00:00
+APIKEYS	71843c65-02e8-46cf-8e99-00c84a717118	5e077ec7-4c4e-4f0e-9fa0-9b0e6ada29fc	ac552d22aa3636f47b6757b29ff8940837c7715d0661554751e9d558e15fefcb80b1958f94b26030bfc00869684670ced15a3d8f78280c3af4621b77fc565fda			2026-05-14 07:49:45.742353+00:00
+APIKEYS	fcadc7d9-6da6-4781-8b8d-84a03bbdb4ae	5167e181-1529-43b1-9e94-58a60f0122ad	41c9f5300278ccc3d177214793b5729f4c0908e95aa21e96f6edcf199e9677d36f0a8868de87c3ef06e00812b9a7c3bc93769f36767a0b2fd7c26bdb547ac76e			2026-05-14 06:47:14.252356+00:00
+APIKEYS	64636917-0deb-4780-9216-ff789949ac73	873d42d3-8f7e-4fd2-bc9a-981d1969a24b	22fd307e53946057ce642b72b099aaec4a8bd3fde738fcde487815609ae20c13ef69c190c235c028ec4f28ee71bf86ca1a5c300a268399732c5a1d1889a6ade6			2026-05-22 11:37:58.433690+00:00
+APIKEYS	a23bb13c-23d3-4ac2-a028-37ca82367958	3c3b79e2-d0e0-4664-b741-1cda0e5cd466	e22a63844d26933ce01983b839756d2b78f105a40b6773a84416d0e0b271e1562a759616c208b86766ab6ca5ad94d815c436ce36763fca7a149b2766b764e48a			2026-05-22 10:53:38.364085+00:00
+APIKEYS	78e7d7c1-a3e7-45c8-ae62-afeb231a9330	3600075a-0b6c-49b9-8715-8c9245a3960c	128cf63919d8e9c3d7c6e4c899201605d4dbd2ec4e2ce99a7fd3b654053aca9c4bc575de7b09e6800a90e7fa83241563d81f0194fdc009fee7708b5d1d624254			2026-05-22 09:43:16.634648+00:00
+APIKEYS	04418f41-652c-4a8a-a662-5b43e260b568	ecbd2d5e-ab03-412f-9baf-a05a8787eb4f	0ede17d956a0fc8ec1b1209b8057d9390df8dbcb939cada51dbaf9e11fa74cd2996384c6b7db4f359dce35cab6af475b2ded20f1c3d3b8dfa68f7a7f8c7c5655			2026-05-22 09:10:18.225119+00:00
+APIKEYS	84fbea99-747f-4c98-b11e-2fe1eeac12ee	8eba9f84-af5f-4a67-8d69-c2c988f43170	23b9d09fd12d943896c5c80e18b10c1474ff57a49c12a3d047b982b5a15b4ea4a5777d2db5ded5b87764d2f220030c1e601f40636a0cebf5055b2b5b90a5d15c			2026-05-07 23:07:22.535432+00:00
+APIKEYS	3a116044-25e5-4a18-bd16-84fc94865753	f5f9fbe2-9feb-45c3-a321-dc9657385dae	90f48cbb0a2afadd89845cea1727049899affa4734c3431cf30d8b2ab0c8c181c993188df489a8963039611e986ea9c3df62f079b38c3499e1d8d26b1915b7d1			2026-05-22 08:22:37.404366+00:00
+APIKEYS	19d8b223-b2cf-479a-83c2-baa76a5c7a8a	b4c83070-2d22-40ac-9f1e-20829c41e8d6	ff9691df0f358012460ced2f783a04926b8254fc817f9e4e33efae348a90645f95257720692df723e9d26d423d7f586bf1dfc1ee30b690d961c4806e12c06831			2026-05-23 22:21:25.619661+00:00
+APIKEYS	753c5329-16e0-409f-9c4b-d25924a542dd	3376d882-0410-4a99-980d-f3b3f174c87c	d22e3db7156e4e3be420f341fc9f32d8df5d7bf47555427fe1e079f36f2d04468b7dfd73dd9cbdf14d6c16bf325198ec65e227c796c8afa0b4b8fe0f345d6d38			2026-05-14 06:08:28.653015+00:00
+APIKEYS	e3062eba-602f-41e5-bb8b-45442914693d	6ec19eec-0f47-4caf-826c-73b16f2efc60	5caa9b7c6f965d93b9bd9758746efe4895017acf4fc989d5550b6b023b7918bde9201102532d711124df32c3699dea291cda1849e4016c4758543b63df306efa			2026-05-23 22:52:33.652638+00:00
+=== APIKEYS_PREFIX (20) ===
+APIKEYS_PREFIX		6230
+APIKEYS_PREFIX	sk_live_d8ae…	1
+APIKEYS_PREFIX	sk_live_c906…	1
+APIKEYS_PREFIX	sk_live_4084…	1
+APIKEYS_PREFIX	sk_live_8df8…	1
+APIKEYS_PREFIX	sk_live_fc40…	1
+APIKEYS_PREFIX	sk_live_4d1f…	1
+APIKEYS_PREFIX	sk_live_b7e9…	1
+APIKEYS_PREFIX	sk_live_d5d9…	1
+APIKEYS_PREFIX	sk_live_74a9…	1
+APIKEYS_PREFIX	sk_live_238d…	1
+APIKEYS_PREFIX	sk_live_a4cf…	1
+APIKEYS_PREFIX	sk_live_9a24…	1
+APIKEYS_PREFIX	sk_live_7cd0…	1
+APIKEYS_PREFIX	sk_live_7866…	1
+APIKEYS_PREFIX	sk_live_1c5f…	1
+APIKEYS_PREFIX	sk_live_b9cb…	1
+APIKEYS_PREFIX	sk_live_08c8…	1
+APIKEYS_PREFIX	sk_live_e370…	1
+APIKEYS_PREFIX	sk_live_0455…	1
+=== COUNT_chat_threads (1) ===
+COUNT_chat_threads	4286
+=== COUNT_api_logs (1) ===
+COUNT_api_logs	2043104
+=== COUNT_security_audit_log (1) ===
+COUNT_security_audit_log	571
+=== COUNT_fleet_events (1) ===
+COUNT_fleet_events	22186
+=== COUNT_desktops (1) ===
+COUNT_desktops	2973
+=== COUNT_files (1) ===
+COUNT_files	1339
+=== COUNT_handles (1) ===
+COUNT_handles	2
+=== COUNT_projects (1) ===
+COUNT_projects	14593
+=== COUNT_templates (1) ===
+COUNT_templates	0
+=== COUNT_screenshot_metadata (1) ===
+COUNT_screenshot_metadata	786131
+=== TBL_SIZES (30) ===
+TBL_SIZES	messages_2026_06_04	0
+TBL_SIZES	project_invites	0
+TBL_SIZES	messages	0
+TBL_SIZES	vm_snapshots	0
+TBL_SIZES	buckets	0
+TBL_SIZES	cli_device_codes	0
+TBL_SIZES	schema_migrations	0
+TBL_SIZES	backup_runs	0
+TBL_SIZES	webauthn_challenges	0
+TBL_SIZES	chat_threads	0
+TBL_SIZES	schema_migrations	0
+TBL_SIZES	messages_2026_06_02	0
+TBL_SIZES	fleet_servers	0
+TBL_SIZES	security_audit_log	0
+TBL_SIZES	fleet_events	0
+TBL_SIZES	llm_usage	0
+TBL_SIZES	known_user_ips	0
+TBL_SIZES	desktops	0
+TBL_SIZES	objects	0
+TBL_SIZES	artex_i15212_probe	0
+TBL_SIZES	messages_2026_06_03	0
+TBL_SIZES	profiles	0
+TBL_SIZES	s3_multipart_uploads	0
+TBL_SIZES	api_logs	0
+TBL_SIZES	messages_2026_06_01	0
+TBL_SIZES	subscription	0
+TBL_SIZES	mfa_factors	0
+TBL_SIZES	project_members	0
+TBL_SIZES	templates	0
+TBL_SIZES	schema_migrations	0
+ERR CT_OPENSSH DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '2201B', 'M': 'invalid regular expression: invalid repetition count(s)', 'F': 'regexp.c', 'L': '207', 
+ERR CT_PKCS8 DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '2201B', 'M': 'invalid regular expression: invalid repetition count(s)', 'F': 'regexp.c', 'L': '207', 
+ERR CT_RSAKEY DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '2201B', 'M': 'invalid regular expression: invalid repetition count(s)', 'F': 'regexp.c', 'L': '207', 
+=== CT_ECKEY (0) ===
+=== CT_AGEKEY (0) ===
+=== CT_SOPSKEY (0) ===
+=== CT_KEYSFILE (0) ===
+=== CT_BOPSASH (0) ===
+=== CT_DBURL (8) ===
+CT_DBURL	
+CT_DBURL	
+CT_DBURL	
+CT_DBURL	
+CT_DBURL	
+CT_DBURL	
+CT_DBURL	postgresql://postgres:...@db.xxxxx.supabase.co:5432/postgres
+CT_DBURL	
+=== CT_IP152 (0) ===
+=== CT_IP64 (1) ===
+CT_IP64	64.34.80.233:27350
+=== CT_AGE1 (7) ===
+CT_AGE1	
+CT_AGE1	
+CT_AGE1	
+CT_AGE1	
+CT_AGE1	
+CT_AGE1	
+CT_AGE1	
+=== CT_XOXB (8) ===
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+CT_XOXB	
+=== CT_SKANT (8) ===
+CT_SKANT	
+CT_SKANT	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
+CT_SKANT	
+CT_SKANT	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
+CT_SKANT	
+CT_SKANT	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
+CT_SKANT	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
+CT_SKANT	
+=== CT_AKIA (8) ===
+CT_AKIA	
+CT_AKIA	
+CT_AKIA	AKIAIOSFODNN7EXAMPLE
+CT_AKIA	
+CT_AKIA	
+CT_AKIA	
+CT_AKIA	
+CT_AKIA	
+COLS_api_logs project_id,log_type,request_data,response_data,status,error_message
+ERR api_logs.project_id InterfaceError('network error')
+ERR api_logs.log_type InterfaceError('network error')
+ERR api_logs.request_data InterfaceError('network error')
+ERR api_logs.response_data InterfaceError('network error')
+ERR api_logs.status InterfaceError('network error')
+ERR api_logs.error_message InterfaceError('network error')
+COLS_security_audit_log action,metadata,user_agent
+COLS_fleet_events event_type,severity,server_name,vm_id,message,metadata
+ERR STORAGE_BUCKETS InterfaceError('network error')
+ERR STORAGE_TOP InterfaceError('network error')
+ERR STORAGE_KEYNAMES DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '57014', 'M': 'canceling statement due to statement timeout', 'F': 'postgres.c', 'L': '3330', 'R': 'ProcessInterrupts'})
+ERR STORAGE_TAR InterfaceError('network error')
+=== STORAGE_DATES (1) ===
+STORAGE_DATES	2025-07-25 18:12:49.465088+00:00	2026-05-31 15:57:02.072051+00:00
+=== COLNAMES (35) ===
+COLNAMES	api_keys	key	text
+COLNAMES	api_keys	key_prefix	text
+COLNAMES	api_logs	error_message	text
+COLNAMES	builds	error_message	text
+COLNAMES	builds	image_ref	text
+COLNAMES	chat_threads	messages	jsonb
+COLNAMES	cli_device_codes	api_key_id	uuid
+COLNAMES	cli_device_codes	pending_api_key_plaintext	text
+COLNAMES	credit_transactions	input_tokens	integer
+COLNAMES	credit_transactions	llm_usage_id	uuid
+COLNAMES	credit_transactions	output_tokens	integer
+COLNAMES	desktops	vnc_password_encrypted	text
+COLNAMES	feedback	user_agent	text
+COLNAMES	files	storage_key	text
+COLNAMES	fleet_events	message	text
+COLNAMES	fleet_servers	api_key	text
+COLNAMES	instance_pool	vnc_password_encrypted	text
+COLNAMES	known_user_ips	user_agent	text
+COLNAMES	llm_usage	cache_read_tokens	integer
+COLNAMES	llm_usage	cache_write_tokens	integer
+COLNAMES	llm_usage	error_message	text
+COLNAMES	llm_usage	input_tokens	integer
+COLNAMES	llm_usage	output_tokens	integer
+COLNAMES	llm_usage	reasoning_tokens	integer
+COLNAMES	llm_usage	total_tokens	integer
+COLNAMES	openrouter_keys	api_key	text
+COLNAMES	profiles	credit_balance_cents	integer
+COLNAMES	profiles	credits_granted_at	timestamp with time zone
+COLNAMES	project_invites	token	text
+COLNAMES	rtmp_connections	stream_key	text
+COLNAMES	screenshot_metadata	storage_path	text
+COLNAMES	security_audit_log	user_agent	text
+COLNAMES	template_builds	error_message	text
+COLNAMES	template_builds	storage_key	text
+COLNAMES	vm_snapshots	storage_key	text
+=== HANDLES (2) ===
+HANDLES	26e12680-c2e4-43d8-a538-63fd122b32e7	cedf6312-aec5-48b9-9ca3-67d95951e6f6	nick		0	0	0	0	2026-04-05 14:14:54.481454+00:00	2026-04-05 14:14:54.481454+00:00
+HANDLES	da141db2-91c9-4565-ad11-7b579b0a4390	aaba1424-e5d7-4cd7-afd2-c7535083390d	spencer		3	1	0	0	2026-04-05 14:00:30.187876+00:00	2026-05-13 19:27:44.555000+00:00
+ERR PROFILES_STAFF DatabaseError({'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "email" does not exist', 'P': '11', 'F': 'parse_relation.c', 'L': '3665', 'R': 'errorMissingColumn'})
+DONE 326
