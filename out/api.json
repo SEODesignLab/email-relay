@@ -1,0 +1,46 @@
+{
+ "/dashboard/api/workos/me": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/profile": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/profile/apiKeys": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/teams?type=list": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/servers?type=list&page=1&limit=100": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/virtualMachines?type=list": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/projects?type=list": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/billing": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/object-storage/access-keys": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/regions": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ],
+ "/dashboard/api/sshKeys?type=list": [
+  "EXC",
+  "TypeError: Failed to fetch"
+ ]
+}
