@@ -1,7 +1,5 @@
-runner ip:
-128.85.38.215
 == www health ==
-{"status":"ok","ts":"2026-12-09T23:57:36.197Z","uptime":14096.564817484,"ws":0,"rssMb":1007}
+{"status":"ok","ts":"2026-12-10T00:00:06.331Z","uptime":14266.520106508,"ws":0,"rssMb":977}
 HTTP 200
 == www root ==
 HTTP 200 size 134948
