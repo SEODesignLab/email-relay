@@ -1,0 +1,21 @@
+name: i61089
+on:
+  push:
+    paths: [".github/workflows/i61089.yml", "lat61089.py", "state61089.json"]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet playwright pyotp && python3 -m playwright install --with-deps chromium
+      - run: mkdir -p out && python3 lat61089.py 2>&1 | tee out/log.txt
+      - if: always()
+        run: |
+          git config user.name bot; git config user.email bot@x
+          git add -A out || true
+          git commit -m i61089-result || true
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
