@@ -19,7 +19,7 @@ def vis(pg,sels):
     return None
 with sync_playwright() as p:
     b=p.chromium.launch(headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
-    ctx=b.new_context(storage_state='state.json',viewport={'width':1400,'height':1000})
+    ctx=b.new_context(storage_state='state61089.json',viewport={'width':1400,'height':1000})
     pg=ctx.new_page()
     pg.goto('https://myaccount.google.com/',wait_until='domcontentloaded',timeout=60000)
     pg.wait_for_timeout(4000)
