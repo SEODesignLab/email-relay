@@ -1,24 +1,6 @@
 Traceback (most recent call last):
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser_context.py", line 903, in prepare_storage_state
-    (await _read_file(storage_state)).decode("utf-8", errors="replace")
-     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser_context.py", line 1074, in _read_file
-    return await asyncio.get_running_loop().run_in_executor(None, read)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser_context.py", line 1071, in read
-    with open(path, "rb") as file:
-         ~~~~^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'state.json'
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
   File "/home/runner/work/email-relay/email-relay/lat61089.py", line 22, in <module>
-    ctx=b.new_context(storage_state='state.json',viewport={'width':1400,'height':1000})
+    ctx=b.new_context(storage_state='state61089.json',viewport={'width':1400,'height':1000})
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 1623, in new_context
     self._sync(
     ~~~~~~~~~~^
@@ -35,14 +17,19 @@ Traceback (most recent call last):
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser.py", line 201, in new_context
     return await self._inner_new_context(options, False)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser.py", line 227, in _inner_new_context
-    context_options = await prepare_browser_context_params(options)
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser_context.py", line 959, in prepare_browser_context_params
-    await prepare_storage_state(options["storage_state"])
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser_context.py", line 908, in prepare_storage_state
-    raise Error(
-        f"Error reading storage state from {storage_state}:\n" + str(e)
-    ) from e
-playwright._impl._errors.Error: Error reading storage state from state.json:
-[Errno 2] No such file or directory: 'state.json'
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/browser.py", line 233, in _inner_new_context
+    else await self._channel.newContext(**context_options, timeout=NO_TIMEOUT)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Browser.new_context: Error setting storage state:
+Cookie should have a valid expires, only -1 or a positive number for the unix timestamp in seconds is allowed
