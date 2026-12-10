@@ -1,0 +1,46 @@
+{
+ "/dashboard/api/workos/me": [
+  200,
+  "{}"
+ ],
+ "/dashboard/api/profile": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/profile/apiKeys": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/teams?type=list": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/servers?type=list&page=1&limit=100": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/virtualMachines?type=list": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/projects?type=list": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/billing": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/object-storage/access-keys": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ],
+ "/dashboard/api/regions": [
+  401,
+  "{\"error\":{\"message\":{\"code\":\"INVALID_TOKEN\",\"status\":\"unauthorized\",\"title\":\"Invalid Token\",\"detail\":\"Invalid Token\",\"meta\":{}},\"code\":401}}"
+ ],
+ "/dashboard/api/sshKeys?type=list": [
+  401,
+  "{\"error\":{\"message\":\"You are not logged in.\",\"code\":401}}"
+ ]
+}
