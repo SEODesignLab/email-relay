@@ -1,0 +1,15 @@
+== attempt 1 ==
+{"error":"Couldn’t create the account. Try again.","code":"server_error"}
+HTTP 500
+== attempt 2 ==
+{"error":"Couldn’t create the account. Try again.","code":"server_error"}
+HTTP 500
+== attempt 3 ==
+{"error":"Couldn’t create the account. Try again.","code":"server_error"}
+HTTP 500
+== attempt 4 ==
+{"error":"Too many signups from this network. Try again later.","code":"rate_limited","retry_after":3338}
+HTTP 429
+== bops health ==
+{"ok":true,"macs":3,"caps":["roles","admin_powers","keys"]}
+HTTP 200
